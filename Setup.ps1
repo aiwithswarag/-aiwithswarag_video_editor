@@ -1,8 +1,10 @@
-param([string]$PythonPath, [switch]$SkipFFmpeg)
+param([string]$PythonPath, [switch]$SkipFFmpeg, [switch]$Studio, [switch]$Narration, [switch]$SkipNarration, [switch]$Native, [switch]$Blender)
 $ErrorActionPreference = 'Stop'
 $ProgressPreference = 'SilentlyContinue'
 $projectRoot = $PSScriptRoot
 Set-Location -LiteralPath $projectRoot
+& (Join-Path $projectRoot 'scripts\setup_runtime.ps1') -PythonPath $PythonPath
+$PythonPath=Join-Path $projectRoot '.tools\python\python.exe'
 if (-not $PythonPath) {
     $candidates = @()
     foreach ($name in @('python','python3','py')) {
@@ -33,12 +35,24 @@ if (-not $SkipFFmpeg) {
     if (-not (Test-Path -LiteralPath $ffmpegExe)) {
         New-Item -ItemType Directory -Path $toolRoot -Force | Out-Null
         $archivePath = Join-Path $toolRoot 'ffmpeg-9.0.2.zip'
-        Invoke-WebRequest -Uri 'https://github.com/GyanD/codexffmpeg/releases/download/9.0.2/ffmpeg-9.0.2-essentials_build.zip' -OutFile $archivePath -TimeoutSec 120
+        Invoke-WebRequest -UseBasicParsing -Uri 'https://github.com/GyanD/codexffmpeg/releases/download/9.0.2/ffmpeg-9.0.2-essentials_build.zip' -OutFile $archivePath -TimeoutSec 120
         $actual = (Get-FileHash -LiteralPath $archivePath -Algorithm SHA256).Hash
         if ($actual -ne '60f467265b1e312373dbcd92200c2618a74850f98d3d078e94296bb3fa2047ba') { throw 'FFmpeg checksum mismatch; refusing to install.' }
         Expand-Archive -LiteralPath $archivePath -DestinationPath (Join-Path $toolRoot 'ffmpeg') -Force
     }
 }
+& $venvPython scripts/setup_assets.py --fonts --vendor
+if ($LASTEXITCODE -ne 0) { throw 'Font verification failed.' }
+if (-not $SkipNarration) {
+    & $venvPython scripts/setup_assets.py --narration
+    if ($LASTEXITCODE -ne 0) { throw 'Narration asset setup failed.' }
+}
+& $venvPython scripts/build_catalog.py
+if ($LASTEXITCODE -ne 0) { throw 'Catalogue generation failed.' }
+& (Join-Path $projectRoot '.tools\node\bin\node.exe') node_modules/vite/bin/vite.js build --config studio/workbench.vite.ts
+if ($LASTEXITCODE -ne 0) { throw 'Motion studio build failed.' }
+if ($Native) { & (Join-Path $projectRoot 'scripts\Setup-Native.ps1') }
+if ($Blender) { & (Join-Path $projectRoot 'scripts\Setup-Blender.ps1') }
 & $venvPython -m swarag doctor
 if ($LASTEXITCODE -ne 0) { throw 'The installation did not pass its health check.' }
-Write-Host 'Swarag Video Director is ready. Open this folder in ChatGPT Work/Codex and describe your edit.'
+Write-Host 'Swarag Video Director is ready. Open Open-Studio.cmd or describe your video to Codex.'

@@ -8,6 +8,7 @@ from pathlib import Path
 import shutil
 import subprocess
 from fractions import Fraction
+from functools import lru_cache
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -18,8 +19,18 @@ def executable(name: str) -> str:
         if not Path(configured).is_file():
             raise FileNotFoundError(f"SWARAG_{name.upper()} does not point to a file")
         return configured
+    return _discover(name)
+
+
+@lru_cache(maxsize=16)
+def _discover(name):
     suffix = ".exe" if os.name == "nt" else ""
     for directory in (ROOT / ".tools", ROOT.parent / ".tools"):
+        for relative in (f"{name}{suffix}", f"node/bin/{name}{suffix}",
+                         f"ffmpeg/ffmpeg-9.0.2-essentials_build/bin/{name}{suffix}"):
+            candidate = directory / relative
+            if candidate.is_file():
+                return str(candidate)
         matches = sorted(directory.glob(f"**/{name}{suffix}")) if directory.exists() else []
         if matches:
             return str(matches[0])
@@ -29,10 +40,23 @@ def executable(name: str) -> str:
     raise FileNotFoundError(f"{name} is missing. Run Setup.ps1 (Windows) or install FFmpeg and ffprobe.")
 
 
-def run(args, *, cwd=None, capture=True):
+def process_env():
+    env = os.environ.copy()
+    folders = [str(Path(executable(name)).parent) for name in ("ffmpeg", "node")
+               if name == "ffmpeg" or (ROOT / ".tools/node/bin").exists() or shutil.which("node")]
+    env["PATH"] = os.pathsep.join([*folders, env.get("PATH", "")])
+    env["PYTHONUTF8"] = "1"
+    env["PYTHONUNBUFFERED"] = "1"
+    env["DO_NOT_TRACK"] = "1"
+    return env
+
+
+def run(args, *, cwd=None, capture=True, timeout=None, env=None):
     command = [str(x) for x in args]
     result = subprocess.run(command, cwd=cwd, capture_output=capture, text=True,
-                            encoding="utf-8", errors="replace")
+                            encoding="utf-8", errors="replace", timeout=timeout,
+                            env=env or process_env(),
+                            creationflags=subprocess.CREATE_NO_WINDOW if os.name == "nt" else 0)
     if result.returncode:
         raise RuntimeError(f"{Path(command[0]).name} failed ({result.returncode}):\n{(result.stderr or '')[-6000:]}")
     return result
@@ -81,6 +105,15 @@ def verify_video(path, *, expected_duration=None, expected_audio=None, decode=Tr
     if decode:
         ffmpeg(["-v", "error", "-xerror", "-i", path, "-map", "0:v:0", "-map", "0:a?", "-f", "null", "-"])
     return {k: v for k, v in info.items() if k != "raw"}
+
+
+def audio_info(path):
+    path = Path(path).resolve()
+    if not path.is_file(): raise FileNotFoundError(path)
+    data = json.loads(run([executable('ffprobe'), '-v', 'error', '-show_streams', '-show_format', '-of', 'json', path]).stdout)
+    streams = [s for s in data.get('streams', []) if s.get('codec_type') == 'audio']
+    if not streams: raise ValueError('Media has no audio stream')
+    return {'duration': float(data.get('format', {}).get('duration') or streams[0].get('duration', 0)), 'streams': streams}
 
 
 def write_json(path, data):

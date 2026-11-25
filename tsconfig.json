@@ -1,0 +1,11 @@
+{
+  "compilerOptions": {
+    "target": "ES2022", "lib": ["ES2022", "DOM"], "module": "ESNext",
+    "moduleResolution": "Bundler", "jsx": "react-jsx", "strict": true,
+    "esModuleInterop": true, "skipLibCheck": true, "resolveJsonModule": true,
+    "noEmit": true, "allowJs": true, "checkJs": false,
+    "baseUrl": ".", "paths": {"@demos/*": ["vendor/shotcraft/demos/*"], "@proj/*": ["vendor/shotcraft/workbench/proj-stub/*"]}
+  },
+  "include": ["studio/**/*.ts", "studio/**/*.tsx"],
+  "exclude": ["node_modules", ".tools", "vendor"]
+}

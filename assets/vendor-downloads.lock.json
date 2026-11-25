@@ -1,0 +1,415 @@
+[
+  {
+    "path": "vendor/fframes/cargo-fframes/templates/DMSans-Medium.ttf",
+    "url": "https://raw.githubusercontent.com/dmtrKovalenko/fframes/1cb19402df8d734a0a9511832b37c646f68a9226/cargo-fframes/templates/DMSans-Medium.ttf",
+    "sha256": "4f6a909db85e054e53cd180fe781cfe048416cdd87f7365ac2871c8d646a9033",
+    "bytes": 73300,
+    "license": "OFL-1.1"
+  },
+  {
+    "path": "vendor/shotcraft/demos/_legacy/_textures/agent-stream.jpg",
+    "url": "https://raw.githubusercontent.com/Vincentwei1021/video-shotcraft/075b548c2405a07b77129eb448b0b504fc60dea3/demos/_legacy/_textures/agent-stream.jpg",
+    "sha256": "8a6683ac0348347f941aaf5f396d48e70086e61ef0667626cb77e74b48d076f2",
+    "bytes": 74016,
+    "license": "Apache-2.0"
+  },
+  {
+    "path": "vendor/shotcraft/demos/_legacy/_textures/card1.png",
+    "url": "https://raw.githubusercontent.com/Vincentwei1021/video-shotcraft/075b548c2405a07b77129eb448b0b504fc60dea3/demos/_legacy/_textures/card1.png",
+    "sha256": "91e5ff3d3a786eea1ac42f2cb3c6083fae6c3ddf214b80dfa9a7e70d250948f9",
+    "bytes": 49799,
+    "license": "Apache-2.0"
+  },
+  {
+    "path": "vendor/shotcraft/demos/_legacy/_textures/card10.png",
+    "url": "https://raw.githubusercontent.com/Vincentwei1021/video-shotcraft/075b548c2405a07b77129eb448b0b504fc60dea3/demos/_legacy/_textures/card10.png",
+    "sha256": "615736608714f4d4162fa2bd1abd557252c933bec5d32ca0975079bdac593f63",
+    "bytes": 51587,
+    "license": "Apache-2.0"
+  },
+  {
+    "path": "vendor/shotcraft/demos/_legacy/_textures/card2.png",
+    "url": "https://raw.githubusercontent.com/Vincentwei1021/video-shotcraft/075b548c2405a07b77129eb448b0b504fc60dea3/demos/_legacy/_textures/card2.png",
+    "sha256": "ea6f1bc6b774bbd81be54ea63d8c15a0025f47adfeeedd8529b002832ff70e49",
+    "bytes": 52017,
+    "license": "Apache-2.0"
+  },
+  {
+    "path": "vendor/shotcraft/demos/_legacy/_textures/card3.png",
+    "url": "https://raw.githubusercontent.com/Vincentwei1021/video-shotcraft/075b548c2405a07b77129eb448b0b504fc60dea3/demos/_legacy/_textures/card3.png",
+    "sha256": "e8e7331f7b7aaf592f4db54eb28d248ba17cd12fbfa237cd3a959b13b0da92fd",
+    "bytes": 58896,
+    "license": "Apache-2.0"
+  },
+  {
+    "path": "vendor/shotcraft/demos/_legacy/_textures/card4-hires.png",
+    "url": "https://raw.githubusercontent.com/Vincentwei1021/video-shotcraft/075b548c2405a07b77129eb448b0b504fc60dea3/demos/_legacy/_textures/card4-hires.png",
+    "sha256": "2d31a711702e7c4a4aea939717338141dbc81c490facea9691705f003e904b26",
+    "bytes": 123105,
+    "license": "Apache-2.0"
+  },
+  {
+    "path": "vendor/shotcraft/demos/_legacy/_textures/card4.png",
+    "url": "https://raw.githubusercontent.com/Vincentwei1021/video-shotcraft/075b548c2405a07b77129eb448b0b504fc60dea3/demos/_legacy/_textures/card4.png",
+    "sha256": "26dff0fc4e4efe529c4002ef9703b827ba9d9a00d05cbcc9136bc88d385134ad",
+    "bytes": 59011,
+    "license": "Apache-2.0"
+  },
+  {
+    "path": "vendor/shotcraft/demos/_legacy/_textures/card5.png",
+    "url": "https://raw.githubusercontent.com/Vincentwei1021/video-shotcraft/075b548c2405a07b77129eb448b0b504fc60dea3/demos/_legacy/_textures/card5.png",
+    "sha256": "7e548f79350cbc9a8a4f53db550401bacd85b2221112d175378bf46c5090feb1",
+    "bytes": 59166,
+    "license": "Apache-2.0"
+  },
+  {
+    "path": "vendor/shotcraft/demos/_legacy/_textures/card6.png",
+    "url": "https://raw.githubusercontent.com/Vincentwei1021/video-shotcraft/075b548c2405a07b77129eb448b0b504fc60dea3/demos/_legacy/_textures/card6.png",
+    "sha256": "c7718be0c1238cd6b66d704e76cf403d92e11182faa6a56901b221066ed4c081",
+    "bytes": 55584,
+    "license": "Apache-2.0"
+  },
+  {
+    "path": "vendor/shotcraft/demos/_legacy/_textures/card7.png",
+    "url": "https://raw.githubusercontent.com/Vincentwei1021/video-shotcraft/075b548c2405a07b77129eb448b0b504fc60dea3/demos/_legacy/_textures/card7.png",
+    "sha256": "a0820ad18551c1503a9c4bfb75c74b65381ba428e085b288856cd418f605a233",
+    "bytes": 62350,
+    "license": "Apache-2.0"
+  },
+  {
+    "path": "vendor/shotcraft/demos/_legacy/_textures/card8.png",
+    "url": "https://raw.githubusercontent.com/Vincentwei1021/video-shotcraft/075b548c2405a07b77129eb448b0b504fc60dea3/demos/_legacy/_textures/card8.png",
+    "sha256": "fcec883f6fb03ff2313d91f7b647af20fa59451580af387a34d0a1f5088d1b45",
+    "bytes": 54202,
+    "license": "Apache-2.0"
+  },
+  {
+    "path": "vendor/shotcraft/demos/_legacy/_textures/card9.png",
+    "url": "https://raw.githubusercontent.com/Vincentwei1021/video-shotcraft/075b548c2405a07b77129eb448b0b504fc60dea3/demos/_legacy/_textures/card9.png",
+    "sha256": "bb508ce0058265fa7175cffe512c10e371121b4548eebdb69ba6ab2b83d6c613",
+    "bytes": 59505,
+    "license": "Apache-2.0"
+  },
+  {
+    "path": "vendor/shotcraft/demos/_legacy/_textures/detail-full.png",
+    "url": "https://raw.githubusercontent.com/Vincentwei1021/video-shotcraft/075b548c2405a07b77129eb448b0b504fc60dea3/demos/_legacy/_textures/detail-full.png",
+    "sha256": "44168775d500ad1b833b56d892812784012dcd1a7393a65bb9905a867ccfc347",
+    "bytes": 380073,
+    "license": "Apache-2.0"
+  },
+  {
+    "path": "vendor/shotcraft/demos/_legacy/_textures/float-search.png",
+    "url": "https://raw.githubusercontent.com/Vincentwei1021/video-shotcraft/075b548c2405a07b77129eb448b0b504fc60dea3/demos/_legacy/_textures/float-search.png",
+    "sha256": "53839d02801f6bc2b2b6e7c801cd73ea0edb20b748d248f3ba845dfba835f222",
+    "bytes": 11667,
+    "license": "Apache-2.0"
+  },
+  {
+    "path": "vendor/shotcraft/demos/_legacy/_textures/float-stats.png",
+    "url": "https://raw.githubusercontent.com/Vincentwei1021/video-shotcraft/075b548c2405a07b77129eb448b0b504fc60dea3/demos/_legacy/_textures/float-stats.png",
+    "sha256": "8a100bd4419c3711dcd2e590a0e122d6c91930670d5bfef1e8c48b979a798cdd",
+    "bytes": 11497,
+    "license": "Apache-2.0"
+  },
+  {
+    "path": "vendor/shotcraft/demos/_legacy/_textures/nav.png",
+    "url": "https://raw.githubusercontent.com/Vincentwei1021/video-shotcraft/075b548c2405a07b77129eb448b0b504fc60dea3/demos/_legacy/_textures/nav.png",
+    "sha256": "e30335c4fd5e425503b73086546ec14ff90915f01e780a0f23e2e7d5d09cba8c",
+    "bytes": 10329,
+    "license": "Apache-2.0"
+  },
+  {
+    "path": "vendor/shotcraft/demos/_legacy/_textures/paper1.png",
+    "url": "https://raw.githubusercontent.com/Vincentwei1021/video-shotcraft/075b548c2405a07b77129eb448b0b504fc60dea3/demos/_legacy/_textures/paper1.png",
+    "sha256": "50e288d82440174bae60d8ed1c4fbc5c87d24025e06b5c4061d6bb523eb1a906",
+    "bytes": 98212,
+    "license": "Apache-2.0"
+  },
+  {
+    "path": "vendor/shotcraft/demos/_legacy/_textures/paper2.png",
+    "url": "https://raw.githubusercontent.com/Vincentwei1021/video-shotcraft/075b548c2405a07b77129eb448b0b504fc60dea3/demos/_legacy/_textures/paper2.png",
+    "sha256": "059a8b6b012ff449f935a50034171cd5298971eb90f6258156f602dcc51ed804",
+    "bytes": 95517,
+    "license": "Apache-2.0"
+  },
+  {
+    "path": "vendor/shotcraft/demos/_legacy/_textures/paper3.png",
+    "url": "https://raw.githubusercontent.com/Vincentwei1021/video-shotcraft/075b548c2405a07b77129eb448b0b504fc60dea3/demos/_legacy/_textures/paper3.png",
+    "sha256": "2f410e9871033a16caeee984a1bacc250727a86c96fde39e9fcc0981e87a2a16",
+    "bytes": 95131,
+    "license": "Apache-2.0"
+  },
+  {
+    "path": "vendor/shotcraft/demos/_legacy/_textures/paper4.png",
+    "url": "https://raw.githubusercontent.com/Vincentwei1021/video-shotcraft/075b548c2405a07b77129eb448b0b504fc60dea3/demos/_legacy/_textures/paper4.png",
+    "sha256": "5595f9d544467d220a6c9db5c1a28e430df4401976a1c261bc7633216fa326fb",
+    "bytes": 87621,
+    "license": "Apache-2.0"
+  },
+  {
+    "path": "vendor/shotcraft/demos/_legacy/_textures/paper5.png",
+    "url": "https://raw.githubusercontent.com/Vincentwei1021/video-shotcraft/075b548c2405a07b77129eb448b0b504fc60dea3/demos/_legacy/_textures/paper5.png",
+    "sha256": "50f8797cc13871808c1105b46c9cbc81e7c08c6564d22cbde5255d9589593167",
+    "bytes": 90661,
+    "license": "Apache-2.0"
+  },
+  {
+    "path": "vendor/shotcraft/demos/_legacy/_textures/papers-full.png",
+    "url": "https://raw.githubusercontent.com/Vincentwei1021/video-shotcraft/075b548c2405a07b77129eb448b0b504fc60dea3/demos/_legacy/_textures/papers-full.png",
+    "sha256": "82b26e7b397806e630303c7b98d5b411c842b70b3aef6b1b318f8aa23bd761f0",
+    "bytes": 594891,
+    "license": "Apache-2.0"
+  },
+  {
+    "path": "vendor/shotcraft/demos/_legacy/_textures/projects-empty.png",
+    "url": "https://raw.githubusercontent.com/Vincentwei1021/video-shotcraft/075b548c2405a07b77129eb448b0b504fc60dea3/demos/_legacy/_textures/projects-empty.png",
+    "sha256": "7015d06c81c76560cb77e31e54ed730ed2882c222e933aa5a343a81dc0423e47",
+    "bytes": 102067,
+    "license": "Apache-2.0"
+  },
+  {
+    "path": "vendor/shotcraft/demos/_legacy/_textures/projects-full.png",
+    "url": "https://raw.githubusercontent.com/Vincentwei1021/video-shotcraft/075b548c2405a07b77129eb448b0b504fc60dea3/demos/_legacy/_textures/projects-full.png",
+    "sha256": "65ef35b439b0d00bc35d8b2cfce837a6431288ca67575bc80df37162e3dcdd3a",
+    "bytes": 615341,
+    "license": "Apache-2.0"
+  },
+  {
+    "path": "vendor/shotcraft/demos/_legacy/_textures/wbr-full.png",
+    "url": "https://raw.githubusercontent.com/Vincentwei1021/video-shotcraft/075b548c2405a07b77129eb448b0b504fc60dea3/demos/_legacy/_textures/wbr-full.png",
+    "sha256": "81dff5de3e90ffd8759d77716c189b90d0b88290070a5e0e137ffa3b47ef4189",
+    "bytes": 487943,
+    "license": "Apache-2.0"
+  },
+  {
+    "path": "vendor/shotcraft/demos/_textures/card1.png",
+    "url": "https://raw.githubusercontent.com/Vincentwei1021/video-shotcraft/075b548c2405a07b77129eb448b0b504fc60dea3/demos/_textures/card1.png",
+    "sha256": "91e5ff3d3a786eea1ac42f2cb3c6083fae6c3ddf214b80dfa9a7e70d250948f9",
+    "bytes": 49799,
+    "license": "Apache-2.0"
+  },
+  {
+    "path": "vendor/shotcraft/demos/_textures/card10.png",
+    "url": "https://raw.githubusercontent.com/Vincentwei1021/video-shotcraft/075b548c2405a07b77129eb448b0b504fc60dea3/demos/_textures/card10.png",
+    "sha256": "615736608714f4d4162fa2bd1abd557252c933bec5d32ca0975079bdac593f63",
+    "bytes": 51587,
+    "license": "Apache-2.0"
+  },
+  {
+    "path": "vendor/shotcraft/demos/_textures/card2.png",
+    "url": "https://raw.githubusercontent.com/Vincentwei1021/video-shotcraft/075b548c2405a07b77129eb448b0b504fc60dea3/demos/_textures/card2.png",
+    "sha256": "ea6f1bc6b774bbd81be54ea63d8c15a0025f47adfeeedd8529b002832ff70e49",
+    "bytes": 52017,
+    "license": "Apache-2.0"
+  },
+  {
+    "path": "vendor/shotcraft/demos/_textures/card3.png",
+    "url": "https://raw.githubusercontent.com/Vincentwei1021/video-shotcraft/075b548c2405a07b77129eb448b0b504fc60dea3/demos/_textures/card3.png",
+    "sha256": "e8e7331f7b7aaf592f4db54eb28d248ba17cd12fbfa237cd3a959b13b0da92fd",
+    "bytes": 58896,
+    "license": "Apache-2.0"
+  },
+  {
+    "path": "vendor/shotcraft/demos/_textures/card4-hires.png",
+    "url": "https://raw.githubusercontent.com/Vincentwei1021/video-shotcraft/075b548c2405a07b77129eb448b0b504fc60dea3/demos/_textures/card4-hires.png",
+    "sha256": "2d31a711702e7c4a4aea939717338141dbc81c490facea9691705f003e904b26",
+    "bytes": 123105,
+    "license": "Apache-2.0"
+  },
+  {
+    "path": "vendor/shotcraft/demos/_textures/card4.png",
+    "url": "https://raw.githubusercontent.com/Vincentwei1021/video-shotcraft/075b548c2405a07b77129eb448b0b504fc60dea3/demos/_textures/card4.png",
+    "sha256": "26dff0fc4e4efe529c4002ef9703b827ba9d9a00d05cbcc9136bc88d385134ad",
+    "bytes": 59011,
+    "license": "Apache-2.0"
+  },
+  {
+    "path": "vendor/shotcraft/demos/_textures/card5.png",
+    "url": "https://raw.githubusercontent.com/Vincentwei1021/video-shotcraft/075b548c2405a07b77129eb448b0b504fc60dea3/demos/_textures/card5.png",
+    "sha256": "7e548f79350cbc9a8a4f53db550401bacd85b2221112d175378bf46c5090feb1",
+    "bytes": 59166,
+    "license": "Apache-2.0"
+  },
+  {
+    "path": "vendor/shotcraft/demos/_textures/card6.png",
+    "url": "https://raw.githubusercontent.com/Vincentwei1021/video-shotcraft/075b548c2405a07b77129eb448b0b504fc60dea3/demos/_textures/card6.png",
+    "sha256": "c7718be0c1238cd6b66d704e76cf403d92e11182faa6a56901b221066ed4c081",
+    "bytes": 55584,
+    "license": "Apache-2.0"
+  },
+  {
+    "path": "vendor/shotcraft/demos/_textures/card7.png",
+    "url": "https://raw.githubusercontent.com/Vincentwei1021/video-shotcraft/075b548c2405a07b77129eb448b0b504fc60dea3/demos/_textures/card7.png",
+    "sha256": "a0820ad18551c1503a9c4bfb75c74b65381ba428e085b288856cd418f605a233",
+    "bytes": 62350,
+    "license": "Apache-2.0"
+  },
+  {
+    "path": "vendor/shotcraft/demos/_textures/card8.png",
+    "url": "https://raw.githubusercontent.com/Vincentwei1021/video-shotcraft/075b548c2405a07b77129eb448b0b504fc60dea3/demos/_textures/card8.png",
+    "sha256": "fcec883f6fb03ff2313d91f7b647af20fa59451580af387a34d0a1f5088d1b45",
+    "bytes": 54202,
+    "license": "Apache-2.0"
+  },
+  {
+    "path": "vendor/shotcraft/demos/_textures/card9.png",
+    "url": "https://raw.githubusercontent.com/Vincentwei1021/video-shotcraft/075b548c2405a07b77129eb448b0b504fc60dea3/demos/_textures/card9.png",
+    "sha256": "bb508ce0058265fa7175cffe512c10e371121b4548eebdb69ba6ab2b83d6c613",
+    "bytes": 59505,
+    "license": "Apache-2.0"
+  },
+  {
+    "path": "vendor/shotcraft/demos/_textures/detail-full.png",
+    "url": "https://raw.githubusercontent.com/Vincentwei1021/video-shotcraft/075b548c2405a07b77129eb448b0b504fc60dea3/demos/_textures/detail-full.png",
+    "sha256": "e724db69c405d68a57c8649c102e297969c9fecad233b0896c9c18a13eadd0a5",
+    "bytes": 382619,
+    "license": "Apache-2.0"
+  },
+  {
+    "path": "vendor/shotcraft/demos/_textures/float-search.png",
+    "url": "https://raw.githubusercontent.com/Vincentwei1021/video-shotcraft/075b548c2405a07b77129eb448b0b504fc60dea3/demos/_textures/float-search.png",
+    "sha256": "53839d02801f6bc2b2b6e7c801cd73ea0edb20b748d248f3ba845dfba835f222",
+    "bytes": 11667,
+    "license": "Apache-2.0"
+  },
+  {
+    "path": "vendor/shotcraft/demos/_textures/float-stats.png",
+    "url": "https://raw.githubusercontent.com/Vincentwei1021/video-shotcraft/075b548c2405a07b77129eb448b0b504fc60dea3/demos/_textures/float-stats.png",
+    "sha256": "8a100bd4419c3711dcd2e590a0e122d6c91930670d5bfef1e8c48b979a798cdd",
+    "bytes": 11497,
+    "license": "Apache-2.0"
+  },
+  {
+    "path": "vendor/shotcraft/demos/_textures/nav.png",
+    "url": "https://raw.githubusercontent.com/Vincentwei1021/video-shotcraft/075b548c2405a07b77129eb448b0b504fc60dea3/demos/_textures/nav.png",
+    "sha256": "889d860e17886d18d7dfeccebabad14da01395e84e8a0bd3447c61249a0d511f",
+    "bytes": 12239,
+    "license": "Apache-2.0"
+  },
+  {
+    "path": "vendor/shotcraft/demos/_textures/paper1.png",
+    "url": "https://raw.githubusercontent.com/Vincentwei1021/video-shotcraft/075b548c2405a07b77129eb448b0b504fc60dea3/demos/_textures/paper1.png",
+    "sha256": "50e288d82440174bae60d8ed1c4fbc5c87d24025e06b5c4061d6bb523eb1a906",
+    "bytes": 98212,
+    "license": "Apache-2.0"
+  },
+  {
+    "path": "vendor/shotcraft/demos/_textures/paper2.png",
+    "url": "https://raw.githubusercontent.com/Vincentwei1021/video-shotcraft/075b548c2405a07b77129eb448b0b504fc60dea3/demos/_textures/paper2.png",
+    "sha256": "059a8b6b012ff449f935a50034171cd5298971eb90f6258156f602dcc51ed804",
+    "bytes": 95517,
+    "license": "Apache-2.0"
+  },
+  {
+    "path": "vendor/shotcraft/demos/_textures/paper3.png",
+    "url": "https://raw.githubusercontent.com/Vincentwei1021/video-shotcraft/075b548c2405a07b77129eb448b0b504fc60dea3/demos/_textures/paper3.png",
+    "sha256": "2f410e9871033a16caeee984a1bacc250727a86c96fde39e9fcc0981e87a2a16",
+    "bytes": 95131,
+    "license": "Apache-2.0"
+  },
+  {
+    "path": "vendor/shotcraft/demos/_textures/paper4.png",
+    "url": "https://raw.githubusercontent.com/Vincentwei1021/video-shotcraft/075b548c2405a07b77129eb448b0b504fc60dea3/demos/_textures/paper4.png",
+    "sha256": "5595f9d544467d220a6c9db5c1a28e430df4401976a1c261bc7633216fa326fb",
+    "bytes": 87621,
+    "license": "Apache-2.0"
+  },
+  {
+    "path": "vendor/shotcraft/demos/_textures/paper5.png",
+    "url": "https://raw.githubusercontent.com/Vincentwei1021/video-shotcraft/075b548c2405a07b77129eb448b0b504fc60dea3/demos/_textures/paper5.png",
+    "sha256": "50f8797cc13871808c1105b46c9cbc81e7c08c6564d22cbde5255d9589593167",
+    "bytes": 90661,
+    "license": "Apache-2.0"
+  },
+  {
+    "path": "vendor/shotcraft/demos/_textures/papers-full.png",
+    "url": "https://raw.githubusercontent.com/Vincentwei1021/video-shotcraft/075b548c2405a07b77129eb448b0b504fc60dea3/demos/_textures/papers-full.png",
+    "sha256": "2cc5e7d30d0644859b3f52cb385bb61582eef802a17394ede2687a4b37ed0662",
+    "bytes": 616296,
+    "license": "Apache-2.0"
+  },
+  {
+    "path": "vendor/shotcraft/demos/_textures/projects-empty.png",
+    "url": "https://raw.githubusercontent.com/Vincentwei1021/video-shotcraft/075b548c2405a07b77129eb448b0b504fc60dea3/demos/_textures/projects-empty.png",
+    "sha256": "41fcbff82eb394879a3f2483808b619d9530f05e33dbbb2bedc5d9e3ff3fe4c6",
+    "bytes": 102808,
+    "license": "Apache-2.0"
+  },
+  {
+    "path": "vendor/shotcraft/demos/_textures/projects-full.png",
+    "url": "https://raw.githubusercontent.com/Vincentwei1021/video-shotcraft/075b548c2405a07b77129eb448b0b504fc60dea3/demos/_textures/projects-full.png",
+    "sha256": "685466cebc1f2c08076e975c72003abda096c0bd0cd7b8880baba22e227f7d3d",
+    "bytes": 625940,
+    "license": "Apache-2.0"
+  },
+  {
+    "path": "vendor/shotcraft/demos/_textures/wbr-full.png",
+    "url": "https://raw.githubusercontent.com/Vincentwei1021/video-shotcraft/075b548c2405a07b77129eb448b0b504fc60dea3/demos/_textures/wbr-full.png",
+    "sha256": "2c54aab8ce760e04ecf1ce5b759cf8ee70759b8f9f9e06865bd6413e66a7a8f4",
+    "bytes": 501836,
+    "license": "Apache-2.0"
+  },
+  {
+    "path": "vendor/shotcraft/workbench/docs/card-preview.png",
+    "url": "https://raw.githubusercontent.com/Vincentwei1021/video-shotcraft/075b548c2405a07b77129eb448b0b504fc60dea3/workbench/docs/card-preview.png",
+    "sha256": "303061c102921440b9575bc7a18a49993260281e36ac9aa78fbdcfa6a863d66b",
+    "bytes": 102601,
+    "license": "Apache-2.0"
+  },
+  {
+    "path": "vendor/shotcraft/workbench/docs/inspector.png",
+    "url": "https://raw.githubusercontent.com/Vincentwei1021/video-shotcraft/075b548c2405a07b77129eb448b0b504fc60dea3/workbench/docs/inspector.png",
+    "sha256": "5cbf3267d827cde0f8ee057de04325dfd885ae76e16cb566010d256caca95b26",
+    "bytes": 40050,
+    "license": "Apache-2.0"
+  },
+  {
+    "path": "vendor/shotcraft/workbench/docs/library-cards.png",
+    "url": "https://raw.githubusercontent.com/Vincentwei1021/video-shotcraft/075b548c2405a07b77129eb448b0b504fc60dea3/workbench/docs/library-cards.png",
+    "sha256": "e3d18e27a1df3e09675d40466cc979607b1b4309b800dd4ca1374ba7c1d8fed1",
+    "bytes": 58602,
+    "license": "Apache-2.0"
+  },
+  {
+    "path": "vendor/shotcraft/workbench/docs/library-media.png",
+    "url": "https://raw.githubusercontent.com/Vincentwei1021/video-shotcraft/075b548c2405a07b77129eb448b0b504fc60dea3/workbench/docs/library-media.png",
+    "sha256": "8fc65b7d7c615b19108d6d71c4680d85a93ed93ca48d5d12f47b0c794e3cab68",
+    "bytes": 72954,
+    "license": "Apache-2.0"
+  },
+  {
+    "path": "vendor/shotcraft/workbench/docs/library-sfx.png",
+    "url": "https://raw.githubusercontent.com/Vincentwei1021/video-shotcraft/075b548c2405a07b77129eb448b0b504fc60dea3/workbench/docs/library-sfx.png",
+    "sha256": "6aa037b4f6a7bdeacff8300ad8fac4484e5c18ef17381bdfff2d292a79f4295e",
+    "bytes": 37779,
+    "license": "Apache-2.0"
+  },
+  {
+    "path": "vendor/shotcraft/workbench/docs/overview.png",
+    "url": "https://raw.githubusercontent.com/Vincentwei1021/video-shotcraft/075b548c2405a07b77129eb448b0b504fc60dea3/workbench/docs/overview.png",
+    "sha256": "7a9225c95f28dbeec436f2c454c49028954b3a2c2d13064d1d2d7bf2e72cf4aa",
+    "bytes": 460573,
+    "license": "Apache-2.0"
+  },
+  {
+    "path": "vendor/shotcraft/workbench/docs/preview.png",
+    "url": "https://raw.githubusercontent.com/Vincentwei1021/video-shotcraft/075b548c2405a07b77129eb448b0b504fc60dea3/workbench/docs/preview.png",
+    "sha256": "a57c54aa626a17f87ee3671b9d7c1461969cc851427bd0303363e55e8c110e61",
+    "bytes": 237239,
+    "license": "Apache-2.0"
+  },
+  {
+    "path": "vendor/shotcraft/workbench/docs/timeline.png",
+    "url": "https://raw.githubusercontent.com/Vincentwei1021/video-shotcraft/075b548c2405a07b77129eb448b0b504fc60dea3/workbench/docs/timeline.png",
+    "sha256": "3bde5335e91bd2db6b9507cff307d20d31c4b98c90354c51d68496944b70516e",
+    "bytes": 76080,
+    "license": "Apache-2.0"
+  },
+  {
+    "path": "vendor/shotcraft/workbench/docs/topbar.png",
+    "url": "https://raw.githubusercontent.com/Vincentwei1021/video-shotcraft/075b548c2405a07b77129eb448b0b504fc60dea3/workbench/docs/topbar.png",
+    "sha256": "601e3427e9c23015a6a2bb94854e6231e8ef05982fffc0863f5b0efc4558c8bb",
+    "bytes": 13145,
+    "license": "Apache-2.0"
+  }
+]

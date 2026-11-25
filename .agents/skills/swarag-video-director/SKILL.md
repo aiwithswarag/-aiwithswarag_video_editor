@@ -1,6 +1,6 @@
 ---
 name: swarag-video-director
-description: Edit and finish real videos locally with Swarag's 51 effects, word-timed captions, pause removal, dialogue cleanup, and social MP4 exports. Use when the user supplies footage or a local video path and asks for an edited video. Requires local Python/FFmpeg execution; a normal chat without execution tools cannot render.
+description: Produce and finish videos locally from footage, scripts, websites or design assets; create short clips from longer recordings. Uses Swarag's effects, captions, motion studio and local narration. Requires authorized local execution; ordinary web-only chat cannot run this renderer.
 ---
 
 # Swarag Video Director
@@ -12,6 +12,19 @@ Deliver the complete edited MP4. Use the user's recorded face and voice. Never r
 The repository is three parents above this skill folder when used in place. An installed copy has `installation.json` containing its local repository root. The helper `scripts/run.py` locates the repository, selects its `.venv` interpreter, and forwards arguments to `python -m swarag`. On Windows, `<root>/Swarag.ps1` is also an entry point. Run `doctor` before the first edit; use `<root>/Setup.ps1` if the runtime is missing. Perform the commands for the user; do not ask them to write JSON or use a terminal.
 
 ## Editing workflow
+
+For multi-scene productions, script-led videos, web/design imports, motion timelines
+or long-to-short requests, first read `<root>/docs/production.md`. Use `catalog` for
+the current 51 effects, 10 caption styles and 150 motion shots. Prefer version 2
+projects for multiple scenes and separately composed formats. The studio and
+local MCP tools share persistent jobs; poll to completion and inspect the actual
+exports. Run operations for the user rather than asking them to author JSON.
+Do not present imported demonstration metrics or sample copy as real evidence.
+
+For 3D product shots, logo reveals or procedural character scenes, read
+`<root>/docs/blender.md`. Submit the `blender` job, inspect its checked clips,
+then finish them as video scenes in a production project. Keep the user's real
+presenter and recorded voice when those are the requested source.
 
 1. Inspect the actual file with `inspect INPUT`. Inspect representative frames. Transcribe locally with `transcribe INPUT OUTPUT.words.json`; verify names and quotations against the audio and supplied script. The first use downloads a speech model; media processing stays local. Use `--offline` once cached.
 2. Read `<root>/docs/plan.md` for the edit schema and `<root>/docs/effects.md` for options. All requested times and transcript words refer to the ORIGINAL input. The pipeline remaps effects, caption words, and audio cues after cuts. Do not remap them manually a second time.
@@ -25,6 +38,6 @@ The repository is three parents above this skill folder when used in place. An i
 - The product includes 51 effects plus documented variants; do not promise the separately advertised commercial studio's assets.
 - `wave-trim` is a visual waveform animation sourced from real audio. Actual pause removal is `trim.silence` or explicit `trim.keep`.
 - The original effect catalog contains aggressive styles. Preserve availability without using all effects in one edit. Face tracking and segmentation are imperfect; inspect hair/hand edges and every graphic crossing the speaker.
-- Captions support `clean`, `boxed`, and word-highlighted `emphasis`; automatic placement samples face position and requires visual review on moving subjects. Source audio stays recognizable, but is re-encoded and optionally processed.
+- Captions support three ASS styles and seven local animated styles; consult the catalogue. Automatic placement samples face position and requires visual review on moving subjects. Source audio stays recognizable, but is re-encoded and optionally processed.
 - Keep footage, scripts, transcripts, plans, and rendered outputs private and out of Git. A request to edit video does not authorize publication or social posting.
 - Render on the local machine. No Claude account or OpenAI API key is required for the renderer. ChatGPT/Codex needs authorized local execution; web-only ChatGPT needs a separate supported computer/connector integration.

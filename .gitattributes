@@ -8,3 +8,17 @@
 *.ttf binary
 *.onnx binary
 *.tflite binary
+*.js text eol=lf
+*.mjs text eol=lf
+*.ts text eol=lf
+*.tsx text eol=lf
+*.json text eol=lf
+*.yaml text eol=lf
+*.toml text eol=lf
+*.lock text eol=lf
+*.rs text eol=lf
+*.html text eol=lf
+*.css text eol=lf
+# Preserve the exact downloaded license bytes used by the asset checksum lock.
+fonts/*.txt -text whitespace=-blank-at-eol
+vendor/** whitespace=-blank-at-eof,-blank-at-eol

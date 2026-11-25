@@ -1,0 +1,39 @@
+{
+  "name": "swarag-video-director",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Swarag Ravikumar's local video production studio",
+  "scripts": {
+    "studio": "remotion studio studio/index.tsx",
+    "build": "remotion bundle studio/index.tsx",
+    "typecheck": "tsc --noEmit",
+    "build:workbench": "vite build --config studio/workbench.vite.ts"
+  },
+  "dependencies": {
+    "@react-three/fiber": "9.6.1",
+    "@remotion/bundler": "4.0.484",
+    "@remotion/cli": "4.0.484",
+    "@remotion/google-fonts": "4.0.484",
+    "@remotion/motion-blur": "4.0.484",
+    "@remotion/player": "4.0.484",
+    "@remotion/renderer": "4.0.484",
+    "@remotion/three": "4.0.484",
+    "@remotion/zod-types": "4.0.484",
+    "react": "19.2.7",
+    "react-dom": "19.2.7",
+    "remotion": "4.0.484",
+    "three": "0.185.1",
+    "zod": "4.3.6",
+    "zustand": "5.0.11",
+    "puppeteer-core": "23.11.1"
+  },
+  "devDependencies": {
+    "@types/node": "24.10.1",
+    "@types/react": "19.2.17",
+    "@types/react-dom": "19.2.3",
+    "@types/three": "0.185.0",
+    "@vitejs/plugin-react": "4.3.4",
+    "typescript": "5.9.3",
+    "vite": "6.4.1"
+  }
+}

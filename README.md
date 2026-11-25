@@ -4,7 +4,15 @@
 
 A local video editing and finishing workflow by **Swarag Ravikumar · @aiwithSwarag**.
 Give ChatGPT Work or Codex your footage and describe the edit. Python and FFmpeg
-render the complete MP4 on your computer.
+render the complete MP4 on your computer. The v2 studio combines the credited
+foundations into a local production workflow for footage, scripts, websites,
+design assets and long-to-short editing.
+
+**Open `Open-Studio.cmd` after setup** for creation forms, a searchable effect
+library, the motion timeline, persistent jobs, playback and downloads. See the
+[production guide](docs/production.md) for supported workflows and their limits.
+The [capability checklist](docs/capabilities.md) maps every supplied repository
+to its integration, completed checks and remaining boundaries.
 
 ## Use it with ChatGPT
 
@@ -31,8 +39,14 @@ connection to your computer; uploading this repository alone is not a backend.
 
 - 51 effects, aliases, and five additionally tested looks. [Catalog](docs/effects.md)
 - Local word timestamps, transcript JSON, and SRT sidecars.
-- Clean, boxed, and active-word emphasis captions with measured line wrapping
-  and sampled face-aware placement.
+- Ten caption styles, including seven animated styles rendered in local Chromium,
+  measured line wrapping and sampled face-aware placement.
+- 150 imported motion shots and a visual multi-track motion timeline.
+- Multi-scene productions composed separately for four aspect ratios.
+- Local Kokoro narration, real website capture and authorized Figma frame import.
+- Local Blender scene compilation, product/device/logo shots and verified 3D clips.
+- Long-to-short candidates, explicit clip selection, crop/pad/tracked reframing.
+- A persistent local queue, cancel/resume controls, CLI and stdio MCP interface.
 - Explicit cuts or conservative silence removal, with synchronized remapping
   of effects, caption words, and audio cues.
 - Camera grading before graphics, dialogue cleanup, two-pass loudness
@@ -58,6 +72,11 @@ python scripts/fx.py orbit input.mp4 output.mp4 --start 3 --end 6
 
 See [edit plans](docs/plan.md), [verification notes](docs/validation.md), and
 [third-party notices](THIRD_PARTY_NOTICES.md).
+
+Use `Setup.ps1 -Blender` to install the optional portable 3D renderer and
+`Setup.ps1 -Native` for FFrames. The [3D guide](docs/blender.md) describes the
+shared job workflow. Public demo textures and extra fonts download from
+checksum-locked sources during setup and stay local afterward.
 
 ## Quality and privacy
 

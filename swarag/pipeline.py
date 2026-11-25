@@ -31,7 +31,7 @@ def load_plan(path):
 
 def normalize_plan(raw, base=Path.cwd()):
     plan = copy.deepcopy(raw)
-    allowed = {"version", "input", "output", "effects", "captions", "audio", "trim", "grade", "width", "fps", "exports"}
+    allowed = {"version", "input", "output", "effects", "captions", "audio", "trim", "grade", "width", "fps", "exports", "canvas", "fit", "focus"}
     if set(plan) - allowed: raise ValueError(f"Unknown plan fields: {sorted(set(plan)-allowed)}")
     nested = {
         "captions": {"enabled", "words", "style", "position", "model", "language", "offline"},
@@ -62,7 +62,7 @@ def normalize_plan(raw, base=Path.cwd()):
     return plan
 
 
-def prepare(source, destination, info, keeps, width, fps, grade):
+def prepare(source, destination, info, keeps, width, fps, grade, canvas=None, fit='contain', focus=.5):
     if grade not in ("natural", "none", "warm", "cool", "bw"): raise ValueError("Unknown grade")
     video_filters = []
     if info.get("color_transfer") in ("smpte2084", "arib-std-b67"):
@@ -72,6 +72,12 @@ def prepare(source, destination, info, keeps, width, fps, grade):
     elif grade == "cool": video_filters.append("colorbalance=rs=-.015:bs=.025")
     elif grade == "bw": video_filters.append("hue=s=0")
     scale = f"scale={width}:-2:flags=lanczos:out_color_matrix=bt709" if info["width"] <= info["height"] else f"scale=-2:{width}:flags=lanczos:out_color_matrix=bt709"
+    if canvas:
+        w, h = canvas
+        if fit == 'cover':
+            scale = f"scale={w}:{h}:force_original_aspect_ratio=increase:force_divisible_by=2:flags=lanczos,crop={w}:{h}:(iw-ow)*{focus}:(ih-oh)/2"
+        else:
+            scale = f"scale={w}:{h}:force_original_aspect_ratio=decrease:force_divisible_by=2:flags=lanczos,pad={w}:{h}:(ow-iw)/2:(oh-ih)/2:color=0x101C30"
     video_filters += [scale, "setsar=1", f"fps={fps}", "format=yuv420p"]
     graph, streams = [], []
     # Split once to make graph ownership explicit for many cuts.
@@ -85,7 +91,10 @@ def prepare(source, destination, info, keeps, width, fps, grade):
         streams.append(f"[v{i}]")
         if info["audio"]:
             a = f"ai{i}" if n > 1 else "0:a:0"
-            graph.append(f"[{a}]atrim=start={start}:end={end},asetpts=PTS-STARTPTS,aresample=48000,apad,atrim=duration={end-start}[a{i}]")
+            # Short anti-click ramps adapted from Vaibhav's MIT apply_keep helper.
+            fade = min(.012, (end-start)/4) if n > 1 else 0
+            ramp = f",afade=t=in:d={fade},afade=t=out:st={max(0,end-start-fade)}:d={fade}" if fade else ''
+            graph.append(f"[{a}]atrim=start={start}:end={end},asetpts=PTS-STARTPTS,aresample=48000,apad,atrim=duration={end-start}{ramp}[a{i}]")
             streams.append(f"[a{i}]")
     audio_out = "[aout]" if info["audio"] else ""
     graph.append("".join(streams) + f"concat=n={n}:v=1:a={int(info['audio'])}[joined]{audio_out}")
@@ -111,6 +120,15 @@ def edit(plan, *, overwrite=False):
     width = int(number(plan.get("width", 1080), "resolution", 128, 4320))
     if width % 2: raise ValueError("Resolution must be even")
     fps = number(plan.get("fps", min(info["fps"],30)), "fps", 1, 120)
+    canvas = plan.get('canvas')
+    if canvas:
+        if not isinstance(canvas, list) or len(canvas) != 2:
+            raise ValueError('canvas requires [width, height]')
+        canvas = [int(number(v, 'canvas dimension', 128, 7680)) for v in canvas]
+        if any(v % 2 for v in canvas): raise ValueError('Canvas dimensions must be even')
+    fit = plan.get('fit', 'contain')
+    if fit not in ('contain', 'cover'): raise ValueError('fit must be contain or cover')
+    focus = number(plan.get('focus', .5), 'crop focus', 0, 1)
     effects = validate_effects(plan.get("effects", []), info["duration"])
     trim = plan.get("trim", {})
     if trim.get("keep") and trim.get("silence"): raise ValueError("Choose explicit keep ranges or silence removal, not both")
@@ -159,13 +177,13 @@ def edit(plan, *, overwrite=False):
             words = remap_items(words, keeps, "s", "e")
         print("Preparing camera footage and synchronized cuts", flush=True)
         prepared = work/"prepared.mkv"
-        prepare(source, prepared, info, keeps, width, fps, plan.get("grade", "natural"))
+        prepare(source, prepared, info, keeps, width, fps, plan.get("grade", "natural"), canvas, fit, focus)
         prepared_info = probe(prepared)
         duration = prepared_info["duration"]
         visual = prepared
         if timed_effects:
             visual = work/"effects.mp4"
-            render_report = render(prepared, visual, timed_effects, width=width, fps=fps)
+            render_report = render(prepared, visual, timed_effects, width=min(prepared_info['width'],prepared_info['height']), fps=fps)
         args = ["-y", "-i", visual]
         if has_audio:
             print("Mixing dialogue and requested sound design", flush=True)
@@ -173,19 +191,27 @@ def edit(plan, *, overwrite=False):
             args += ["-i", work/"finished.wav"]
         filters = []
         position = None
+        from .browser import ANIMATED_CAPTIONS
+        animated = captions.get('style', 'clean') in ANIMATED_CAPTIONS
         if words:
             position = captions.get("position", "auto")
             if position == "auto": position = caption_position(prepared, prepared_info["width"], prepared_info["height"])
-            write_ass(work/"captions.ass", words, width=prepared_info["width"], height=prepared_info["height"], style=captions.get("style","clean"), position=position)
-            (work/"fonts").mkdir()
-            shutil.copy2(ROOT/"fonts"/"Inter.ttf", work/"fonts"/"Inter.ttf")
-            filters.append("subtitles=captions.ass:fontsdir=fonts")
+            if not animated:
+                write_ass(work/"captions.ass", words, width=prepared_info["width"], height=prepared_info["height"], style=captions.get("style","clean"), position=position)
+                (work/"fonts").mkdir()
+                shutil.copy2(ROOT/"fonts"/"Inter.ttf", work/"fonts"/"Inter.ttf")
+                filters.append("subtitles=captions.ass:fontsdir=fonts")
         args += ["-map", "0:v:0"]
         if has_audio: args += ["-map", "1:a:0", "-c:a", "aac", "-b:a", "192k"]
         if filters: args += ["-vf", ",".join(filters)]
         args += ["-c:v", "libx264", "-crf", "17", "-preset", "medium", "-pix_fmt", "yuv420p", "-x264-params", "colorprim=bt709:transfer=bt709:colormatrix=bt709", "-color_primaries", "bt709", "-color_trc", "bt709", "-colorspace", "bt709", "-t", str(duration), "-movflags", "+faststart", work/"master.mp4"]
         print("Encoding and verifying the master", flush=True)
         ffmpeg(args, cwd=work)
+        if words and animated:
+            from .browser import animated_captions
+            print('Rendering animated captions locally', flush=True)
+            animated_captions(work/'master.mp4', work/'animated.mp4', words, style=captions['style'], position=position)
+            os.replace(work/'animated.mp4', work/'master.mp4')
         reports = [verify_video(work/"master.mp4", expected_duration=duration, expected_audio=has_audio)]
         staged = [work/"master.mp4"]
         for profile in plan.get("exports", []):

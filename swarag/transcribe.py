@@ -4,13 +4,12 @@ import os
 import tempfile
 import wave
 import numpy as np
-from .runtime import ROOT, probe, write_json, ffmpeg
+from .runtime import ROOT, probe, write_json, ffmpeg, audio_info
 from .timeline import validate_words
 
 
 def transcribe(source, output, *, model="small", language=None, offline=False):
-    if not probe(source)["audio"]:
-        raise ValueError("Cannot transcribe a video without audio")
+    audio_info(source)
     from faster_whisper import WhisperModel
     cache = Path(os.environ.get("SWARAG_MODEL_CACHE", ROOT / ".cache" / "whisper"))
     cache.mkdir(parents=True, exist_ok=True)

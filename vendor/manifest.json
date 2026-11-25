@@ -1,0 +1,2485 @@
+{
+  "version": 1,
+  "components": [
+    {
+      "id": "captions",
+      "repository": "https://github.com/Vibha-Ramprakash/claude-caption-styles",
+      "reference_commit": "c1a594de6552f63f5c0f0169a0211276bacd97af",
+      "license": "MIT",
+      "files": [
+        {
+          "path": "LICENSE",
+          "upstream_sha256": "8861371a973df57f8e20fdec94cbdc185cebcbf1140b3c336e849c1e4768fbe6"
+        },
+        {
+          "path": "captions.js",
+          "upstream_sha256": "d1e66d555753e2de68a21297fa4dae3a75f45146be3fbb916bffcd4d3282fe40"
+        },
+        {
+          "path": "render.html",
+          "upstream_sha256": "d4b810f0faf73e5e01a997f82ecd8a208d6efcc0453be9cc717379b766159673"
+        }
+      ]
+    },
+    {
+      "id": "motion",
+      "repository": "https://github.com/haidrrrry/claude-remotion-skill",
+      "reference_commit": "1dcbe5e3fc6cf970bd10d3cc05f0a8a5d19d0383",
+      "license": "MIT",
+      "files": [
+        {
+          "path": "LICENSE",
+          "upstream_sha256": "e9cb352fbe6212007b61e7c43982e4741852b1e467fe07093256ec04228f2b85"
+        },
+        {
+          "path": "examples/src/components/Layers.tsx",
+          "upstream_sha256": "137417b06e86c5c28ede02a27422ebf5a7201eac46744e8b110e97a369ffeee4"
+        },
+        {
+          "path": "examples/src/components/Motion.tsx",
+          "upstream_sha256": "a3b37ba7f03df5a1a88d60a548c271e9ef42a548ca3b3da752f08afca0c8b2db"
+        },
+        {
+          "path": "examples/src/theme.ts",
+          "upstream_sha256": "d4fbc8f353cac9803149e30a0ee78ed0f47cb8b6487d0362dd74a13d175a1e17"
+        },
+        {
+          "path": "examples/scripts/gen-sfx.mjs",
+          "upstream_sha256": "a8621cbd76535abb3d09f05e6ad3836549fbd1f6213ac802c2a587be7c1d1344"
+        },
+        {
+          "path": "examples/scripts/gen-track.mjs",
+          "upstream_sha256": "9198ce558adc544677c051edd0559581fb8b02f33d3c27c94d0f15344755b692"
+        },
+        {
+          "path": "remotion-motion-graphics/references/design-rules.md",
+          "upstream_sha256": "cd101a35bb81c4ab58871a7514216a508d355ea65332d682214012952c1489f9"
+        },
+        {
+          "path": "remotion-motion-graphics/references/motion-patterns.md",
+          "upstream_sha256": "3499916cdf80226fe3ed53a367dcb072088d08b40494314eb7c38c2f8aaca939"
+        }
+      ]
+    },
+    {
+      "id": "director",
+      "repository": "https://github.com/V413havai/vaibhav-video-editor",
+      "reference_commit": "a6056dfdb2d86290f2a1b0b6c2dd89627c6771bd",
+      "license": "MIT",
+      "files": [
+        {
+          "path": "LICENSE",
+          "upstream_sha256": "5001a09f96919accb3ed1b3ca1b9f297cceab2112323c77827e4fdaa7f9f4d7b"
+        },
+        {
+          "path": "scripts/apply_keep.py",
+          "upstream_sha256": "501bfdd1a67bd7afcf6f521098d7747feda9cc0ef07cd0b70d14df78504f4051"
+        },
+        {
+          "path": "scripts/check_words.py",
+          "upstream_sha256": "bd503649d457db117e6d989282cc4ea35012f957517a654aa8ec5f52ecb3647b"
+        },
+        {
+          "path": "scripts/sound_mix.py",
+          "upstream_sha256": "afc22fbe21f76e8c80c5d05a590cbfe8bf76c24568d1b10e74edc0c7fc518172"
+        },
+        {
+          "path": "scripts/voice_lines.py",
+          "upstream_sha256": "ee98be5dad0de21700f40cc2604ed2130ba6a710ffcd83c462065bde0cd53068"
+        },
+        {
+          "path": "references/beat-map.md",
+          "upstream_sha256": "aef4f5c60202f5527f136f55fc00963a0f75e7c7d895cdfdd5fdc4b098f8c3c3"
+        },
+        {
+          "path": "references/house-style.md",
+          "upstream_sha256": "8a1a7d9287c77b22fc3544b0e41ebe7455a35f9808aeffba95349c7a9e818d13"
+        },
+        {
+          "path": "references/quality-check.md",
+          "upstream_sha256": "f41adcef5c35221e86cccecff7d3b1679ab19ecaff57f6704dd506d519c5293f"
+        },
+        {
+          "path": "references/toolkit.md",
+          "upstream_sha256": "8c54eab8123239f69c6a29e4fcd8ba225f88e16924723513047fe9671de27f1f"
+        },
+        {
+          "path": "references/transitions-sound.md",
+          "upstream_sha256": "85dbaff71e50bd85b8c747eb05f367c8132817bf7245861367061627c23f6ac0"
+        },
+        {
+          "path": "references/styles/kinetic-promo.md",
+          "upstream_sha256": "00f1d7fd20d84350635313b17d9f36fd8f6d89a49ad5ae43419bbad9039d7c24"
+        },
+        {
+          "path": "references/styles/nick-saraev.md",
+          "upstream_sha256": "792ed60b22a10f5e7b90dd41bba251c749581e285718dc61706d7ec42fc6847d"
+        }
+      ]
+    },
+    {
+      "id": "toolkit",
+      "repository": "https://github.com/digitalsamba/claude-code-video-toolkit",
+      "reference_commit": "a89a32078bf1bad0107a43c228de38ced2baee89",
+      "license": "MIT",
+      "files": [
+        {
+          "path": "LICENSE",
+          "upstream_sha256": "873922e47d1d974a6417ee28e69a55e1d186910b1141f85d265b637b70f62c67"
+        },
+        {
+          "path": "tools/highlights.py",
+          "upstream_sha256": "da14c416ec1f4426caa9761ec5ca4c01842e469fd2f57158a930d3b8e8aef5bb"
+        },
+        {
+          "path": "tools/cutdown.py",
+          "upstream_sha256": "ee9c5cb03324384c11748ed0605907fa4f821f3fc2f5cb4c0ed7b81712125892"
+        },
+        {
+          "path": "tools/cutdown_tracking.py",
+          "upstream_sha256": "edee306079eaec75cb615f7f6a151da3ec0c57369ee78b27e759748b50adabd0"
+        },
+        {
+          "path": "tools/media_ops.py",
+          "upstream_sha256": "94089bdb4984958c6d04d42a5d4957c1f97bc77e2707a4232c9430565b075273"
+        },
+        {
+          "path": "tools/transcript.py",
+          "upstream_sha256": "960889e5aad3da2aefd5e2124fabb433d38f9069b7dfea2d7733a5e68a280f29"
+        },
+        {
+          "path": "tools/win_encoding.py",
+          "upstream_sha256": "2f73bf14dff1b5bb46babc2000fa22bf8266e894426781a711845afd448ad3b3"
+        },
+        {
+          "path": "tools/sync_check.py",
+          "upstream_sha256": "002cad64903ac88a9b548fd2e218c513aeda4bab82d38b27b26b26529df0aca2"
+        },
+        {
+          "path": "tools/contact_sheet.py",
+          "upstream_sha256": "3ab6b042bae9e2b00c208b5e05e62d5868f69fdd6557bf47391d0bf44a2a74e2"
+        },
+        {
+          "path": "tools/pacing.py",
+          "upstream_sha256": "563958d5696da283d82e1025c204e7af66f35073c9135c0ed1c6b620c2733d85"
+        },
+        {
+          "path": "tools/blender_render.py",
+          "upstream_sha256": "ca73175562a28a5095690993251d9c24c6a7ea70517c199c8aeb3bee7959f37c"
+        },
+        {
+          "path": "lib/blender/acting.py",
+          "upstream_sha256": "0caee5ba78d1dca9a585a4faec6445d60eab90119c31885e235155adbd0faeb6"
+        },
+        {
+          "path": "lib/blender/cameras.py",
+          "upstream_sha256": "81dcf89d6f02292934b503597bfc70eabf25ad7692715fae29a5afbe60b3754a"
+        },
+        {
+          "path": "lib/blender/cast.py",
+          "upstream_sha256": "0e647811b15dfbe18a9197256c250c11dc2075bfe9a32ba793c8de600fdce7a5"
+        },
+        {
+          "path": "lib/blender/character.py",
+          "upstream_sha256": "4d495e99c1424ad55dd5e54ad0c92f605f97c16e99924d7673e1ff8bea4ae492"
+        },
+        {
+          "path": "lib/blender/compile.py",
+          "upstream_sha256": "9b28a808240cc744d966d34a6d96ec653aa0ddea57a15353da3aa33f5c6e09ff"
+        },
+        {
+          "path": "lib/blender/face.py",
+          "upstream_sha256": "0b46b50cb929fae4ad42ded7ba93c5d72f332b55d9c385e8762a4c1caeeac239"
+        },
+        {
+          "path": "lib/blender/fit_model.py",
+          "upstream_sha256": "dc4a18e6d2dd5d9f7a62320a9c3894f1c31c91aecfd010b33f5c8452f75ab00b"
+        },
+        {
+          "path": "lib/blender/hall.py",
+          "upstream_sha256": "7bc1671fa1ce85ba587a50ffc5a6832fdba3800655845eb767bb4ec0729bda1d"
+        },
+        {
+          "path": "lib/blender/hands.py",
+          "upstream_sha256": "5c920d16fa7e48c06b83a2dd23bf8621114dc0b5f0f79ce14f7824e22b270942"
+        },
+        {
+          "path": "lib/blender/kit.py",
+          "upstream_sha256": "8b7f745806f7dedb476acc313416e8540e0a80046b106ea5ef45ae61b526c534"
+        },
+        {
+          "path": "lib/blender/kitchen.py",
+          "upstream_sha256": "cdee33f27d522fd510427fb77ab1c7b7a5042df06eee64698300e330f5a70dd2"
+        },
+        {
+          "path": "lib/blender/logo.py",
+          "upstream_sha256": "83edc97b80a2858c560106f19f741696491c8b4244d2e5322b2388e5760b01e0"
+        },
+        {
+          "path": "lib/blender/motion.py",
+          "upstream_sha256": "458118853f904b8fc37a7b2e604997ecb83e48127620c67ce7228878024ac945"
+        },
+        {
+          "path": "lib/blender/sets.py",
+          "upstream_sha256": "d95bb4654807ac51d7d19b7f1c4f2bb312ef086cefa4a407e961bb72c96781e2"
+        },
+        {
+          "path": "lib/blender/sound.py",
+          "upstream_sha256": "f745a574846ade9fe618dfe8ab3eb756f8ed658cceb6888c813350a8e9a357e8"
+        },
+        {
+          "path": "lib/blender/studio.py",
+          "upstream_sha256": "cb6708091c3c301d95355b901400c3190c24f4997ec36e179464409f8b2ba998"
+        },
+        {
+          "path": "lib/blender/svg.py",
+          "upstream_sha256": "ee7041773b391999b45a3b29d77e37f3d396369f8e9e7ff0375b52c72182b43c"
+        },
+        {
+          "path": "lib/blender/timeline.py",
+          "upstream_sha256": "9e4d8083a5e089f5a5e84775d21407e95a0568676ec98212427fe5e8d107cbc9"
+        },
+        {
+          "path": "docs/blender.md",
+          "upstream_sha256": "a52b73072ad65f670e3f1d7521ccd30d48c89245efc88553d0470d3569406506"
+        },
+        {
+          "path": ".claude/skills/blender/SKILL.md",
+          "upstream_sha256": "2a9e913305e1e6947326216e29cadc6b5d50915a5d96db1ecb25f7b135221df2"
+        }
+      ]
+    },
+    {
+      "id": "fframes",
+      "repository": "https://github.com/dmtrKovalenko/fframes",
+      "reference_commit": "1cb19402df8d734a0a9511832b37c646f68a9226",
+      "license": "MIT",
+      "files": [
+        {
+          "path": "LICENSE.txt",
+          "upstream_sha256": "648577feb8515d23cb9c762aafcb295397bc2f3a88f0dc3358c9eafc64c48d33"
+        },
+        {
+          "path": "cargo-fframes/templates/build.rs",
+          "upstream_sha256": "19224bf42f8e0c3abc61a77ee8d953a921f4af73241a31b9fe1d7025f1551132"
+        },
+        {
+          "path": "cargo-fframes/templates/Cargo.toml.tmpl",
+          "upstream_sha256": "15f252de12371a7c7a076b99f62b6f2a7f1838833acec6ac436354ef8b6a482b"
+        },
+        {
+          "path": "cargo-fframes/templates/DMSans-Medium.ttf",
+          "upstream_sha256": "4f6a909db85e054e53cd180fe781cfe048416cdd87f7365ac2871c8d646a9033"
+        },
+        {
+          "path": "cargo-fframes/templates/gitignore.tmpl",
+          "upstream_sha256": "9e0923499190fbecfbb8b57d13fd85bb737043af0177322e09300db769a04f68"
+        },
+        {
+          "path": "cargo-fframes/templates/lib_multi_scene.rs.tmpl",
+          "upstream_sha256": "4a6150d37e089af424d7e92764b44f43e1ece8f7941cc67bc4198ea9de5c4280"
+        },
+        {
+          "path": "cargo-fframes/templates/lib_single_scene.rs.tmpl",
+          "upstream_sha256": "78d1ff21e200f50d9cc08c6ca2fa0e0f3c57d4068fd5192822e27b1c9215a2a4"
+        },
+        {
+          "path": "cargo-fframes/templates/main_cpu.rs.tmpl",
+          "upstream_sha256": "a354c0da295411a3cacfcd4cd8dad1f57a5ffe2b0b5b052a74db8a2042319cbd"
+        },
+        {
+          "path": "cargo-fframes/templates/main_skia.rs.tmpl",
+          "upstream_sha256": "5132e8d96d4adfc81bdd067c5d0e72baed71d53ae9562d5b8c0e67e3ca64323e"
+        },
+        {
+          "path": "cargo-fframes/templates/README.md.tmpl",
+          "upstream_sha256": "64375dcf5bd82c558f1bbf8f907987b0fa25461ffa58f7dfe6baaf7150073033"
+        },
+        {
+          "path": "cargo-fframes/templates/standalone.toml.tmpl",
+          "upstream_sha256": "ba29c3f224ae39c47e9f17b541a2d3a3973620690c4e3f37dc480b7277a374df"
+        },
+        {
+          "path": "skills/fframes-video/references/3d.md",
+          "upstream_sha256": "09e47ef2ba38bacbeeff8d22c3930a0191387803b39261288ffff50a13e58a5b"
+        },
+        {
+          "path": "skills/fframes-video/references/api.md",
+          "upstream_sha256": "88e51899cb62d9178f5fe26eefad8c189180f4d5cc1c5800f7b1bc1b4e86fc79"
+        },
+        {
+          "path": "skills/fframes-video/references/audio.md",
+          "upstream_sha256": "0a42591abcbb665329d640a1e226afd9b2ebc25c7d02ace518edb950c59ef199"
+        },
+        {
+          "path": "skills/fframes-video/references/captions.md",
+          "upstream_sha256": "e84555b2e14ba3aa64bfdcc34993e63b962e93745281c0f36faddcf7c5d1426d"
+        },
+        {
+          "path": "skills/fframes-video/references/design.md",
+          "upstream_sha256": "59d605f773750be8f2176ea273b491ee47b5eaeec42c1893e7cf39012e6b21fb"
+        }
+      ]
+    },
+    {
+      "id": "shotcraft",
+      "repository": "https://github.com/Vincentwei1021/video-shotcraft",
+      "reference_commit": "075b548c2405a07b77129eb448b0b504fc60dea3",
+      "license": "Apache-2.0",
+      "files": [
+        {
+          "path": "LICENSE",
+          "upstream_sha256": "b2ce9877a55547ada9b870150664d1468ff777e67cc9888806a73927d31c5771"
+        },
+        {
+          "path": "demos/README.md",
+          "upstream_sha256": "c658e80f55271316b05fb599ecaed282754e11b712ff77c07642304aebae3a0a"
+        },
+        {
+          "path": "demos/_fixtures/Brand.tsx",
+          "upstream_sha256": "7c2e412276a860605737952143050f2a316dfc95a5bd6ad4c517ebf52ee5adf4"
+        },
+        {
+          "path": "demos/_fixtures/Fixtures.tsx",
+          "upstream_sha256": "e35c3ca4acaa29f745d46661d6e65fee7159eae32a3481649811c9e09317ce87"
+        },
+        {
+          "path": "demos/_fixtures/Look.tsx",
+          "upstream_sha256": "88b97d49a5489126eaaaff2269d02fd491ccbd7f13f3e1d6df764a592635ae28"
+        },
+        {
+          "path": "demos/_fixtures/Motion.tsx",
+          "upstream_sha256": "961a9ce2401e38b5fe22fce7f44d84fc656d76aad0b178082e447feb01494421"
+        },
+        {
+          "path": "demos/_fixtures/PageCam2D.tsx",
+          "upstream_sha256": "36b3b90680df7e99f0ced02f135181d7037f74c33a4f425cc01f7a110d20f69a"
+        },
+        {
+          "path": "demos/_fixtures/Polish.tsx",
+          "upstream_sha256": "21dfe2f36325c07ccaa1a619007e24a2b5b3d6a82030d3c1772de902551c2842"
+        },
+        {
+          "path": "demos/_legacy/manifest.json",
+          "upstream_sha256": "2d246d9d77c67fa49657102c1b8652b744c76d1e2ad4a72919fbeb0c8c67e1b4"
+        },
+        {
+          "path": "demos/_legacy/README.md",
+          "upstream_sha256": "5ddc1a8302d8f021f6ffe2a9452c5e7e672fda57654d41579d976bb3fe88b658"
+        },
+        {
+          "path": "demos/_textures/card1.png",
+          "upstream_sha256": "91e5ff3d3a786eea1ac42f2cb3c6083fae6c3ddf214b80dfa9a7e70d250948f9"
+        },
+        {
+          "path": "demos/_textures/card10.png",
+          "upstream_sha256": "615736608714f4d4162fa2bd1abd557252c933bec5d32ca0975079bdac593f63"
+        },
+        {
+          "path": "demos/_textures/card2.png",
+          "upstream_sha256": "ea6f1bc6b774bbd81be54ea63d8c15a0025f47adfeeedd8529b002832ff70e49"
+        },
+        {
+          "path": "demos/_textures/card3.png",
+          "upstream_sha256": "e8e7331f7b7aaf592f4db54eb28d248ba17cd12fbfa237cd3a959b13b0da92fd"
+        },
+        {
+          "path": "demos/_textures/card4-hires.png",
+          "upstream_sha256": "2d31a711702e7c4a4aea939717338141dbc81c490facea9691705f003e904b26"
+        },
+        {
+          "path": "demos/_textures/card4.png",
+          "upstream_sha256": "26dff0fc4e4efe529c4002ef9703b827ba9d9a00d05cbcc9136bc88d385134ad"
+        },
+        {
+          "path": "demos/_textures/card5.png",
+          "upstream_sha256": "7e548f79350cbc9a8a4f53db550401bacd85b2221112d175378bf46c5090feb1"
+        },
+        {
+          "path": "demos/_textures/card6.png",
+          "upstream_sha256": "c7718be0c1238cd6b66d704e76cf403d92e11182faa6a56901b221066ed4c081"
+        },
+        {
+          "path": "demos/_textures/card7.png",
+          "upstream_sha256": "a0820ad18551c1503a9c4bfb75c74b65381ba428e085b288856cd418f605a233"
+        },
+        {
+          "path": "demos/_textures/card8.png",
+          "upstream_sha256": "fcec883f6fb03ff2313d91f7b647af20fa59451580af387a34d0a1f5088d1b45"
+        },
+        {
+          "path": "demos/_textures/card9.png",
+          "upstream_sha256": "bb508ce0058265fa7175cffe512c10e371121b4548eebdb69ba6ab2b83d6c613"
+        },
+        {
+          "path": "demos/_textures/detail-full.png",
+          "upstream_sha256": "e724db69c405d68a57c8649c102e297969c9fecad233b0896c9c18a13eadd0a5"
+        },
+        {
+          "path": "demos/_textures/float-search.png",
+          "upstream_sha256": "53839d02801f6bc2b2b6e7c801cd73ea0edb20b748d248f3ba845dfba835f222"
+        },
+        {
+          "path": "demos/_textures/float-stats.png",
+          "upstream_sha256": "8a100bd4419c3711dcd2e590a0e122d6c91930670d5bfef1e8c48b979a798cdd"
+        },
+        {
+          "path": "demos/_textures/live-layout.json",
+          "upstream_sha256": "dd99140e7806f0de58c91f98a4a5c2ef0b3e793817b46529e4f9e23b57186869"
+        },
+        {
+          "path": "demos/_textures/nav.png",
+          "upstream_sha256": "889d860e17886d18d7dfeccebabad14da01395e84e8a0bd3447c61249a0d511f"
+        },
+        {
+          "path": "demos/_textures/paper1.png",
+          "upstream_sha256": "50e288d82440174bae60d8ed1c4fbc5c87d24025e06b5c4061d6bb523eb1a906"
+        },
+        {
+          "path": "demos/_textures/paper2.png",
+          "upstream_sha256": "059a8b6b012ff449f935a50034171cd5298971eb90f6258156f602dcc51ed804"
+        },
+        {
+          "path": "demos/_textures/paper3.png",
+          "upstream_sha256": "2f410e9871033a16caeee984a1bacc250727a86c96fde39e9fcc0981e87a2a16"
+        },
+        {
+          "path": "demos/_textures/paper4.png",
+          "upstream_sha256": "5595f9d544467d220a6c9db5c1a28e430df4401976a1c261bc7633216fa326fb"
+        },
+        {
+          "path": "demos/_textures/paper5.png",
+          "upstream_sha256": "50f8797cc13871808c1105b46c9cbc81e7c08c6564d22cbde5255d9589593167"
+        },
+        {
+          "path": "demos/_textures/papers-full.png",
+          "upstream_sha256": "2cc5e7d30d0644859b3f52cb385bb61582eef802a17394ede2687a4b37ed0662"
+        },
+        {
+          "path": "demos/_textures/projects-empty.png",
+          "upstream_sha256": "41fcbff82eb394879a3f2483808b619d9530f05e33dbbb2bedc5d9e3ff3fe4c6"
+        },
+        {
+          "path": "demos/_textures/projects-full.png",
+          "upstream_sha256": "685466cebc1f2c08076e975c72003abda096c0bd0cd7b8880baba22e227f7d3d"
+        },
+        {
+          "path": "demos/_textures/wbr-full.png",
+          "upstream_sha256": "2c54aab8ce760e04ecf1ce5b759cf8ee70759b8f9f9e06865bd6413e66a7a8f4"
+        },
+        {
+          "path": "demos/camera/basic-3d-scene/Basic3DScene.tsx",
+          "upstream_sha256": "2d4ace04bb9762a2cb5e2145bee035b52b094684f1104bec00c0823c506f0d7a"
+        },
+        {
+          "path": "demos/camera/crash-zoom-punch/CrashImpactReal.tsx",
+          "upstream_sha256": "a25a66fa5b0ecefae0bbd9e12ec4251ef0193f05c25c67496b6465bf3257be94"
+        },
+        {
+          "path": "demos/camera/crash-zoom-punch/CrashZoomReal.tsx",
+          "upstream_sha256": "57c76c951193b8b741fbb08ac9035e63044eef0565b3bcfb8d8e27fa0df7f72f"
+        },
+        {
+          "path": "demos/camera/cursor-flyover/CursorFlyover.tsx",
+          "upstream_sha256": "5d26e3224fd1c822cdb863612ad137b344070c1cfc273e8dfd014c3700c777e5"
+        },
+        {
+          "path": "demos/camera/depth-layer-moves/MultiplaneReal.tsx",
+          "upstream_sha256": "e8e37c70be5ff62eaba0000b82886b7c0411a47d9a9fbb8c94e7fee5278017b3"
+        },
+        {
+          "path": "demos/camera/graze-face-tour/GrazeFaceTour.tsx",
+          "upstream_sha256": "9b2848f27d04f8609fffa6fb9a19103feb3e53409399a7c5d32cb959f8a11cfd"
+        },
+        {
+          "path": "demos/camera/overhead-camera-moves/OverheadTabletopDrop.tsx",
+          "upstream_sha256": "c0c8be56ff994e021ca803e0f4277c1199740202bc8e88845cb56b0566f6c882"
+        },
+        {
+          "path": "demos/camera/overhead-camera-moves/TiltReveal.tsx",
+          "upstream_sha256": "5dce23480efe79fdf56a393e62322c4a4228d7e17a382b708a3d01eae2631d41"
+        },
+        {
+          "path": "demos/camera/space-camera-moves/DroneDiveLanding.tsx",
+          "upstream_sha256": "a363f81025bd7d008865198d1881d00e58ff7bbd5264006f79901d9d1d939a91"
+        },
+        {
+          "path": "demos/camera/space-camera-moves/ExplodedView.tsx",
+          "upstream_sha256": "1e33668457721ab90f8d99135dd5d44fd508a20ca0b573f195b790bf5f60706e"
+        },
+        {
+          "path": "demos/camera/steep-tilt-glide/SteepTiltGlide.tsx",
+          "upstream_sha256": "fd217ff6e7a78ea885cd693ebdd550fbad68fcf6c8b54d440d845d8358b4b6ab"
+        },
+        {
+          "path": "demos/camera/tension-camera-moves/BulletTimeFreezeOrbit.tsx",
+          "upstream_sha256": "dff8c86593812fcfb6a40806c4e5afc7e28bc96e797ea1766d8b0157469c2e74"
+        },
+        {
+          "path": "demos/camera/tension-camera-moves/PullBackIsolation.tsx",
+          "upstream_sha256": "21c63b3c6e8a74762cdff6682afb2cf0c4352b4fc02256c1cd987edbb056c7f8"
+        },
+        {
+          "path": "demos/camera/terminal-3d/Terminal3D.tsx",
+          "upstream_sha256": "d90f1e774980fd53e0d74669cf9506e4b13e3ca231ed8a10d6859e7461bfb196"
+        },
+        {
+          "path": "demos/data/before-after-slider-scrub/BeforeAfterSliderScrub.tsx",
+          "upstream_sha256": "ce1f3ada646c2649c2029a1fb1abbd9436667f328b40baf1ebcdc88d4a8b1f0d"
+        },
+        {
+          "path": "demos/data/chart-live-moves/AxisRescaleShockV2.tsx",
+          "upstream_sha256": "30d6c0f033f23b8ba801107560c8af95d50e6affd19ef01652466bd2cd53e863"
+        },
+        {
+          "path": "demos/data/chart-live-moves/OscilloscopeStreamV2.tsx",
+          "upstream_sha256": "e50a149f034ff84ba90828fc7297b37a6c1abc8cbb2bad7817ecc937dcd4bdec"
+        },
+        {
+          "path": "demos/data/chart-live-moves/UnitDotSwarmRegroupV2.tsx",
+          "upstream_sha256": "74a158876239314dbd9c633219b37b86a7a40a915ee12613b6d09d6fb08c9330"
+        },
+        {
+          "path": "demos/data/gauge-readout-moves/NeedleSweepSelftest.tsx",
+          "upstream_sha256": "203b9c4c11f6e1861e0f12134e63c17fbef013472f1c7833775f5c58746d097d"
+        },
+        {
+          "path": "demos/data/gauge-readout-moves/TapeScrollFixedPointer.tsx",
+          "upstream_sha256": "c7c9ed5f4ee77765efd470c56aff0095a948b0be9c0f994fe105b70efa3d38e4"
+        },
+        {
+          "path": "demos/data/scroll-brake-moves/BrakeReticleLock.tsx",
+          "upstream_sha256": "37a1e44ef1ba452c0760561259500f9fe137bb21d0bd56d0cecde906d353c7b3"
+        },
+        {
+          "path": "demos/data/scroll-brake-moves/ChangelogScrollBrake.tsx",
+          "upstream_sha256": "8a3bfe8a7fb53258e8c78f26e041f178b66ce246d50a24837d2016b09e08d7ab"
+        },
+        {
+          "path": "demos/data/timeline-travel/TimelineTravel.tsx",
+          "upstream_sha256": "2512f3702cafba6c6f10feee65639a78c612b67ef9d0253ca75c917b6bad0d73"
+        },
+        {
+          "path": "demos/effects/assemble-then-type-flyin/AssembleThenTypeFlyin.tsx",
+          "upstream_sha256": "ada3917b46dd4d3aae63b8bd2c8188845daa6acb068169d4e999b252d7147f9b"
+        },
+        {
+          "path": "demos/effects/aurora-bloom-bg-flip/AuroraBloomBgFlip.tsx",
+          "upstream_sha256": "32c90797da8de592672d2803cdcf7613e7d2f79c3b87aabd9b02fe9ccc179c58"
+        },
+        {
+          "path": "demos/effects/brand-frame-snap/BrandFrameSnap.tsx",
+          "upstream_sha256": "7281d60b90c5bbdc59fe1de9f08750f8559aeb0679373e3ac062099a110ee8a7"
+        },
+        {
+          "path": "demos/effects/fui-hud-moves/ReticleLockOn.tsx",
+          "upstream_sha256": "e4909eaf38443051e4bfa132492e304f0f50bb1061e654c9ecbd06ba8ade0c2e"
+        },
+        {
+          "path": "demos/effects/glow-flyline-moves/FlylineArc.tsx",
+          "upstream_sha256": "c4f0aba3f9510093bff7327c49f5283ab9d1e0e33e015aa77fc21cf9bce3faff"
+        },
+        {
+          "path": "demos/effects/glow-flyline-moves/GlowOrbAmbient.tsx",
+          "upstream_sha256": "c94b4d32bf051bfb09a3c10249818ae7e2cb339aec5f51db933e391b33e05785"
+        },
+        {
+          "path": "demos/effects/glow-flyline-moves/OrbFlylineRelay.tsx",
+          "upstream_sha256": "3fc38b43e9a570645ff274fdf8072bee65a7be2e9ef563555dd0a9f495ede9c8"
+        },
+        {
+          "path": "demos/effects/icon-performance-moves/AttentionBounce.tsx",
+          "upstream_sha256": "ae0d36ce0b7276dba1637212d1b3eb43654727317fbc1ec4517453940926ef12"
+        },
+        {
+          "path": "demos/effects/impact-feedback/AnimeImpact.tsx",
+          "upstream_sha256": "7911197255683d326edc0ba4ca2478868da1b94a10dc7293fe97f86e217766f5"
+        },
+        {
+          "path": "demos/effects/impact-feedback/HitCounter.tsx",
+          "upstream_sha256": "898c2e48656673560ef49c253ad973a2e2c462b1e723c861afd729db54a126cf"
+        },
+        {
+          "path": "demos/effects/light-play-moves/SheenSweepRetry.tsx",
+          "upstream_sha256": "5e61c7d03210ae7c43c3e719b55cb94204b3bce9f87bd64260aaf9d09de993f7"
+        },
+        {
+          "path": "demos/effects/light-play-moves/SpotlightSweepReveal.tsx",
+          "upstream_sha256": "07b5e80a2f5fee59effa9afd079a894d810757a7569de94a3830fb2c8ff7355b"
+        },
+        {
+          "path": "demos/effects/radial-ripple-phone-chips/RadialRipplePhoneChips.tsx",
+          "upstream_sha256": "164094a21b3d59fe24ce8828138528095107b8eb865d2dbc7f8595c684134074"
+        },
+        {
+          "path": "demos/effects/riso-print-hits/RisoMisregistrationHit.tsx",
+          "upstream_sha256": "9debd279e8ac4b959a4b0188fa486f22168d86c1f92c693d57008bb20d134720"
+        },
+        {
+          "path": "demos/effects/scan-bracket-sweep/ScanBracketSweep.tsx",
+          "upstream_sha256": "5924a0f19495714037003e6c2a2f4dd74d0c9bc118cfabc97b6338673c8869c9"
+        },
+        {
+          "path": "demos/effects/scanline-annotate-focus/ScanlineAnnotateFocus.tsx",
+          "upstream_sha256": "ef09c34e150c8a34ddb32e762f653ed245746f18d1ab12fa0681d5b6e9f1d0e2"
+        },
+        {
+          "path": "demos/effects/scanline-assemble-flyin/ScanlineAssembleFlyin.tsx",
+          "upstream_sha256": "cf128708cff35930a8e2e4f838659dee5dbfd944315439dc2c5931999721c2d6"
+        },
+        {
+          "path": "demos/effects/slam-entrance-moves/ImpactBurstKit.tsx",
+          "upstream_sha256": "f1c8e291bfdea6b698948323b03449d33e91e3dbc12c05d76089141ed64b9242"
+        },
+        {
+          "path": "demos/effects/slam-entrance-moves/KanadaPerspectiveSnap.tsx",
+          "upstream_sha256": "aec84261b760287f99f7fc7e95fa17e5cf58e5bcb908ad2ab51dd8f3bee4589d"
+        },
+        {
+          "path": "demos/effects/slam-entrance-moves/ScoreSlam.tsx",
+          "upstream_sha256": "db9fd6c805c12a1aa86f8cf327dc710f5ded0b043fbef63c2268156e36c5b557"
+        },
+        {
+          "path": "demos/effects/spotlight-sweep-moves/CornerSpotlightReveal.tsx",
+          "upstream_sha256": "006911a189dbc3d3802fc6657c2880c7aae48475eea3f60fcefa3679f175d0a6"
+        },
+        {
+          "path": "demos/effects/spotlight-sweep-moves/GlowWakeSleepPanel.tsx",
+          "upstream_sha256": "6dde9902c9b005d1b458ed0073bbecaae840a1659fcd1b66869601f3aa58ce13"
+        },
+        {
+          "path": "demos/effects/spotlight-sweep-moves/SlideSpotlightPan.tsx",
+          "upstream_sha256": "4e75559f03ef76b6971d64b6af40afb5c1c6d7469713c705fbbb5a6fa637d209"
+        },
+        {
+          "path": "demos/interaction/autolayout-gap-dial/AutolayoutGapDial.tsx",
+          "upstream_sha256": "8afd9b942c790f91c4ae9d8a508419e817717d474244dcceafa997c1480cf313"
+        },
+        {
+          "path": "demos/interaction/canvas-materialize-moves/DiagramCascadeBuild.tsx",
+          "upstream_sha256": "463078282639d24ee2a56c35cfa4ef857f27b0821d3128bb914de7680fb6ea42"
+        },
+        {
+          "path": "demos/interaction/canvas-materialize-moves/PanelToCanvasMaterialize.tsx",
+          "upstream_sha256": "1d13ae39162e472da6e115c9ecf50aac2b1b6aad0cae8b6b382df24a7c29ccf7"
+        },
+        {
+          "path": "demos/interaction/chip-grid-single-select-blackout/ChipGridSingleSelectBlackout.tsx",
+          "upstream_sha256": "5c417c9dd0c9744c1266b4a4e49693c7403bbbbfe0897a3ff244d98c23ad1b34"
+        },
+        {
+          "path": "demos/interaction/collab-cursor-moves/CursorCastEnsemble.tsx",
+          "upstream_sha256": "dee8daf6e0c01cf7d4e281f3616166efecac25d681f48ee9d83cefd3915276a3"
+        },
+        {
+          "path": "demos/interaction/glass-pill-dictation-typing/GlassPillDictationTyping.tsx",
+          "upstream_sha256": "37a206635fb32c89f62123ad7fd42b543a0f005f7aed0d477026fbe8852ef2b6"
+        },
+        {
+          "path": "demos/interaction/hashtag-to-pill-materialize/HashtagToPillMaterialize.tsx",
+          "upstream_sha256": "dd82a94f8493744b0314e5d3e3274d67e4966eab5488495ca972b701da74e7e5"
+        },
+        {
+          "path": "demos/interaction/picker-carousel-feature-cycle/PickerCarouselFeatureCycle.tsx",
+          "upstream_sha256": "4cc0529e29cb45ec5fd74e40429f25fbb11f1b1afe497d0ac03511b300a02a9f"
+        },
+        {
+          "path": "demos/interaction/segmented-thumb-hero/SegmentedThumbHero.tsx",
+          "upstream_sha256": "b9f4ed0a0ed3024e0d18f93615d9d46e9751a3a54b934771409b9d629325e727"
+        },
+        {
+          "path": "demos/interaction/theme-switch-moves/PaletteThemeRipple.tsx",
+          "upstream_sha256": "bfd6e5811bdd393b3a536d761ee6fcdd7370a76a198547cc57c24457153974c9"
+        },
+        {
+          "path": "demos/interaction/theme-switch-moves/ThemeSweepToggle.tsx",
+          "upstream_sha256": "2d71682b85d45aff9f00cb09c3847636381bd8ec109aaa62f2882ad75d0512b5"
+        },
+        {
+          "path": "demos/interaction/type-and-filter/TypeAndFilter.tsx",
+          "upstream_sha256": "94a5e9496b3dd877d8f6e3d2cc99fd7cb0fa31c9aca485665ac82522731486e7"
+        },
+        {
+          "path": "demos/interaction/voice-waveform-live/VoiceWaveformLive.tsx",
+          "upstream_sha256": "7b57e345cdb31968e7b686afb6fc65938b52dd315ed3ff0a5eaa95cfe7b5be05"
+        },
+        {
+          "path": "demos/opening/crane-rise-reveal/CraneRiseReveal.tsx",
+          "upstream_sha256": "c55ac11efab78af5625cf6a82a4e8556d4e76224b05d5300f65e6f587ade1648"
+        },
+        {
+          "path": "demos/opening/dataviz-landscape-open/DatavizLandscapeOpen.tsx",
+          "upstream_sha256": "745c27b41f0fec0a2439eda51fe380fc257749c836baf59d59e8ab37b5e29e25"
+        },
+        {
+          "path": "demos/opening/fracture/Fracture.tsx",
+          "upstream_sha256": "d5c843e6ab8d1a8044e1268f0353b01488fc214a23d8592bee6ed5e3e15044c9"
+        },
+        {
+          "path": "demos/opening/icon-field-colorize/IconFieldColorize.tsx",
+          "upstream_sha256": "3afa5339de7c967d94f8f3aedcb388210c8343a0fcc329fe0c71206c7953a9a9"
+        },
+        {
+          "path": "demos/opening/letterspace-materialize/LetterspaceMaterialize.tsx",
+          "upstream_sha256": "37f9933fb756cd3cf1b1c0ae552d8fe883184bc69b10afa6814aba900d20fff7"
+        },
+        {
+          "path": "demos/opening/magician-card-flourish/MagicianCardFlourish.tsx",
+          "upstream_sha256": "3fd16babdeb1e9500e22bb5e05f62918c9d5e91ff98ab69faa0faeea44bce625"
+        },
+        {
+          "path": "demos/opening/orbit-ring-title-open/OrbitRingTitleOpen.tsx",
+          "upstream_sha256": "5d209d0aa6b24e64cec0586a99067635deac0badb2b3ff7e15999cc90a1d5e8d"
+        },
+        {
+          "path": "demos/opening/spotlight-hero-card/SpotlightHeroCard.tsx",
+          "upstream_sha256": "9cbd6248c7bc104b8ed1687048a3e1356ce1ca055ebbdbb3d2bebcc5a95def27"
+        },
+        {
+          "path": "demos/opening/stroke-segment-build/StrokeSegmentBuild.tsx",
+          "upstream_sha256": "47064c23b6479922377c0c16fd13442e9a03ee3640c68e407e5c10d1ab65741b"
+        },
+        {
+          "path": "demos/opening/text-as-mask/TextAsMask.tsx",
+          "upstream_sha256": "0915a383f148c43792221c009df2b452a99478534486dde14162864ae6a209f9"
+        },
+        {
+          "path": "demos/outro/grain-dissolve/GrainDissolve.tsx",
+          "upstream_sha256": "bc683a13bf8ee34494dd836dec2feb1533e3d76f18b41f4a6f1891778b61fae7"
+        },
+        {
+          "path": "demos/outro/logo-shrink-wordmark-lockup/LogoShrinkWordmarkLockup.tsx",
+          "upstream_sha256": "2420827d399e0d72d88bdaa3d7ab1b7a79d506579bafdb1b962fbac0abfcb6a9"
+        },
+        {
+          "path": "demos/outro/neon-triple-marquee/NeonTripleMarquee.tsx",
+          "upstream_sha256": "d505f3538591de2ba1679fdb114f2b8296909ab36aa21d0ba865cf8d40255174"
+        },
+        {
+          "path": "demos/outro/outro-group-photo-launch/OutroGroupPhotoLaunch.tsx",
+          "upstream_sha256": "bc14b09d049bc2e2e8d6ec0db83c141e8c83416950a56ae3114e7868559d507b"
+        },
+        {
+          "path": "demos/outro/ui-strip-away-outro/UiStripAwayOutro.tsx",
+          "upstream_sha256": "984f9411801536808d20a713091f5cceed8aa8522996ca2e349f3290dcfa628f"
+        },
+        {
+          "path": "demos/outro/ui-to-brand-morph/IconFlipBloomLogo.tsx",
+          "upstream_sha256": "3a8479b9092be522e22c3996186d246bf3b71b6f56db15fcbe54bca747587e6e"
+        },
+        {
+          "path": "demos/outro/ui-to-brand-morph/InputMorphsIntoLogo.tsx",
+          "upstream_sha256": "a394c1e4c1232e3d0c553fb0ca33b6967a0612c9004590f5289c04729135aeed"
+        },
+        {
+          "path": "demos/rhythm/beat-cut-moves/PaparazziFlash.tsx",
+          "upstream_sha256": "5b8c3fa1e0e8eb371ae08abd18cc9b8448e551b90bc72c2af4148f39b27c3b36"
+        },
+        {
+          "path": "demos/rhythm/beat-step-list-theme-cycle/BeatStepListThemeCycle.tsx",
+          "upstream_sha256": "b8e9b1f2f4f73847ebdfa488a8dd348f2de47f84d951717acfc85f7af885e8dd"
+        },
+        {
+          "path": "demos/rhythm/panel-grid-moves/ComicPanelSplit.tsx",
+          "upstream_sha256": "6ac154099690f69d7000c5952bba4bd75cc2b7c4e5498a31fb89df23c3358fbd"
+        },
+        {
+          "path": "demos/rhythm/quad-split-parallel-scenes/QuadSplitParallelScenes.tsx",
+          "upstream_sha256": "fc2b19301919ed7de6e93c678bf361ffe360c8b7c4e40515eb3a8a5fc72471a5"
+        },
+        {
+          "path": "demos/rhythm/rhythm-interrupt-moves/JumpCutPunchIn.tsx",
+          "upstream_sha256": "a193238c06a5bc111e7e5c80af6f43339aaa328c0714449e5b30bbf0858bbec8"
+        },
+        {
+          "path": "demos/rhythm/sakuga-timing-shift/SakugaTimingShift.tsx",
+          "upstream_sha256": "ba661838158885ec7914e7e2bb9b7f06f82c5a9b23bc2f628e1e936affed4055"
+        },
+        {
+          "path": "demos/rhythm/speed-ramp-freeze/FreezeAnnotateReal.tsx",
+          "upstream_sha256": "418f0a71f80d2c42aa763ecab6ea3103c75279bffed03d0222afb9c6d11ee880"
+        },
+        {
+          "path": "demos/rhythm/trailer-grammar-moves/TrailerBumper.tsx",
+          "upstream_sha256": "159d01a6ddbf73d925e1932f7403b6b5f05d504305c41672bd73baea5e77cd00"
+        },
+        {
+          "path": "demos/transition/bottom-push-stack-wipe/BottomPushStackWipe.tsx",
+          "upstream_sha256": "3f4e2e20d972e436031a4ca05c93bb40e8bc907e854b15d4c534345f6fdb23e9"
+        },
+        {
+          "path": "demos/transition/card-flip-reveal/CardFlipReveal.tsx",
+          "upstream_sha256": "14b2c471993adb40100e41d3c817d9fc566e379ec88876b51e195682f44bca4e"
+        },
+        {
+          "path": "demos/transition/card-flock-tumble/CardFlockTumble.tsx",
+          "upstream_sha256": "6d1e16821b3d245d4fb7ecd735d3748bce120db744fb6b6053dc2842a6317502"
+        },
+        {
+          "path": "demos/transition/circle-match-iris/CircleMatchIris.tsx",
+          "upstream_sha256": "a9b0104f0fd70e310ea1e1cbccab54f665f240a7abbaa79ec0865b121562de25"
+        },
+        {
+          "path": "demos/transition/gradient-transition/GradientTransition.tsx",
+          "upstream_sha256": "be0fc8c9d9f8f3be775877e08db9e7ff7e0d8ed7e867acd8fe889689fe2daeb1"
+        },
+        {
+          "path": "demos/transition/line-carry-transition/LineCarryTransition.tsx",
+          "upstream_sha256": "34f5a0f1c78ba5f136f2dd04b9c05455fa5797bfaf1bc998ae3d87bb8d75a701"
+        },
+        {
+          "path": "demos/transition/mosaic-reframe/MosaicReframe.tsx",
+          "upstream_sha256": "b01d5e7040bce1afca3ecea4e85f3f710e8a3c7c44a583c5d4574851263570a8"
+        },
+        {
+          "path": "demos/transition/page-turn-transitions/BarnDoorSplit.tsx",
+          "upstream_sha256": "1daad8ddc411158a40cea430517125b9913576710080003bbc13a9121389b68c"
+        },
+        {
+          "path": "demos/transition/print-texture-transitions/InkBleedReveal.tsx",
+          "upstream_sha256": "dcf6ef855d5fe655fdf2649e25ed33053ec7076d8078c3afc08caab921724be1"
+        },
+        {
+          "path": "demos/transition/shot-transitions/PortalWipeV2.tsx",
+          "upstream_sha256": "9f7b738bc2c49d58f18cd8f877dd37c37b9d60cdfcd6702b9f243f99f6959908"
+        },
+        {
+          "path": "demos/transition/shot-transitions/WhipBrakeReal.tsx",
+          "upstream_sha256": "eef7e15e3a53e8fa69affa28b403985600f09b408eeb1149b6c4e6202f4c0ada"
+        },
+        {
+          "path": "demos/transition/tear-streak-transitions/GlitchDisplace.tsx",
+          "upstream_sha256": "39bd49f0a73785f01dcacb675a710f45be786f76be39fd9ef616e19d1d20a627"
+        },
+        {
+          "path": "demos/transition/transition-hidden-cut/InvisibleCut.tsx",
+          "upstream_sha256": "e1fc6742c3e185c01dd12e5d21d7ca39498b17c42b8d8be56e57076ff7e6de90"
+        },
+        {
+          "path": "demos/transition/transition-hidden-cut/LightLeakBurn.tsx",
+          "upstream_sha256": "112625b8ae8e38624dd00379aac4c4f5a63419b84d56f2bb8991853ee6fe71da"
+        },
+        {
+          "path": "demos/transition/transition-hidden-cut/VersusSlam.tsx",
+          "upstream_sha256": "9ed4fcc28efd3603e926627725832aab9588461daefe0389d643af1b2520b471"
+        },
+        {
+          "path": "demos/transition/transition-travel/LetterformZoom.tsx",
+          "upstream_sha256": "413a545a03a67066857e329298f0a3f70635512c9f91f0dbedf8404bd0a02891"
+        },
+        {
+          "path": "demos/transition/white-flash-logo-simplify-cut/WhiteFlashLogoSimplifyCut.tsx",
+          "upstream_sha256": "f02083cd8d78768f5434e9251519835b49b6d1f7f12226b11018b5e77332d46f"
+        },
+        {
+          "path": "demos/transition/wipe-transitions/BlindsSlice.tsx",
+          "upstream_sha256": "65a85647f8b86df7cad7c01af58a2cbc70bd6cceb118dc0b76dd7347856aa2cc"
+        },
+        {
+          "path": "demos/typography/blur-slide/BlurSlide.tsx",
+          "upstream_sha256": "4e7227b050b4f9fdd0c8762f308aaf2a152f8c476fa3e11efe84b3a23cc43a91"
+        },
+        {
+          "path": "demos/typography/brace-expand/BraceExpand.tsx",
+          "upstream_sha256": "63a252124f377ff5e7c700b27bffd981a1e5116144bfb406c6e80ffb964eba25"
+        },
+        {
+          "path": "demos/typography/brand-ink-open/BrandInkOpen.tsx",
+          "upstream_sha256": "54d4533d13e387edf577b7cd813e988222cd12d21f5f177280fb13c3a7dbf8fc"
+        },
+        {
+          "path": "demos/typography/countdown-arc-scatter/CountdownArcScatter.tsx",
+          "upstream_sha256": "f4a2c629833580bc1f7de241c5ef6f09c02c50636114dcdb2ae2f99fb46a5807"
+        },
+        {
+          "path": "demos/typography/flying-words/FlyingWords.tsx",
+          "upstream_sha256": "94d7327be1e42d2a4d76bcf7494272fe5564178112e9b2e7f76f3f99cfc00366"
+        },
+        {
+          "path": "demos/typography/glitch-cycle/GlitchCycle.tsx",
+          "upstream_sha256": "516aa8cad69d5220d8b81712d88a4030dcd4b1dcfe9edf462633009c81b47d14"
+        },
+        {
+          "path": "demos/typography/gradient-word-sweep/GradientWordSweep.tsx",
+          "upstream_sha256": "c06753c6d6ebc74be632607de648e0ed1edc0961334c0bf7903e780c05114691"
+        },
+        {
+          "path": "demos/typography/lead-word-zoom-assemble/LeadWordZoomAssemble.tsx",
+          "upstream_sha256": "7f344745da762ad9eb5f3073963adda41e16dffec707b46b397eaac6a9c4ab35"
+        },
+        {
+          "path": "demos/typography/marker-underline-title/MarkerUnderlineTitle.tsx",
+          "upstream_sha256": "09d2e594365fcfe59afa937665a31b7702fd17b86d083756a9d0cff7e664c362"
+        },
+        {
+          "path": "demos/typography/outline-word-fill/OutlineWordFill.tsx",
+          "upstream_sha256": "111f2ce444f68bb7196adef9c10fca62c7f19a4add79abaaf69bd2ab3ab99786"
+        },
+        {
+          "path": "demos/typography/paper-title-card/PaperTitleCard.tsx",
+          "upstream_sha256": "2d0fb1fa6533e11e0ae2b86e1af0b5c406f177bdc0d9e078c6ca22c29b3e41fe"
+        },
+        {
+          "path": "demos/typography/pill-chip-slot-cycle-handled/PillChipSlotCycleHandled.tsx",
+          "upstream_sha256": "6bd53f3fda0de8b60e6476a23f02165137d3865dfd09f08d6eb805ae0734c472"
+        },
+        {
+          "path": "demos/typography/pill-slot-cycle/PillSlotCycle.tsx",
+          "upstream_sha256": "3b143d667c8e8013455da6a2689562e8122fc6c2112f919b67149a4bcb54b803"
+        },
+        {
+          "path": "demos/typography/text-column-converge/TextColumnConverge.tsx",
+          "upstream_sha256": "e7611863d8f195f5c3e0e16aa012bead142f7135b71df8d7a13eec3e88722feb"
+        },
+        {
+          "path": "demos/typography/title-demote-to-label/TitleDemoteToLabel.tsx",
+          "upstream_sha256": "5448cdf76c9eb57ebc4de46ae0f2e9bd399275e9600181afb26fe5dfbf0eeff5"
+        },
+        {
+          "path": "demos/typography/type-assembly-moves/LetterformDriftAssembly.tsx",
+          "upstream_sha256": "c49d3086cd6388e88da1e506c6281b67c57bdeaab2d174bb91fa6adae2877a89"
+        },
+        {
+          "path": "demos/typography/type-assembly-moves/SplitTextStagger.tsx",
+          "upstream_sha256": "fa9c7cbc572a39e8daf5b86c77b5a93a00721a514316439d219ffdfeed5e08c5"
+        },
+        {
+          "path": "demos/typography/type-assembly-moves/TextOnPath.tsx",
+          "upstream_sha256": "8d7e6c0ba0d3c78ed9d70a8a544b7b489b0fc8942036318ee45ea1272c5a8da8"
+        },
+        {
+          "path": "demos/typography/type-entrance-moves/LetterDropPhysics.tsx",
+          "upstream_sha256": "40e134562cd661e63db28c7025195e98da9a67daa303ac36ae239dc61d57f1b5"
+        },
+        {
+          "path": "demos/typography/type-rhythm-sync/FontWeightPump.tsx",
+          "upstream_sha256": "7f76be0ec955af36bc7c92fba68bab89503c84e5f179c578943bf4a80353633f"
+        },
+        {
+          "path": "demos/typography/type-rhythm-sync/KaraokeFillSync.tsx",
+          "upstream_sha256": "1643902b3173494f4f488658febc91a83440692df09af62bd93fda9b9dafd6cf"
+        },
+        {
+          "path": "demos/typography/typewriter-moves/TypewriterErrorRetype.tsx",
+          "upstream_sha256": "aa999c3cddc314eb5770234876f67e048d15974303a193079f235912d8e3557a"
+        },
+        {
+          "path": "demos/typography/vertical-word-roll-blur-cycle/VerticalWordRollBlurCycle.tsx",
+          "upstream_sha256": "d22d85f29f3bcb2ea6fcb23a70a4525780a0a0a10abfdb0066cdae272c321f1f"
+        },
+        {
+          "path": "demos/typography/word-relay-filmstrip/WordRelayFilmstrip.tsx",
+          "upstream_sha256": "1ae56135370ff353b1d20c3fb62d0839da0f6aec68a91dbed1f74f0e38de5041"
+        },
+        {
+          "path": "demos/typography/word-relay-geometry/WordRelayGeometry.tsx",
+          "upstream_sha256": "3c756dc6cf83b96b674caeefede30b0beb8a131f971f8c2d40231af5aafeb3b4"
+        },
+        {
+          "path": "demos/ui-entrance/avatar-bracket-carousel/AvatarBracketCarousel.tsx",
+          "upstream_sha256": "14ffbfe2d5b319b63f2cdc85196bb64a8465125b811aedf99520083ef8a7d0e3"
+        },
+        {
+          "path": "demos/ui-entrance/bezier-source-converge-merge/BezierSourceConvergeMerge.tsx",
+          "upstream_sha256": "c35a9bebbb71eb73fb77db49cafba4a96a963b4a2749946a39ba5295d8bf130f"
+        },
+        {
+          "path": "demos/ui-entrance/card-stack/CardStack.tsx",
+          "upstream_sha256": "c02e6c060cee3145384f151eaed89018a60275a1430bd34d31aecac9b33a5a7d"
+        },
+        {
+          "path": "demos/ui-entrance/carousel-3d/Carousel3D.tsx",
+          "upstream_sha256": "668d302c60605cc156537635c2fb481a2006bf0b5877511324a25410220fc9d4"
+        },
+        {
+          "path": "demos/ui-entrance/clipcard-looping/ClipCardLooping.tsx",
+          "upstream_sha256": "7cb55dade7c7d38b5678e7d84979c49a3ff3ca7a5a2683fdf49b13979477bc40"
+        },
+        {
+          "path": "demos/ui-entrance/cloner-depth-echo/ClonerDepthEcho.tsx",
+          "upstream_sha256": "7f1358e6c96c7f99ef2b0aa559edcc41b9e61ea511bc8c79001b9c0aaf09a065"
+        },
+        {
+          "path": "demos/ui-entrance/deck-deal-flyin/DeckDealFlyin.tsx",
+          "upstream_sha256": "c41d55b9287d6dc268540b535e495cf1857f0db220de69165fc6de9b0410cd04"
+        },
+        {
+          "path": "demos/ui-entrance/doc-park-left-pill-deal/DocParkLeftPillDeal.tsx",
+          "upstream_sha256": "d56f8da45386fdfd2604f7739dc0d43ac378b7c27b8c2d1376f8b3529851006e"
+        },
+        {
+          "path": "demos/ui-entrance/document-typewriter-reveal/DocumentTypewriterReveal.tsx",
+          "upstream_sha256": "415032c2b4d58d42ba85b985e0fa9f988a07b6e802eba53cc13189c4514752dd"
+        },
+        {
+          "path": "demos/ui-entrance/draw-svg-trace/DrawSvgTrace.tsx",
+          "upstream_sha256": "86b936da678d13f99205c6df14f99161af70ccf0f19a5e67b67a39e1b959939f"
+        },
+        {
+          "path": "demos/ui-entrance/element-body-moves/ContactShadowLift.tsx",
+          "upstream_sha256": "c7b2d04b3c34a35075687ba1ed6147e8728087f3d4bac79edf3bbfb459e8a24b"
+        },
+        {
+          "path": "demos/ui-entrance/integration-hub-map/IntegrationHubMap.tsx",
+          "upstream_sha256": "92b0f4851905cd3b4af0c5e7db7f80f7f22d416c357026241b0bf937d988b779"
+        },
+        {
+          "path": "demos/ui-entrance/list-reveal/ListReveal.tsx",
+          "upstream_sha256": "7cbaad7308ac39258458bc69c39211c1cab2665dc03d7eeb1475d21fcb4fef77"
+        },
+        {
+          "path": "demos/ui-entrance/list-stack-press/ListStackPress.tsx",
+          "upstream_sha256": "a08c9a12ebc797f03883b5e87a651e2fcbfab9782f2da7a39f2c12afef4d6556"
+        },
+        {
+          "path": "demos/ui-entrance/neon-frame-forerun/NeonFrameForerun.tsx",
+          "upstream_sha256": "dcba96dbf39daccf977f4c339350afdecba86a6a5acd7181231be9a51900c850"
+        },
+        {
+          "path": "demos/ui-entrance/neon-frame-orbit-drop/NeonFrameForerunOrbit.tsx",
+          "upstream_sha256": "ba113537a5ec3696d2714d933ca92709be9774967eba2332f9d0e5836bd52a80"
+        },
+        {
+          "path": "demos/ui-entrance/page-waterfall-wall/PageWaterfallWall.tsx",
+          "upstream_sha256": "42b380c4d604224a80ed49dbcedd79bf12957aba8342b3cd7283480deae73bfd"
+        },
+        {
+          "path": "demos/ui-entrance/page-waterfall-wall/VerticalTicker.tsx",
+          "upstream_sha256": "e4f90b838559beae465c6bb08736c00097bb0107d6dd4a378f64308e2acf1bae"
+        },
+        {
+          "path": "demos/ui-entrance/product-card-progressive-assemble/ProductCardProgressiveAssemble.tsx",
+          "upstream_sha256": "4ff466dfbb2071f8fc90b71e8d3e8db882f8a9397034ccfd6ac418a487b8b993"
+        },
+        {
+          "path": "demos/ui-entrance/radial-wave/RadialWave.tsx",
+          "upstream_sha256": "e0c954b2c9d400f68933e7f58c1edd2120493271f46a768fe638b3c8cba6809c"
+        },
+        {
+          "path": "demos/ui-entrance/research-card-stack-scroll/ResearchCardStackScroll.tsx",
+          "upstream_sha256": "a9747d38a761cb499d9b7c1c41eecbc151fae9bf767edc0818b11a57a92d7983"
+        },
+        {
+          "path": "demos/ui-entrance/row-embed/RowEmbed.tsx",
+          "upstream_sha256": "b2ba109f25afede1ffc98f507ad97cd3ef2180ea8a5532b1c860a393e5985b2a"
+        },
+        {
+          "path": "demos/ui-entrance/value-stagger-gradient/ValueStaggerGradient.tsx",
+          "upstream_sha256": "d1e1aadb9032cecc65ad92ddcb4c5f3bd3b3a65b5413a3191cd581650150d32a"
+        },
+        {
+          "path": "demos/ui-entrance/wall-reveal-moves/BentoLightUp.tsx",
+          "upstream_sha256": "81edac410716f6730363229fdec9e16eb49ea519a24336c945c5998636907caa"
+        },
+        {
+          "path": "demos/ui-entrance/wall-reveal-moves/WireframeDrawOn.tsx",
+          "upstream_sha256": "92f8928e96ce5a98fcd110ddc285e08ef3e88adec55c721703606f8f1dc7b078"
+        },
+        {
+          "path": "demos/_legacy/_fixtures/Fixtures.tsx",
+          "upstream_sha256": "e06a6edce67ba854c46b897c11575d487ab265a2b3edf2b480be85dbe29bb5a0"
+        },
+        {
+          "path": "demos/_legacy/_fixtures/Motion.tsx",
+          "upstream_sha256": "961a9ce2401e38b5fe22fce7f44d84fc656d76aad0b178082e447feb01494421"
+        },
+        {
+          "path": "demos/_legacy/_textures/agent-stream.jpg",
+          "upstream_sha256": "8a6683ac0348347f941aaf5f396d48e70086e61ef0667626cb77e74b48d076f2"
+        },
+        {
+          "path": "demos/_legacy/_textures/card1.png",
+          "upstream_sha256": "91e5ff3d3a786eea1ac42f2cb3c6083fae6c3ddf214b80dfa9a7e70d250948f9"
+        },
+        {
+          "path": "demos/_legacy/_textures/card10.png",
+          "upstream_sha256": "615736608714f4d4162fa2bd1abd557252c933bec5d32ca0975079bdac593f63"
+        },
+        {
+          "path": "demos/_legacy/_textures/card2.png",
+          "upstream_sha256": "ea6f1bc6b774bbd81be54ea63d8c15a0025f47adfeeedd8529b002832ff70e49"
+        },
+        {
+          "path": "demos/_legacy/_textures/card3.png",
+          "upstream_sha256": "e8e7331f7b7aaf592f4db54eb28d248ba17cd12fbfa237cd3a959b13b0da92fd"
+        },
+        {
+          "path": "demos/_legacy/_textures/card4-hires.png",
+          "upstream_sha256": "2d31a711702e7c4a4aea939717338141dbc81c490facea9691705f003e904b26"
+        },
+        {
+          "path": "demos/_legacy/_textures/card4.png",
+          "upstream_sha256": "26dff0fc4e4efe529c4002ef9703b827ba9d9a00d05cbcc9136bc88d385134ad"
+        },
+        {
+          "path": "demos/_legacy/_textures/card5.png",
+          "upstream_sha256": "7e548f79350cbc9a8a4f53db550401bacd85b2221112d175378bf46c5090feb1"
+        },
+        {
+          "path": "demos/_legacy/_textures/card6.png",
+          "upstream_sha256": "c7718be0c1238cd6b66d704e76cf403d92e11182faa6a56901b221066ed4c081"
+        },
+        {
+          "path": "demos/_legacy/_textures/card7.png",
+          "upstream_sha256": "a0820ad18551c1503a9c4bfb75c74b65381ba428e085b288856cd418f605a233"
+        },
+        {
+          "path": "demos/_legacy/_textures/card8.png",
+          "upstream_sha256": "fcec883f6fb03ff2313d91f7b647af20fa59451580af387a34d0a1f5088d1b45"
+        },
+        {
+          "path": "demos/_legacy/_textures/card9.png",
+          "upstream_sha256": "bb508ce0058265fa7175cffe512c10e371121b4548eebdb69ba6ab2b83d6c613"
+        },
+        {
+          "path": "demos/_legacy/_textures/detail-full.png",
+          "upstream_sha256": "44168775d500ad1b833b56d892812784012dcd1a7393a65bb9905a867ccfc347"
+        },
+        {
+          "path": "demos/_legacy/_textures/float-search.png",
+          "upstream_sha256": "53839d02801f6bc2b2b6e7c801cd73ea0edb20b748d248f3ba845dfba835f222"
+        },
+        {
+          "path": "demos/_legacy/_textures/float-stats.png",
+          "upstream_sha256": "8a100bd4419c3711dcd2e590a0e122d6c91930670d5bfef1e8c48b979a798cdd"
+        },
+        {
+          "path": "demos/_legacy/_textures/live-layout.json",
+          "upstream_sha256": "647d4f76463eafefe097c0e50859265a0605ba35e90d005ca30eaf3bbcc94d9f"
+        },
+        {
+          "path": "demos/_legacy/_textures/nav.png",
+          "upstream_sha256": "e30335c4fd5e425503b73086546ec14ff90915f01e780a0f23e2e7d5d09cba8c"
+        },
+        {
+          "path": "demos/_legacy/_textures/paper1.png",
+          "upstream_sha256": "50e288d82440174bae60d8ed1c4fbc5c87d24025e06b5c4061d6bb523eb1a906"
+        },
+        {
+          "path": "demos/_legacy/_textures/paper2.png",
+          "upstream_sha256": "059a8b6b012ff449f935a50034171cd5298971eb90f6258156f602dcc51ed804"
+        },
+        {
+          "path": "demos/_legacy/_textures/paper3.png",
+          "upstream_sha256": "2f410e9871033a16caeee984a1bacc250727a86c96fde39e9fcc0981e87a2a16"
+        },
+        {
+          "path": "demos/_legacy/_textures/paper4.png",
+          "upstream_sha256": "5595f9d544467d220a6c9db5c1a28e430df4401976a1c261bc7633216fa326fb"
+        },
+        {
+          "path": "demos/_legacy/_textures/paper5.png",
+          "upstream_sha256": "50f8797cc13871808c1105b46c9cbc81e7c08c6564d22cbde5255d9589593167"
+        },
+        {
+          "path": "demos/_legacy/_textures/papers-full.png",
+          "upstream_sha256": "82b26e7b397806e630303c7b98d5b411c842b70b3aef6b1b318f8aa23bd761f0"
+        },
+        {
+          "path": "demos/_legacy/_textures/projects-empty.png",
+          "upstream_sha256": "7015d06c81c76560cb77e31e54ed730ed2882c222e933aa5a343a81dc0423e47"
+        },
+        {
+          "path": "demos/_legacy/_textures/projects-full.png",
+          "upstream_sha256": "65ef35b439b0d00bc35d8b2cfce837a6431288ca67575bc80df37162e3dcdd3a"
+        },
+        {
+          "path": "demos/_legacy/_textures/wbr-full.png",
+          "upstream_sha256": "81dff5de3e90ffd8759d77716c189b90d0b88290070a5e0e137ffa3b47ef4189"
+        },
+        {
+          "path": "demos/_legacy/camera/depth-layer-moves/DollyZoomReal.tsx",
+          "upstream_sha256": "3865e9eb5c96ada337a53956a0e694e2c6102deea4c983ac5e82e48c9cc50eca"
+        },
+        {
+          "path": "demos/_legacy/camera/tension-camera-moves/DutchRollToLevel.tsx",
+          "upstream_sha256": "de3f0848a382c77d5f1d7824041fce6a371cef804be592845fba981dd83564d0"
+        },
+        {
+          "path": "demos/_legacy/camera/tension-camera-moves/SlowPushIn.tsx",
+          "upstream_sha256": "db43d1d0d52b27cba3a97f17bf2999bcbb8750f5c4aee460889285d7c2647446"
+        },
+        {
+          "path": "demos/_legacy/data/avatar-grid-radial-build-colorize/AvatarGridRadialBuildColorize.tsx",
+          "upstream_sha256": "ae2e10a5b3c39c65409dd9e5e417d63729419d468e1e598f323efc8b5435cb0c"
+        },
+        {
+          "path": "demos/_legacy/data/counter-confetti/CounterConfetti.tsx",
+          "upstream_sha256": "eb10f603abc5ae1167cc1d289b81ec7b078b1e0947e8f9e5265a836b1f06ee94"
+        },
+        {
+          "path": "demos/_legacy/data/cycle-glass-node-morph/CycleGlassNodeMorph.tsx",
+          "upstream_sha256": "9fde3566b29e6ca7af2339611a3ee84b674eea69c8318b5a45bccf3b6e6f3f86"
+        },
+        {
+          "path": "demos/_legacy/data/hatch-depth/HatchDepth.tsx",
+          "upstream_sha256": "a6e3050ac9b86590a6c74fc9aae3f764e5a4664c891957a98a421303bc8e6b49"
+        },
+        {
+          "path": "demos/_legacy/data/odometer-digit-roll/OdometerDigitRoll.tsx",
+          "upstream_sha256": "e91c46c1c80f68f83fbed2c1c39e5ad22d6be5799f3541978f56b9e61ee73af2"
+        },
+        {
+          "path": "demos/_legacy/data/particle-celebrate-hits/ConfettiCrossfire.tsx",
+          "upstream_sha256": "4944a90332df7129abb3c037c5bc9a0982f141b1cd2fa6c40cb12692242494dc"
+        },
+        {
+          "path": "demos/_legacy/data/particle-celebrate-hits/CounterTickSparks.tsx",
+          "upstream_sha256": "c03d41ef49c1d0c919834c037b59d1aed772a555847631bf56a5b3b8736b9aca"
+        },
+        {
+          "path": "demos/_legacy/data/particle-sand-fill/ParticleSandFill.tsx",
+          "upstream_sha256": "f0094421646b5c68af5a57592d4e7f554daeb94d8892aa4bbf40bf381ca97617"
+        },
+        {
+          "path": "demos/_legacy/data/ring-diagram-annotation-reveal/RingDiagramAnnotationReveal.tsx",
+          "upstream_sha256": "183c1a472675d8d31fecffbb8f7a6b75ece56b94e3cdd4a3f2325d536db6a47b"
+        },
+        {
+          "path": "demos/_legacy/effects/dashboard-glow-highlight-pill/DashboardGlowHighlightPill.tsx",
+          "upstream_sha256": "84d2f989f506e1bb9059d00468e82daf16c0e38f73984fec98638037583b32bd"
+        },
+        {
+          "path": "demos/_legacy/effects/fui-hud-moves/LineUnfoldPanel.tsx",
+          "upstream_sha256": "87329b62b3dfe20b6c08c9f3a559b2f77ee4841b4860cc2be1a00ddf2d5d0122"
+        },
+        {
+          "path": "demos/_legacy/effects/icon-performance-moves/PopBurstConfirm.tsx",
+          "upstream_sha256": "cca22774f4d75754795f96e0060f727a8b062c3005b7bab5cf45fce86f02b80f"
+        },
+        {
+          "path": "demos/_legacy/effects/light-play-moves/HalationBloom.tsx",
+          "upstream_sha256": "515567c881a3b18c8ae92d001b0b656b506f3bbadea32d75a82a476c6ea47096"
+        },
+        {
+          "path": "demos/_legacy/effects/line-boil/LineBoil.tsx",
+          "upstream_sha256": "063d193e15fe3f742779ebe8c6e9a95339e9d718050c261a96f069e7f213bf25"
+        },
+        {
+          "path": "demos/_legacy/effects/riso-print-hits/RisoBeatPump.tsx",
+          "upstream_sha256": "430f71b64bb4791eb2b6d492c8ca298d48dc795395f188eecbb4a83dd15bdafc"
+        },
+        {
+          "path": "demos/_legacy/interaction/ai-stream-response/StreamResponse.tsx",
+          "upstream_sha256": "35279bdf2c972c638f9b6691151337c31b0fbd2dc05b89f2f8b3227281741af8"
+        },
+        {
+          "path": "demos/_legacy/interaction/chip-lift-to-user-pill/ChipLiftToUserPill.tsx",
+          "upstream_sha256": "afceecb6c9fa57520df71bd7973471b5e4b5c980537ae7045e6560014fe517bb"
+        },
+        {
+          "path": "demos/_legacy/interaction/collab-cursor-moves/CursorDialogueDuet.tsx",
+          "upstream_sha256": "d7fd896d41d0ecbe0f538c241f80b1775ea575323d538cd6e69f263880e0f538"
+        },
+        {
+          "path": "demos/_legacy/interaction/command-palette-summon/CommandPaletteSummon.tsx",
+          "upstream_sha256": "b66b2e5945b72ae36df532a9da0a95cd064515fd837688b1fd666c9e5566f848"
+        },
+        {
+          "path": "demos/_legacy/interaction/input-trigger-moves/CursorPerformancePunchIn.tsx",
+          "upstream_sha256": "a2970990b385856cd9e176757eebdcd778fca864f7bf979c976b8fd4cfab53d3"
+        },
+        {
+          "path": "demos/_legacy/interaction/input-trigger-moves/KeycapSmashCut.tsx",
+          "upstream_sha256": "cd995c264dd139a0e6c161d59bb9b5cff17d92fc2ac4efba2e7003e329d53904"
+        },
+        {
+          "path": "demos/_legacy/outro/edit-hook-moves/LogoStingButton.tsx",
+          "upstream_sha256": "b693cbed3ca283502684e3585fb58844e2f707733cec9675c8376143b4cf5d43"
+        },
+        {
+          "path": "demos/_legacy/rhythm/beat-cut-moves/BeatCutAccelerando.tsx",
+          "upstream_sha256": "e84aa85acb422b851c1a65182538a6e23501878a0d64f143a611174832a25b1b"
+        },
+        {
+          "path": "demos/_legacy/rhythm/montage-rhythm-moves/DominoCascade.tsx",
+          "upstream_sha256": "9f9bb2d3bda0766bab3f8c19c82c2c7bd7588d2b2d61e53461e74c436dd00323"
+        },
+        {
+          "path": "demos/_legacy/rhythm/montage-rhythm-moves/DropBlackoutSlam.tsx",
+          "upstream_sha256": "da2f4b7a3ed1767525e33ca44551e2ca7ad02dc5104fae14f6fb2eba51ec8529"
+        },
+        {
+          "path": "demos/_legacy/rhythm/montage-rhythm-moves/WrightTripleCut.tsx",
+          "upstream_sha256": "ed71ad7e2081a78876b043601a14b793c0b2637ff33cc1034e2ba93f820a76cf"
+        },
+        {
+          "path": "demos/_legacy/rhythm/panel-grid-moves/FlipGridReflow.tsx",
+          "upstream_sha256": "b6b4edd123fadc47fa948590f4589dbe19f70b168115222dc48f52f3669aef91"
+        },
+        {
+          "path": "demos/_legacy/rhythm/panel-grid-moves/GridFlashMosaic.tsx",
+          "upstream_sha256": "33188969b8e40ee8bf3a9bac2b794184a8884037021df774bacc06ff7ae7766e"
+        },
+        {
+          "path": "demos/_legacy/rhythm/rhythm-interrupt-moves/StrobeBlackFrames.tsx",
+          "upstream_sha256": "0b8da8214c0c3741cfd5a848cfc264e47d71c6a1d62e8ff7bc3b559c58f01f85"
+        },
+        {
+          "path": "demos/_legacy/rhythm/smear-multiples/SmearMultiples.tsx",
+          "upstream_sha256": "ce3d900cb4ad5cf964997a0f5d2170a5a9749ddee3962c76cdb6e7894ce4ae49"
+        },
+        {
+          "path": "demos/_legacy/rhythm/spectrum-morph-ui/SpectrumMorphUi.tsx",
+          "upstream_sha256": "b161d9ae5240869fffb75a921d2d68a506d8cb0eec7e9fe9056ec65f91146669"
+        },
+        {
+          "path": "demos/_legacy/rhythm/speed-ramp-freeze/SpeedRampReal.tsx",
+          "upstream_sha256": "f95d5e5a017a257fc90404e64ca3d10c0806b79746198cc1ad934fff86e12088"
+        },
+        {
+          "path": "demos/_legacy/rhythm/trailer-grammar-moves/CardFootageCadence.tsx",
+          "upstream_sha256": "ef68729c0fc3152f4b1fda48c3bf7ef8757522c830c77069cef638d301ec8a9b"
+        },
+        {
+          "path": "demos/_legacy/rhythm/trailer-grammar-moves/SmashCut.tsx",
+          "upstream_sha256": "f4ceb69ef80212c21ad14fa9857d31bdb68970812764625da05be6dfecc889ee"
+        },
+        {
+          "path": "demos/_legacy/transition/bubble-swarm-takeover/BubbleSwarmTakeover.tsx",
+          "upstream_sha256": "c30ff2b341f8777f13040c850d78695e5aaa29f71642c8beda33a192721a1724"
+        },
+        {
+          "path": "demos/_legacy/transition/color-block-step-wipe/ColorBlockStepWipe.tsx",
+          "upstream_sha256": "b20b9a7065356705e27f836e2ea89c9f474e23165a4a9d383b79d5a0fd838677"
+        },
+        {
+          "path": "demos/_legacy/transition/cube-navigation/CubeNavigation.tsx",
+          "upstream_sha256": "83cc2966e85698bb4c9837c896989993d3eb2ec1b32612712a69af746961d905"
+        },
+        {
+          "path": "demos/_legacy/transition/page-turn-transitions/CubeRotate.tsx",
+          "upstream_sha256": "5270e37dd065f5646254ea7c3607ec93e623636486815079b6a5e23157a91f1f"
+        },
+        {
+          "path": "demos/_legacy/transition/paper-plane-messenger/PaperPlaneMessenger.tsx",
+          "upstream_sha256": "9355c2bd64750b2d2ca0e7789d61029d10b6554689ce7eb4ea90ab109cee1d37"
+        },
+        {
+          "path": "demos/_legacy/transition/shot-transitions/BlackCardTransition.tsx",
+          "upstream_sha256": "1cc8324cb3b8a3f4af4692cf4ea5c672732f3e36b4186699c24a3d6c7ed5ddcd"
+        },
+        {
+          "path": "demos/_legacy/transition/shot-transitions/DarkTunnelTransition.tsx",
+          "upstream_sha256": "6df46c54a7f0bdb9c698b7ad2e8d85651e93c5f28ad344ed7fb31b288a6b2a6e"
+        },
+        {
+          "path": "demos/_legacy/transition/shot-transitions/FocusHandoffTransition.tsx",
+          "upstream_sha256": "be4b58b47adfecd9df4ee40d5724048cf8a323137586c89c6faac374d65ee44a"
+        },
+        {
+          "path": "demos/_legacy/transition/shot-transitions/MaskWipeReal.tsx",
+          "upstream_sha256": "4477783b53344689fa0408732aab658c75a9fed6562976e36aa9f1a0218c236e"
+        },
+        {
+          "path": "demos/_legacy/transition/shot-transitions/WhipPanReal.tsx",
+          "upstream_sha256": "5e079e8702484d94b4c446f8f9a0acb9ac1211da2333a47cef47244dc20cbd6c"
+        },
+        {
+          "path": "demos/_legacy/transition/transition-travel/SharedElementMorph.tsx",
+          "upstream_sha256": "fe5d3a1071e71cce96470939bb6f4b4e7dc52e61058697ffa010c3e17e3521f3"
+        },
+        {
+          "path": "demos/_legacy/transition/wipe-transitions/ClockWipe.tsx",
+          "upstream_sha256": "44a9acb719879eb491d20aa52119cda5d0517e9799d2d0c8ac996c6fd3689ad7"
+        },
+        {
+          "path": "demos/_legacy/typography/cel-flash-stomp/CelFlashStomp.tsx",
+          "upstream_sha256": "f165ca8da06930e0211e34ad52c269023b3303f89dbb08495e5ebf092d7ed6a6"
+        },
+        {
+          "path": "demos/_legacy/typography/scramble/Scramble.tsx",
+          "upstream_sha256": "5ca76d50731f228fb46076706c9442acc03d9afaed903f6ca8cfff8c36787081"
+        },
+        {
+          "path": "demos/_legacy/typography/split-flap-title/SplitFlapFlip.tsx",
+          "upstream_sha256": "bbd82fe1d80cffa5a79a1018ac160a240cca38fe242cfbc8c950ab7e3470fa05"
+        },
+        {
+          "path": "demos/_legacy/typography/type-assembly-moves/TrackingExpandReveal.tsx",
+          "upstream_sha256": "86880648f010b1b39a0500152d3ac0bfb10622f17c0dbf6dd243af64dbe11732"
+        },
+        {
+          "path": "demos/_legacy/typography/type-entrance-moves/ScrambleDecode.tsx",
+          "upstream_sha256": "73a045306c38a5fd2b08bf505bf0226a25c3bb520bb77d5e9158d9a2c49660eb"
+        },
+        {
+          "path": "demos/_legacy/typography/typewriter-moves/TerminalTypewriter.tsx",
+          "upstream_sha256": "e589839ebf66e85c8710ddaf16f7eca4b8d994d16851345038f6cadcf6456f72"
+        },
+        {
+          "path": "demos/_legacy/typography/typing-code-block/TypingCodeBlock.tsx",
+          "upstream_sha256": "2dafbfe43455a645865ffed317f414fc1855342e98375a56da5a76ce61b10724"
+        },
+        {
+          "path": "demos/_legacy/ui-entrance/element-body-moves/AxialStretch.tsx",
+          "upstream_sha256": "90979985198b44c1fc620e2a8eaad86c09b2d013533d6528ef8892919c86c259"
+        },
+        {
+          "path": "demos/_legacy/ui-entrance/floating-glossy-label-pills/FloatingGlossyLabelPills.tsx",
+          "upstream_sha256": "4bb7d460ac6201e58b8df4a1f5c6feea06f1f860cd3605b926a5ae138681a0e1"
+        },
+        {
+          "path": "demos/_legacy/ui-entrance/morph-from-primitive/MorphFromPrimitive.tsx",
+          "upstream_sha256": "f18d82ce6675be5c0b097969285a973c122633f2844fd1c4a81cc1c6a97a0d5e"
+        },
+        {
+          "path": "demos/_legacy/ui-entrance/paper-craft-moves/MaskingTapeSlap.tsx",
+          "upstream_sha256": "5d36af725cbc9268cc23b039208a7cd21b2237d6e73f7929e20beddb1a481340"
+        },
+        {
+          "path": "demos/_legacy/ui-entrance/paper-craft-moves/PopupBookRise.tsx",
+          "upstream_sha256": "f1baa230ff76c80de5a60ed52e7c667b7f24acca0ac5971c7ed90a8da3cbbf11"
+        },
+        {
+          "path": "demos/_legacy/ui-entrance/platform-hinge-rise/PlatformHingeRise.tsx",
+          "upstream_sha256": "858dafe77b967512ad42f0a579ad6042944b5f9201198bd2e11139298e0f2557"
+        },
+        {
+          "path": "demos/_legacy/ui-entrance/runway-ground-skim/RunwayGroundSkim.tsx",
+          "upstream_sha256": "e2197acf61a4fbfd29faa912ef7354a1d13c8f2662256aa9757ab7c1f1415a8d"
+        },
+        {
+          "path": "demos/_legacy/ui-entrance/skeleton-reveal/SkeletonReveal.tsx",
+          "upstream_sha256": "a2338fd7daf9988805794b69ed1c75f2a035dae1336a7cca65ee3eb3534d5c47"
+        },
+        {
+          "path": "demos/_legacy/ui-entrance/svg-shape-morph/SvgShapeMorph.tsx",
+          "upstream_sha256": "9e6bfaca697bd36837b3c31163d607863942570daaa0b5abda0c0c5f131172ed"
+        },
+        {
+          "path": "demos/_legacy/ui-entrance/wall-reveal-moves/GridWaveFlip.tsx",
+          "upstream_sha256": "c39a5cabdca00167d3354667442b4de477b76a36576815abc483609f1198f481"
+        },
+        {
+          "path": "assets/lib/Caption.tsx",
+          "upstream_sha256": "e5be094d9c4321296da5078e51a83147aa39e4d95c95dccc2bf53b9f7d280d04"
+        },
+        {
+          "path": "assets/lib/ClipCard.tsx",
+          "upstream_sha256": "3532788285cfe52fef4e836979832054c41885b238f4055fd84b40c8de44670b"
+        },
+        {
+          "path": "assets/lib/DigitRoll.tsx",
+          "upstream_sha256": "aeb03c74d481a238dcd413af3054c264f9b4f91d5c745620e10a361fa4cbc20b"
+        },
+        {
+          "path": "assets/lib/FlashCut.tsx",
+          "upstream_sha256": "2e8d9e6319f99970be839f05bc869467b3d580aaa40809efb04b5dc02dd84c7f"
+        },
+        {
+          "path": "assets/lib/FlatPanel.tsx",
+          "upstream_sha256": "e5dff9388d24376db383873ce8ce32e3264ab5ef35c959733fbc568efef6acdd"
+        },
+        {
+          "path": "assets/lib/PageCam.tsx",
+          "upstream_sha256": "1679bfc0c15973d5a51f6b600ae17d4d8c06c2fa3f8513e5110f9d0b9b3271de"
+        },
+        {
+          "path": "assets/lib/VerticalTicker.tsx",
+          "upstream_sha256": "e4f90b838559beae465c6bb08736c00097bb0107d6dd4a378f64308e2acf1bae"
+        },
+        {
+          "path": "assets/lib/helpers/camera.tsx",
+          "upstream_sha256": "8e5fc4e0ccfaa258fcbcc362761803d2c3e548cbf2e461d157cb42a134caf22d"
+        },
+        {
+          "path": "assets/lib/helpers/motion.ts",
+          "upstream_sha256": "9123bacf8078982a903bb565923974902212f93ebe265e24d188e4362a8e251f"
+        },
+        {
+          "path": "assets/lib/helpers/rand.ts",
+          "upstream_sha256": "0c64fcd062f1fcd7547e3da96cfa8430c2502eaf2e3f09fb2323392f8a5493ef"
+        },
+        {
+          "path": "assets/lib/helpers/shake.ts",
+          "upstream_sha256": "bbee393468a944df5ae85261e9ffee3c78fd78de0087e057cf96ee36e569054e"
+        },
+        {
+          "path": "assets/lib/helpers/__tests__/helpers.test.ts",
+          "upstream_sha256": "65617872abe7a728cd19f12707fb456225d27ca0bab30863277d3b47e0a834ee"
+        },
+        {
+          "path": "assets/scripts/sfx-source.py",
+          "upstream_sha256": "1b6d5b71a64f1c288058360cc00caee365f2d04fef54be0b38befb654b57ce90"
+        },
+        {
+          "path": "references/aesthetic-rules.md",
+          "upstream_sha256": "615ee6685aeaee22e81370a4ce2200d142b3ab30fbb3dada87b3002d4f5d7345"
+        },
+        {
+          "path": "references/final-review.md",
+          "upstream_sha256": "708729d45e4d9fb9499d87a4bd39bf7e42de82dd37acf7b1b4e07f9c7ff88a56"
+        },
+        {
+          "path": "references/guided-free-creation.md",
+          "upstream_sha256": "8fbf986269880e0b04dc326288fb65a3ba8db14f4ed252b1c736e98229db5a95"
+        },
+        {
+          "path": "references/jianying-export.md",
+          "upstream_sha256": "ecd6e179e2755bbd84580cd2571955cc56155cbe1e8caf1825b8ccded23362bd"
+        },
+        {
+          "path": "references/music-beat-sync.md",
+          "upstream_sha256": "dcf10f532fe729e053c3f4cbfb1dfd6fdb676bca7bd04d68b8e0806cdb5fa138"
+        },
+        {
+          "path": "references/pipeline.md",
+          "upstream_sha256": "2e09dd100f77c40d7f27edbf29a7e46a2fc72ba1eaabe17a3ee2cb43c6036bb6"
+        },
+        {
+          "path": "references/publish-upload-post.md",
+          "upstream_sha256": "918c86213aa7d3a343a78c98938faebe6604e1d0d2aaaf49bb7f14b8313b492d"
+        },
+        {
+          "path": "references/sfx-sourcing.md",
+          "upstream_sha256": "75b149084ac52ab9b8dc813e13ace575138ee60c40124342c610a541868146a5"
+        },
+        {
+          "path": "references/sound-design.md",
+          "upstream_sha256": "acb82721845ea6c59b2d5c48dc5da36e798e44693370e3c2ee59eda0304e3667"
+        },
+        {
+          "path": "references/workbench.md",
+          "upstream_sha256": "6b4f35862864909b6ee88a9767c5b089ee0f9bea164469377fd1b9f05d9c0416"
+        },
+        {
+          "path": "references/sequences/.gitkeep",
+          "upstream_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "path": "references/sequences/promo-energy-arc.md",
+          "upstream_sha256": "0bad18a5661a24ec6dc5913665a3c92a682a3fa05f0e43448643b193e3c29a8b"
+        },
+        {
+          "path": "references/shots/ATTRIBUTION.md",
+          "upstream_sha256": "cb1639407e36439d57ef5fbc2808199d1bf9b397f3ce88a42598ed94734015a5"
+        },
+        {
+          "path": "references/shots/camera/basic-3d-scene.md",
+          "upstream_sha256": "8230006b553336f3db55e074769a933f979356418bbf5bc11d448d62560b26ec"
+        },
+        {
+          "path": "references/shots/camera/crash-zoom-punch.md",
+          "upstream_sha256": "5086b762de6fb7fa7af45944c488b27117f7667ef29af20c07569eac13fe8a37"
+        },
+        {
+          "path": "references/shots/camera/cursor-flyover.md",
+          "upstream_sha256": "2cc2f7ebcff90af1c45896d52a1e2748c2531406de4c08e3821c5d0bb76ac6aa"
+        },
+        {
+          "path": "references/shots/camera/depth-layer-moves.md",
+          "upstream_sha256": "80131fdf2b562c3ee38a9a2eb24dbbf66ccce7a5e4a4a0fc1ae8c3af55807fd7"
+        },
+        {
+          "path": "references/shots/camera/graze-face-tour.md",
+          "upstream_sha256": "09f920f517d9a0a24fc618104116efa007f9bfbca38e475394fd4169c03bdae2"
+        },
+        {
+          "path": "references/shots/camera/overhead-camera-moves.md",
+          "upstream_sha256": "3011490baefdcef187cad9f29cb6d405437e02ea72df9020e767c7aec898736d"
+        },
+        {
+          "path": "references/shots/camera/space-camera-moves.md",
+          "upstream_sha256": "69b8c433cbd92ea073b84922cfae7a2c541f31df73cb54d2a115c3116b3f1fba"
+        },
+        {
+          "path": "references/shots/camera/steep-tilt-glide.md",
+          "upstream_sha256": "fc1dc79b4a75baa383c3a44a5227542bacb41293554c4a3744fe80d69eab66b1"
+        },
+        {
+          "path": "references/shots/camera/tension-camera-moves.md",
+          "upstream_sha256": "14f3c8f027e070d48cb09194eaad8e10e81b3dc9c633a6c651db387729df4126"
+        },
+        {
+          "path": "references/shots/camera/terminal-3d.md",
+          "upstream_sha256": "829aff175b156811f849b00f4c700a280a6455e603d201a1d8ff4b2bf6f387d9"
+        },
+        {
+          "path": "references/shots/data/before-after-slider-scrub.md",
+          "upstream_sha256": "af4fbfb90c9d69d1951397c732852f9383d789c6ceca2f9ed659a865ea64d2f3"
+        },
+        {
+          "path": "references/shots/data/chart-live-moves.md",
+          "upstream_sha256": "2aa7cefcc4b98450717a43d92a53aba9ec8910e3e25b92cd11154d53147dfc01"
+        },
+        {
+          "path": "references/shots/data/gauge-readout-moves.md",
+          "upstream_sha256": "9c0628d530bf1fb7a8e4334d7aedfea205d32b36894ddd26dd7e55f3c356a54c"
+        },
+        {
+          "path": "references/shots/data/scroll-brake-moves.md",
+          "upstream_sha256": "78a5cf01ef87d6dcd2e3b1690654d60cf5621a401eec709c60d9d84db8564fa6"
+        },
+        {
+          "path": "references/shots/data/timeline-travel.md",
+          "upstream_sha256": "724840cde4d7bd72374da2a943ac94aee0255a4d1bef055dda6ddf4a6764e227"
+        },
+        {
+          "path": "references/shots/effects/assemble-then-type-flyin.md",
+          "upstream_sha256": "1dfb56764032e08d8c6f84fcb05ca292e19af946a622ef5f4f8e5b29ba8330c9"
+        },
+        {
+          "path": "references/shots/effects/aurora-bloom-bg-flip.md",
+          "upstream_sha256": "dd5c6d138fc2e585faebe64cd8771a4446c858a5f4154c5502f5da9cad7cad5a"
+        },
+        {
+          "path": "references/shots/effects/brand-frame-snap.md",
+          "upstream_sha256": "9300aebf7aac595b3eecef18964c27f104535ea4876d05fc5ce9fac8789a6273"
+        },
+        {
+          "path": "references/shots/effects/fui-hud-moves.md",
+          "upstream_sha256": "f8ae555276ad787efe4d0c98b70191b53dfaccd09c3ae650d3c48f84af0c6d88"
+        },
+        {
+          "path": "references/shots/effects/glow-flyline-moves.md",
+          "upstream_sha256": "ed62ae1e719b48e2d498c3ee12bc3b69ead74931fe4bbec59dc008eea4053ae3"
+        },
+        {
+          "path": "references/shots/effects/icon-performance-moves.md",
+          "upstream_sha256": "1cf5c67f439116a25b7ef45280b11a9c50829947f2b67df09c031dac7eb0634a"
+        },
+        {
+          "path": "references/shots/effects/impact-feedback.md",
+          "upstream_sha256": "2b36e383250e6ec1a88e372ccc9ef7cdab8274eb06a441505222984cc931a397"
+        },
+        {
+          "path": "references/shots/effects/light-play-moves.md",
+          "upstream_sha256": "6fb42f2676d7f394e1d566ecbfd9ceb8bb306e510e36d5d74900a8d4b5cb14a5"
+        },
+        {
+          "path": "references/shots/effects/radial-ripple-phone-chips.md",
+          "upstream_sha256": "4b54d28e434468d90a5b2b33e9a29a45dc112753374fe2cdf2b644f2070742dc"
+        },
+        {
+          "path": "references/shots/effects/riso-print-hits.md",
+          "upstream_sha256": "0d875ff094bebf0457ff90b25b67e67530669f7f3257967c363c61af3903e0e1"
+        },
+        {
+          "path": "references/shots/effects/scan-bracket-sweep.md",
+          "upstream_sha256": "a20a1c22199467f4501b3eb24e2e35e258337a6e8bd756900d990ad9a03d29e7"
+        },
+        {
+          "path": "references/shots/effects/scanline-annotate-focus.md",
+          "upstream_sha256": "63526d1e29812533d5f7a86a4c7ebbf99cd44c2a73bc16f7751c2f88a3b991ce"
+        },
+        {
+          "path": "references/shots/effects/scanline-assemble-flyin.md",
+          "upstream_sha256": "0261769582122650acef43373dbc8ea562a4206a5da16f629bd1766e082904ef"
+        },
+        {
+          "path": "references/shots/effects/slam-entrance-moves.md",
+          "upstream_sha256": "84e6c1c8ab4564f1939d93797c8d18cdd5f87fe12ba7484207372a4ee8fdc266"
+        },
+        {
+          "path": "references/shots/effects/spotlight-sweep-moves.md",
+          "upstream_sha256": "35b5a5bde17662af0e303315c5a34f9d79bce89b4779e0c74f0452a80c99af94"
+        },
+        {
+          "path": "references/shots/interaction/autolayout-gap-dial.md",
+          "upstream_sha256": "4f354bd50036850f6a7a419474b30fd2a7ae2034757f3e3f4cc45fff8b3db5bb"
+        },
+        {
+          "path": "references/shots/interaction/canvas-materialize-moves.md",
+          "upstream_sha256": "d1e76d2a56f7dffb1724ff2beae7e122cd4b2b41dd7e5e1bc0ce522153680646"
+        },
+        {
+          "path": "references/shots/interaction/chip-grid-single-select-blackout.md",
+          "upstream_sha256": "1924219516694be7ec7f83388443bd03d01a7f27baa2721a06f095a6442b418a"
+        },
+        {
+          "path": "references/shots/interaction/collab-cursor-moves.md",
+          "upstream_sha256": "2caf512d4b5aa2c938bd32f76206f401bad0c7dce68f789af951c17787c175d0"
+        },
+        {
+          "path": "references/shots/interaction/glass-pill-dictation-typing.md",
+          "upstream_sha256": "a6163a4714e75320b0ff3c40906d587cfd756f6e6843b012e0d6a67161f5f182"
+        },
+        {
+          "path": "references/shots/interaction/hashtag-to-pill-materialize.md",
+          "upstream_sha256": "9e239a7a6e20aeefcca8e13e7496726b33eaf95ba4a2f98ca74effbe3f3ad19e"
+        },
+        {
+          "path": "references/shots/interaction/picker-carousel-feature-cycle.md",
+          "upstream_sha256": "485572d5fb3953ce0df2625572e75a7c67dfdaf2bfa1da02fa0a55e8b1dfa742"
+        },
+        {
+          "path": "references/shots/interaction/segmented-thumb-hero.md",
+          "upstream_sha256": "1208adc0dde1370acdbf3956dde771aaf5a28fb1dabbe3a4f3ec22136766a239"
+        },
+        {
+          "path": "references/shots/interaction/theme-switch-moves.md",
+          "upstream_sha256": "c7f9c80b1e92a840f6e9d05919ba437f667c190b24ca48eec4bc4fdbfa2e2f04"
+        },
+        {
+          "path": "references/shots/interaction/type-and-filter.md",
+          "upstream_sha256": "79b05ce0692ee9d19b12742d9413ad5d56a4bef94f0f829264a2ed0bfbdadb1a"
+        },
+        {
+          "path": "references/shots/interaction/voice-waveform-live.md",
+          "upstream_sha256": "a212915c2226da07d78645e6fa364fb929af56336da7ca1feb4b2466c3111f61"
+        },
+        {
+          "path": "references/shots/opening/brand-ink-open.md",
+          "upstream_sha256": "3fce12ba7ff5c8dcdf59f8c4a7add5ae52f9f29e38c82a6c95ffe34626458de8"
+        },
+        {
+          "path": "references/shots/opening/crane-rise-reveal.md",
+          "upstream_sha256": "e7bc3da0dcf0d0723aec0e99b0e047d7a129048f06b7d49f6ba1ada38a2902c6"
+        },
+        {
+          "path": "references/shots/opening/dataviz-landscape-open.md",
+          "upstream_sha256": "0fff32dd3323c39bbced42f552473f71510c06bf32d01e0eb24f0fb17907648b"
+        },
+        {
+          "path": "references/shots/opening/fracture.md",
+          "upstream_sha256": "cbcdd001ba74f63e5ce16c669c8f5b637fbd3b4617b6e970e932daae27bf3b73"
+        },
+        {
+          "path": "references/shots/opening/icon-field-colorize.md",
+          "upstream_sha256": "7daafcb511f49afb7b3935c67c306a8918f628a1ef716f6c523ec49cec1658c9"
+        },
+        {
+          "path": "references/shots/opening/letterspace-materialize.md",
+          "upstream_sha256": "8a55c513c80d0fe23ed297d4e198f66d694a627b9154e794e7ea20f384eaa867"
+        },
+        {
+          "path": "references/shots/opening/magician-card-flourish.md",
+          "upstream_sha256": "c5423fce4e4eb32c8df85c71d5704be65fc2cd15f321174b2750e6d0f46e8f64"
+        },
+        {
+          "path": "references/shots/opening/orbit-ring-title-open.md",
+          "upstream_sha256": "9c554533d4cf8831f75fa68c34989f970854b5053ac55e11a5b9de4fab6d6ea6"
+        },
+        {
+          "path": "references/shots/opening/spotlight-hero-card.md",
+          "upstream_sha256": "1b3ff6146e51d32c5e8219399fdad6a1dbcaf938da77d60fd4a3a71b1f46a7cb"
+        },
+        {
+          "path": "references/shots/opening/stroke-segment-build.md",
+          "upstream_sha256": "6b83d7840d8b2ee78ffc67d7aa190ef8248b08af2c091232a2db208ae9eef82d"
+        },
+        {
+          "path": "references/shots/opening/text-as-mask.md",
+          "upstream_sha256": "75fcfe12effe6508c516f042e4d2547c5ba13485f15847322e0c736559ce4c18"
+        },
+        {
+          "path": "references/shots/outro/grain-dissolve.md",
+          "upstream_sha256": "f7fb055876757980bd80ab72f07816408b6eb9c0d3a743999761cc1ca3e2f89b"
+        },
+        {
+          "path": "references/shots/outro/logo-shrink-wordmark-lockup.md",
+          "upstream_sha256": "6ad3c6912bf2d4e8e1670b149df0adab8ddc886240181dbb58af8d1e625c13cf"
+        },
+        {
+          "path": "references/shots/outro/neon-triple-marquee.md",
+          "upstream_sha256": "05e38325e27c2a2ee296493887c5c613a06db0f75b75e63e009a30e46ca41d19"
+        },
+        {
+          "path": "references/shots/outro/outro-group-photo-launch.md",
+          "upstream_sha256": "d7ac195072fc102cb9753f1fd22f7b846c4a34547fbf7a47e801505b967e17ea"
+        },
+        {
+          "path": "references/shots/outro/ui-strip-away-outro.md",
+          "upstream_sha256": "b59fa421f1b041d72d27acedf6b555bccef0ba3d5898eb1dcbb3e790c4a85343"
+        },
+        {
+          "path": "references/shots/outro/ui-to-brand-morph.md",
+          "upstream_sha256": "a87cedcdbc6a7d9a5a6acddefe73667ff943b731de2fb3a0c4014fc6d24751cd"
+        },
+        {
+          "path": "references/shots/rhythm/beat-cut-moves.md",
+          "upstream_sha256": "c22660a8512b01548dd80642ac9543bffecba383683c90166b75c7f5b135d81e"
+        },
+        {
+          "path": "references/shots/rhythm/beat-step-list-theme-cycle.md",
+          "upstream_sha256": "bcb5eea838e06f48ea9448aa887c456e9cdf104d9f9fb6b2a014f8ad0df3af3d"
+        },
+        {
+          "path": "references/shots/rhythm/panel-grid-moves.md",
+          "upstream_sha256": "521206136207e616cce9b715a20b5578713160d07d8e9e156b645592496f8aac"
+        },
+        {
+          "path": "references/shots/rhythm/quad-split-parallel-scenes.md",
+          "upstream_sha256": "66f2ff3d790434152f1af2b8a6f887943c41ff7948cf1f1f631657cba5a40510"
+        },
+        {
+          "path": "references/shots/rhythm/rhythm-interrupt-moves.md",
+          "upstream_sha256": "c52651681ebf67f477b9e5e24e696c3a19671d450b220754fa24f11ca8795d0c"
+        },
+        {
+          "path": "references/shots/rhythm/sakuga-timing-shift.md",
+          "upstream_sha256": "a7d79605c9cb64ea22224a4c9945dc96a551a77d1f2d33fdb5287ab2266cda17"
+        },
+        {
+          "path": "references/shots/rhythm/speed-ramp-freeze.md",
+          "upstream_sha256": "31c7939fbfdd6c1ae98c9f004297641d33652c2fc1efb6641cd788305372cc7d"
+        },
+        {
+          "path": "references/shots/rhythm/trailer-grammar-moves.md",
+          "upstream_sha256": "ba1be26b36dabd864b0e2627811cfa49f0dc6ed0e94fb9a218ef0518616be4c4"
+        },
+        {
+          "path": "references/shots/transition/bottom-push-stack-wipe.md",
+          "upstream_sha256": "2a2a6bfcb4d0772f76e7b590396af03a34d7b519b3c5e593737bbe97d251919a"
+        },
+        {
+          "path": "references/shots/transition/card-flip-reveal.md",
+          "upstream_sha256": "40d36c15ac82ed0dace8c931940a3513512acea495942ab336ec67d806bcf40f"
+        },
+        {
+          "path": "references/shots/transition/card-flock-tumble.md",
+          "upstream_sha256": "f22992e27739c1925e8a6a84fc68073f1d5e1f4c980652d76c5cc5cdab8a8887"
+        },
+        {
+          "path": "references/shots/transition/circle-match-iris.md",
+          "upstream_sha256": "dff013d6789e25fb2be1e687922d7a42b54f4390bad5952d76f93c8ed8c31778"
+        },
+        {
+          "path": "references/shots/transition/gradient-transition.md",
+          "upstream_sha256": "81d0bf56b4d4a941bfad2ddf807011def39e84daa382e20d76b045b0ca69990a"
+        },
+        {
+          "path": "references/shots/transition/line-carry-transition.md",
+          "upstream_sha256": "9713a493ec37da5b2820cc4151bdf577d121d4b4a40bc322f9e4995ff6f27da5"
+        },
+        {
+          "path": "references/shots/transition/mosaic-reframe.md",
+          "upstream_sha256": "b81cc15aa34b8db62394d95130614cc3231cbeeda7754376d61f35ecfde6ab00"
+        },
+        {
+          "path": "references/shots/transition/page-turn-transitions.md",
+          "upstream_sha256": "ed033a25be0a21c444b2bdf5c905ef45792be9bc4bbba6eb63199d964b376ff3"
+        },
+        {
+          "path": "references/shots/transition/print-texture-transitions.md",
+          "upstream_sha256": "c50eda507367e44539dc6580debc6956e0b56bfa3bb9b8586a306381e4f666fe"
+        },
+        {
+          "path": "references/shots/transition/shot-transitions.md",
+          "upstream_sha256": "decd7714d0c853c76d3be4ba18d8cc4acbdaead9ccec9964c0c9a5899b4f6ca5"
+        },
+        {
+          "path": "references/shots/transition/tear-streak-transitions.md",
+          "upstream_sha256": "df802fdfd0608900635cb6f6a46cc40ddd98770d130469ca71e6354695c1e5ac"
+        },
+        {
+          "path": "references/shots/transition/transition-hidden-cut.md",
+          "upstream_sha256": "82ac434c10ded1c51b648f0c4171bc565039b476154470789b7499c179ed5290"
+        },
+        {
+          "path": "references/shots/transition/transition-travel.md",
+          "upstream_sha256": "20750c3ad096108caacc833e2d73b494ec4cebbbd6ba2c6587a6d649c091a7ef"
+        },
+        {
+          "path": "references/shots/transition/white-flash-logo-simplify-cut.md",
+          "upstream_sha256": "12b19162c8a46e901da4d591f322ac40c22813453f620c6ba9668e1d61f3b297"
+        },
+        {
+          "path": "references/shots/transition/wipe-transitions.md",
+          "upstream_sha256": "ca2484a1a47d8db59cd4a2b13b0803d7b5a74a91f10f95a3ff080250978f5db4"
+        },
+        {
+          "path": "references/shots/typography/blur-slide.md",
+          "upstream_sha256": "feb73479174b0ff073a6d774c6ed3bd250591439fbd750e1167c2f39b27a05d4"
+        },
+        {
+          "path": "references/shots/typography/brace-expand.md",
+          "upstream_sha256": "008d0af8a11ef5fbde3d5f92c877e26daf246136e39223cc66b208cdb00cc78b"
+        },
+        {
+          "path": "references/shots/typography/countdown-arc-scatter.md",
+          "upstream_sha256": "135e186d82b2b93cf3e192087e131b7a010623760786cfa2af30131f67cb9a75"
+        },
+        {
+          "path": "references/shots/typography/document-typewriter-reveal.md",
+          "upstream_sha256": "fef71272875828c4300b3cd24e7298b1029d3461a085b7a261129527ed0aedd9"
+        },
+        {
+          "path": "references/shots/typography/flying-words.md",
+          "upstream_sha256": "5a5ae0a822719cc75fe810554ee0c4f5e4d4008a4fed32bc8641065e0d307e83"
+        },
+        {
+          "path": "references/shots/typography/glitch-cycle.md",
+          "upstream_sha256": "3b785e46e0481dc581268c19eb3a55f39c4d19fdac90c8da288a6cddc91d1906"
+        },
+        {
+          "path": "references/shots/typography/gradient-word-sweep.md",
+          "upstream_sha256": "9b703bca40d0f01e26c69d29b510c19d76a4d77455df9f60758deba2040dd39c"
+        },
+        {
+          "path": "references/shots/typography/lead-word-zoom-assemble.md",
+          "upstream_sha256": "bd5495bc055d134f1de7d27816d67c2ba5449ca27a5838437e03c6a03972167d"
+        },
+        {
+          "path": "references/shots/typography/marker-underline-title.md",
+          "upstream_sha256": "024ec66b6861408e6242f4718962ef0fc3fa3d700b8697d192beaa9ce350991b"
+        },
+        {
+          "path": "references/shots/typography/outline-word-fill.md",
+          "upstream_sha256": "153886c99510897f59dcf898204c782e613740e21c8f511a32bd306fd33e020e"
+        },
+        {
+          "path": "references/shots/typography/paper-title-card.md",
+          "upstream_sha256": "0a38d1887e18f5426277d27c1da590f8870c96790b569219cdf48b6a34ef65d3"
+        },
+        {
+          "path": "references/shots/typography/pill-chip-slot-cycle-handled.md",
+          "upstream_sha256": "9744b9b58584d9170862e14d1d409888c1523adc05fe0ab3e17b1b984e071651"
+        },
+        {
+          "path": "references/shots/typography/pill-slot-cycle.md",
+          "upstream_sha256": "7720056c58042d7d6753d4adc7ef9725a705fe9c526fdf6e41db3764143db736"
+        },
+        {
+          "path": "references/shots/typography/text-column-converge.md",
+          "upstream_sha256": "d05c33be140216544c35f999b8fe546299b240132f372bfd14f2227254c6e2da"
+        },
+        {
+          "path": "references/shots/typography/title-demote-to-label.md",
+          "upstream_sha256": "4e01c04c76d9f6a3f1b18e9c75ac1502cb1aefe1ac08ef47426b8628ea9fa08f"
+        },
+        {
+          "path": "references/shots/typography/type-assembly-moves.md",
+          "upstream_sha256": "48aeb3a6ec8b284cd774a96ef27dad8c752317c6ba7d27bc34fe012eddbce388"
+        },
+        {
+          "path": "references/shots/typography/type-entrance-moves.md",
+          "upstream_sha256": "813410bca34f0f8bfe02c0ef78fcecaec70a7bcc73b228012fef8a58496676b7"
+        },
+        {
+          "path": "references/shots/typography/type-rhythm-sync.md",
+          "upstream_sha256": "aa6bd4fb39d8f898d2e84330a6e666c4658d9ffc01932b3a9789487dbb8ef099"
+        },
+        {
+          "path": "references/shots/typography/typewriter-moves.md",
+          "upstream_sha256": "e0228ab4223362dfacf62c1b0777ad881fbf93cac4e4c48b0f7b035c99fa1180"
+        },
+        {
+          "path": "references/shots/typography/vertical-word-roll-blur-cycle.md",
+          "upstream_sha256": "1183e607f2adcf76ecb3ced74c4b85f10f3b587d704bb27f0f61511a676fcb33"
+        },
+        {
+          "path": "references/shots/typography/word-relay-filmstrip.md",
+          "upstream_sha256": "c3e8ce278b9fca823b86eeb3fc11bc09530b833db8b8fecc76345cc1ec445894"
+        },
+        {
+          "path": "references/shots/typography/word-relay-geometry.md",
+          "upstream_sha256": "e2738da1f13d2dcaa8b3436908287a09e55d791187c0403380a5c1ddb7be411c"
+        },
+        {
+          "path": "references/shots/ui-entrance/avatar-bracket-carousel.md",
+          "upstream_sha256": "f4f741f6634972dde7fe9152531dbba320016dcff709b82ad64d52da535ddd42"
+        },
+        {
+          "path": "references/shots/ui-entrance/bezier-source-converge-merge.md",
+          "upstream_sha256": "5ccbbe0970128584b45014cac204da862fde611932470bbba869d3bdb7d44c8e"
+        },
+        {
+          "path": "references/shots/ui-entrance/card-stack.md",
+          "upstream_sha256": "3f6bdc5c5b10e4c9d6a6d844feecc3451d38d858abce893e8a3df56f51ac5a63"
+        },
+        {
+          "path": "references/shots/ui-entrance/carousel-3d.md",
+          "upstream_sha256": "b4d7033263bc670718df2c72127c5cab57c75aab2e3a9d80255b6e743cd05258"
+        },
+        {
+          "path": "references/shots/ui-entrance/cloner-depth-echo.md",
+          "upstream_sha256": "e20c8d15cf2655062e5792e8b55604b3ee34a707c933b20caa1ccad67e374087"
+        },
+        {
+          "path": "references/shots/ui-entrance/deck-deal-flyin.md",
+          "upstream_sha256": "7f72c46cf51c896a36014acdf63e13fca3b03f6380a69ecf2cd3b1aaae7e1459"
+        },
+        {
+          "path": "references/shots/ui-entrance/doc-park-left-pill-deal.md",
+          "upstream_sha256": "7eb4286069c90809d017dcd4ca4b03ca80de5bdbc193e1758094d501bcc16743"
+        },
+        {
+          "path": "references/shots/ui-entrance/draw-svg-trace.md",
+          "upstream_sha256": "ff01903bfc3b66cb379a05c21fde03fdd42406e9e31947334358230bc0771952"
+        },
+        {
+          "path": "references/shots/ui-entrance/element-body-moves.md",
+          "upstream_sha256": "675a6b286c094313b69ccf337d2398abe67dc9d6528eadcdcbc5bcb99df1a84e"
+        },
+        {
+          "path": "references/shots/ui-entrance/integration-hub-map.md",
+          "upstream_sha256": "ebaec72ec69d2bbf5a94d4a10d95300b4710db4cc815fe04c1ac881281c711e1"
+        },
+        {
+          "path": "references/shots/ui-entrance/list-reveal.md",
+          "upstream_sha256": "c8b818cc0a3e1e2a71a8709cedd2eaddae6d4fc9a89ba095f8fc5fa47112f8fe"
+        },
+        {
+          "path": "references/shots/ui-entrance/list-stack-press.md",
+          "upstream_sha256": "16dbf521e84adb0935fd82992ca42d31fc3e2c44d8dc5ad99d35480313b8e6de"
+        },
+        {
+          "path": "references/shots/ui-entrance/neon-frame-forerun.md",
+          "upstream_sha256": "6550bbb0c075f200dcd766eeb3bd7803684f4e6a106ac69804f59ee73f858533"
+        },
+        {
+          "path": "references/shots/ui-entrance/neon-frame-orbit-drop.md",
+          "upstream_sha256": "c23c1b0f4abf9eca186bf6f59456f0fd76437bd1d5a81e6c8e315fb24afb1089"
+        },
+        {
+          "path": "references/shots/ui-entrance/page-waterfall-wall.md",
+          "upstream_sha256": "2666f4800354164dfd54f90ebbd5741865dd299defb5cbffa83ae666bef3a0c5"
+        },
+        {
+          "path": "references/shots/ui-entrance/product-card-progressive-assemble.md",
+          "upstream_sha256": "f0aa2f12ff4a597527c1634f28c3958de44db39d535467d6fc80ad67a426ae17"
+        },
+        {
+          "path": "references/shots/ui-entrance/radial-wave.md",
+          "upstream_sha256": "d4bfb9bb8f0a0983442d6a98cff830674d995ee8dd65584563e65d78ee8bcf9a"
+        },
+        {
+          "path": "references/shots/ui-entrance/research-card-stack-scroll.md",
+          "upstream_sha256": "89ad86b38e7216d61fa62fe5c4f32c9881a0363c51fcfe4bcaf28e791d49b4d7"
+        },
+        {
+          "path": "references/shots/ui-entrance/row-embed.md",
+          "upstream_sha256": "fea67fd6cb7954c7ba0f38a5b040ca288c7681383e0210c900b3f66f791bb6b7"
+        },
+        {
+          "path": "references/shots/ui-entrance/value-stagger-gradient.md",
+          "upstream_sha256": "4c71ac50e2c7d1b5c14ce75fe19f207fc9e6b01f81ed63e57c25def59894a5cb"
+        },
+        {
+          "path": "references/shots/ui-entrance/wall-reveal-moves.md",
+          "upstream_sha256": "d507a73575bba3347d226f0aa32b587d0ca4a544eec14097bdcdc9eeaf6524b7"
+        },
+        {
+          "path": "gallery/api/library.json",
+          "upstream_sha256": "1adcdf77a3681eac6f94a3c180dcd52f7483e84f4ac33b8aef013b48a12ed590"
+        },
+        {
+          "path": "gallery/translations.js",
+          "upstream_sha256": "8b8ca2afe73e2db0c120fefe5315739a6ce64f1ddcf1578c639fe244461957d1"
+        },
+        {
+          "path": "workbench/.gitignore",
+          "upstream_sha256": "4a52326a30185e5b3080da098c35ede9d5a255b0d8a51360cb9de89025a1dd2d"
+        },
+        {
+          "path": "workbench/demosrc",
+          "upstream_sha256": "00ec8ab362db8191f9713f8c38a6e6a31d0731633e5ebc54952cfe1862eb2d00"
+        },
+        {
+          "path": "workbench/GUIDE.md",
+          "upstream_sha256": "cf05c67f7e5ab19660b0bd764ba7c7c30a4d42792f4bd9cd28a47dc9a50843bc"
+        },
+        {
+          "path": "workbench/index.html",
+          "upstream_sha256": "3b1dcb1426891ee367c640295a4d771f8ecc974584681c068f5971619cd41b64"
+        },
+        {
+          "path": "workbench/package-lock.json",
+          "upstream_sha256": "087bee4bd832e420a8e669adc5b248a40c55493ea3bd373e32d7b4055bdc6681"
+        },
+        {
+          "path": "workbench/package.json",
+          "upstream_sha256": "f2c7d01bd4bdc24c45b4c9304d110ddef1351d12222c7a495c37f276c880a475"
+        },
+        {
+          "path": "workbench/README.md",
+          "upstream_sha256": "5029b425bc7861af23e957d2b40d5a3b9a1ac409181d57f122e98fb828a52e0e"
+        },
+        {
+          "path": "workbench/remotion.config.ts",
+          "upstream_sha256": "1cb75b73e4c7b245f1b00ed68f07af40fe33d724cb4d8f55de59bd07282ace3b"
+        },
+        {
+          "path": "workbench/tsconfig.json",
+          "upstream_sha256": "e807ecb53244818d62d86b582cb4f9f407d2e6d0cd11e314e8d0ad12b2b7c79e"
+        },
+        {
+          "path": "workbench/vite.config.ts",
+          "upstream_sha256": "1085b2ab82186d04bebbca17b5bdb24e10f56fa10bd93b9853d68528c41c1a24"
+        },
+        {
+          "path": "workbench/docs/card-preview.png",
+          "upstream_sha256": "303061c102921440b9575bc7a18a49993260281e36ac9aa78fbdcfa6a863d66b"
+        },
+        {
+          "path": "workbench/docs/inspector.png",
+          "upstream_sha256": "5cbf3267d827cde0f8ee057de04325dfd885ae76e16cb566010d256caca95b26"
+        },
+        {
+          "path": "workbench/docs/library-cards.png",
+          "upstream_sha256": "e3d18e27a1df3e09675d40466cc979607b1b4309b800dd4ca1374ba7c1d8fed1"
+        },
+        {
+          "path": "workbench/docs/library-media.png",
+          "upstream_sha256": "8fc65b7d7c615b19108d6d71c4680d85a93ed93ca48d5d12f47b0c794e3cab68"
+        },
+        {
+          "path": "workbench/docs/library-sfx.png",
+          "upstream_sha256": "6aa037b4f6a7bdeacff8300ad8fac4484e5c18ef17381bdfff2d292a79f4295e"
+        },
+        {
+          "path": "workbench/docs/overview.png",
+          "upstream_sha256": "7a9225c95f28dbeec436f2c454c49028954b3a2c2d13064d1d2d7bf2e72cf4aa"
+        },
+        {
+          "path": "workbench/docs/preview.png",
+          "upstream_sha256": "a57c54aa626a17f87ee3671b9d7c1461969cc851427bd0303363e55e8c110e61"
+        },
+        {
+          "path": "workbench/docs/timeline.png",
+          "upstream_sha256": "3bde5335e91bd2db6b9507cff307d20d31c4b98c90354c51d68496944b70516e"
+        },
+        {
+          "path": "workbench/docs/topbar.png",
+          "upstream_sha256": "601e3427e9c23015a6a2bb94854e6231e8ef05982fffc0863f5b0efc4558c8bb"
+        },
+        {
+          "path": "workbench/proj-stub/workbench.ts",
+          "upstream_sha256": "ee648cc816c3a3a05f59f6d4a1f118359f5bea56592615c9c1d818b1c3ec535e"
+        },
+        {
+          "path": "workbench/public/.gitkeep",
+          "upstream_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "path": "workbench/scripts/check-demo.mjs",
+          "upstream_sha256": "b124fd23ebaaca5161f735cb9831461ac7992e7bcbf83f86d84e1b71ed24f085"
+        },
+        {
+          "path": "workbench/scripts/gen-index.mjs",
+          "upstream_sha256": "213c612eb3fa9f486e80ac0941b2158adbb591875fb11cdf0ef47adabb2f80de"
+        },
+        {
+          "path": "workbench/scripts/link.mjs",
+          "upstream_sha256": "e0df1943216c2996a868ae18efb7e39e8c734b2d4bb9b3c87b7657339ac20420"
+        },
+        {
+          "path": "workbench/scripts/open.mjs",
+          "upstream_sha256": "b5a9ccf7c451f419cb1fd5958461e6ab1dd62d2952e6e218f16a3fd4ff23db14"
+        },
+        {
+          "path": "workbench/scripts/parity.mjs",
+          "upstream_sha256": "32683ef1e89ec7d788a16d1ed5f22ba6adb22a5b20fbb6949d87bc34d6fbb432"
+        },
+        {
+          "path": "workbench/scripts/public-assets.mjs",
+          "upstream_sha256": "a3e7bd2a7d67fb36177b259c1682eaa58540a946c99d7a96092db91088ac5f79"
+        },
+        {
+          "path": "workbench/scripts/render-demos.mjs",
+          "upstream_sha256": "2df79fab4445defc15e2b694b4d19b7638a10b66e3482753f973cbedccc0b12d"
+        },
+        {
+          "path": "workbench/scripts/test-legacy.mjs",
+          "upstream_sha256": "ef553ffdc229dd8315dceb7c9bc03a5ceacad473919f0cb8a28e5bd7267d0e8a"
+        },
+        {
+          "path": "workbench/scripts/test-platform.mjs",
+          "upstream_sha256": "8da1f1ddb6c5b8e1f7dad5bdf468f92bd975fe09e2db6f6d06fe1d5c2431af47"
+        },
+        {
+          "path": "workbench/scripts/test-themes.mjs",
+          "upstream_sha256": "54dd228645d0cb7495f8a10d95ac2ab7968330bfd23b2688c925f5bd5a55607a"
+        },
+        {
+          "path": "workbench/src/App.tsx",
+          "upstream_sha256": "dfcddb95efd7e3a7e25928b6015a820c1c2563b48cffe33032a21e9e05832d51"
+        },
+        {
+          "path": "workbench/src/demoProject.ts",
+          "upstream_sha256": "6004cb981ba9e53bde71b5635f71f2f6e2ea11b6c3c325499f932bebd5ff357e"
+        },
+        {
+          "path": "workbench/src/dnd.ts",
+          "upstream_sha256": "fbd557c96db3bf8502588f40b56cd932313330b3aea3dea8ce7ccfcf3799ba04"
+        },
+        {
+          "path": "workbench/src/export-errors.ts",
+          "upstream_sha256": "4d660f21f7bf21e36a4e787cffaf42246b3af64a7ea41bed05a258e454b8e39b"
+        },
+        {
+          "path": "workbench/src/i18n.ts",
+          "upstream_sha256": "a9ebee7b5418299a8a4fafcb3d6679d39085707dd882cc00b73c6d30d7fd791c"
+        },
+        {
+          "path": "workbench/src/main.tsx",
+          "upstream_sha256": "3ec5506a723dd51c0f15c3d32e67730d9145c3604043d02131ec9302d8a8ef02"
+        },
+        {
+          "path": "workbench/src/palettePresets.ts",
+          "upstream_sha256": "fc39b80309a3c53ac5e5ca74da9f78ab8d160e4e6c632666058f783fb2cc96bc"
+        },
+        {
+          "path": "workbench/src/playerRef.ts",
+          "upstream_sha256": "0698907c6e4852092aa11fdc76e75afeecef208ad3af01e6411d13b772e386ca"
+        },
+        {
+          "path": "workbench/src/proj.d.ts",
+          "upstream_sha256": "e7e8d3805e69c054ba41afa100275b1b64e527e8526b45d19f8480e6bdddc249"
+        },
+        {
+          "path": "workbench/src/projectImport.ts",
+          "upstream_sha256": "6618c18905450616797e0eb21969cdbe3cf211dc8e851217482393503e8f25c6"
+        },
+        {
+          "path": "workbench/src/store.ts",
+          "upstream_sha256": "b3cb1bf1e57989bfb7b5f5c114a6bfdc37b5112cab795a87a0f0032205f9b564"
+        },
+        {
+          "path": "workbench/src/styles.css",
+          "upstream_sha256": "6c164f8404dd942b0c31df27474a7049365139d0244242a186d8c82fae5a4c6b"
+        },
+        {
+          "path": "workbench/src/theme.ts",
+          "upstream_sha256": "8b7bb05bb95796792f00ffe5b78830cb74d82bbc6d14d21af4535af3315cfa34"
+        },
+        {
+          "path": "workbench/src/time.ts",
+          "upstream_sha256": "7e2bb6279d118114b92f1461f2d9c5e51325145b2c13e857c7c4a038027a9592"
+        },
+        {
+          "path": "workbench/src/types.ts",
+          "upstream_sha256": "8086fb5e0f4909d4885746307715da7bcf67d5b1f4a9f630bc5763e9972516f5"
+        },
+        {
+          "path": "workbench/src/vite-env.d.ts",
+          "upstream_sha256": "65996936fbb042915f7b74a200fcdde7e410f32a669b1ab9597cfaa4b0faddb5"
+        },
+        {
+          "path": "workbench/i18n/ru/categories.json",
+          "upstream_sha256": "2839770359da8664e86a3dd296f64d8e327219f96b8b0f3f543c983515dd1fad"
+        },
+        {
+          "path": "workbench/i18n/ru/names.json",
+          "upstream_sha256": "06ecc681e15f9ead57123d35fe5c59bc8fcb25b9d6b1929c30bc7bedf3e754cf"
+        },
+        {
+          "path": "workbench/i18n/ru/summaries.1.json",
+          "upstream_sha256": "6885c10c45cd164bfdc2c9ac76c8f42ef7607e63c2e023f9aa772c16a942e5a2"
+        },
+        {
+          "path": "workbench/i18n/ru/summaries.2.json",
+          "upstream_sha256": "99e2fa4a3525688ccde33e7a06665bb5efef1d8399e785af0f3c4b07188f162d"
+        },
+        {
+          "path": "workbench/i18n/ru/summaries.3.json",
+          "upstream_sha256": "8974e6d5442872d75d9e4c160f03a537a6c69340e1cb8c5a21ae2b06e78bd308"
+        },
+        {
+          "path": "workbench/src/cards/background-cards.tsx",
+          "upstream_sha256": "41ce010a7905f606cc9f47138eb933666d500d9651960cc3e38195dfcb6d4341"
+        },
+        {
+          "path": "workbench/src/cards/buildRegistry.ts",
+          "upstream_sha256": "5144e9e730446e24ed0e4f89b013e888053d5824bea74286a9ea8d7f78675042"
+        },
+        {
+          "path": "workbench/src/cards/demoCards.ts",
+          "upstream_sha256": "fb09ef32efc697b710b74a69899c8b2eaf8730eaf5bbc194ca75039ed93d4a89"
+        },
+        {
+          "path": "workbench/src/cards/legacyCards.ts",
+          "upstream_sha256": "c889d5211d9c33ad14b05440a64d5d2c2be41bc0fb3b10b1f0f80a47eb1aa27d"
+        },
+        {
+          "path": "workbench/src/cards/manifest.ts",
+          "upstream_sha256": "10dbce6027669fdf5938bda861e9b26a679f3c88e720039ba2dc6600706fc017"
+        },
+        {
+          "path": "workbench/src/cards/media-cards.tsx",
+          "upstream_sha256": "83222304ded8fb3acce5a82a8da3300b635b2f61edac55fcf166a68f1c5e03a7"
+        },
+        {
+          "path": "workbench/src/cards/projectCards.ts",
+          "upstream_sha256": "927e093ec639d816285c4dd46307d43d120301254c57b99c36727f4eac863f88"
+        },
+        {
+          "path": "workbench/src/cards/registry.ts",
+          "upstream_sha256": "785a9b2ae4c6f7f059d860b54eacb0a23d9b510fd35a07ce0b81d4697167c7dc"
+        },
+        {
+          "path": "workbench/src/cards/shared.tsx",
+          "upstream_sha256": "dd689d886c1038a74c907c25ec0e7fb0c65942e10fae53425bdf2cc678084249"
+        },
+        {
+          "path": "workbench/src/cards/text-basic.tsx",
+          "upstream_sha256": "319aadfabcce4c8c6694e52d56e562037d8c23975bad9472e015ff05f6e92750"
+        },
+        {
+          "path": "workbench/src/cards/types.ts",
+          "upstream_sha256": "7219651d75df3845dcb29da3ccad1b7da4ebf1e44e724033672b2e2d16e1c2ec"
+        },
+        {
+          "path": "workbench/src/panels/Inspector.tsx",
+          "upstream_sha256": "893fb9a40a44e8a8be65c80b4978b56a46286ec2fa8116dc382d05e825772279"
+        },
+        {
+          "path": "workbench/src/panels/LibraryPanel.tsx",
+          "upstream_sha256": "f0e91255ca0c67fae0cafd94bbc8e8c1701ef513122a38ca705d3da32572c5f7"
+        },
+        {
+          "path": "workbench/src/panels/ThemePanel.tsx",
+          "upstream_sha256": "bedd10db7707a11d12119ca4e88a0ef9138bd9e3ca7e40149a2a316325800ba0"
+        },
+        {
+          "path": "workbench/src/preview/Composition.tsx",
+          "upstream_sha256": "2aebbbf17912ccfbdd518a62907aea223a52ee869a8aa39d5f85a701d9038d49"
+        },
+        {
+          "path": "workbench/src/preview/PreviewPanel.tsx",
+          "upstream_sha256": "f0c2e2edb9252f52e95dafd75cfbc5dc6a48da50dc319ef62a190e80c04e2bdb"
+        },
+        {
+          "path": "workbench/src/remotion/index.ts",
+          "upstream_sha256": "957e481dd33a29b4a55ae0e95dbf763b7e48c37c427ca4bd1275faf34bc07a74"
+        },
+        {
+          "path": "workbench/src/remotion/Root.tsx",
+          "upstream_sha256": "9d41f9ffc6a7566f99a9741f6e04a1105685166c491f60764956a1cb4034186a"
+        },
+        {
+          "path": "workbench/src/remotion/zodFromCard.ts",
+          "upstream_sha256": "88291fefe07b80fc9b2f14ee831cb728d22f22633be5deca31c4f47daf860772"
+        },
+        {
+          "path": "workbench/src/timeline/ClipView.tsx",
+          "upstream_sha256": "e6fa17544a291a022949349b833e7d66e4b911ceb03337287f2de396633f2471"
+        },
+        {
+          "path": "workbench/src/timeline/Ruler.tsx",
+          "upstream_sha256": "1b9a2c874d57898ae9fa53da1640560f3454cf82b6bdba417fd418829e39d8f4"
+        },
+        {
+          "path": "workbench/src/timeline/Timeline.tsx",
+          "upstream_sha256": "2df00cbb014f676ba0fdc0f2def1dde933e77f1990e3149234b3d128098f950f"
+        },
+        {
+          "path": "workbench/src/cards/inkpress/caption-strip.tsx",
+          "upstream_sha256": "d4620737df93a0c8f10417c975aa8bf15ff86855f9a02393a9ce8bf907999162"
+        },
+        {
+          "path": "workbench/src/cards/inkpress/digit-roll.tsx",
+          "upstream_sha256": "0918fdea310dbdccd62fd6f457e9a331c99eaadfae425e8a9fa35d7c2fd8df39"
+        },
+        {
+          "path": "workbench/src/cards/inkpress/flash-cut.tsx",
+          "upstream_sha256": "876d479d88a4d83b601ca94b53f9d793bf59ca1a8282e50011574c125a0a7fe8"
+        },
+        {
+          "path": "workbench/src/cards/inkpress/title-card.tsx",
+          "upstream_sha256": "158b5097398bef012c3b2576885e9fba2e047b87d9fa236a7bed8d187538a6ce"
+        },
+        {
+          "path": "template/src/index.ts",
+          "upstream_sha256": "98b03b1da7aa397e0fc89cb4600c418d3572b389cb1831b1e72e9b4400a5a34e"
+        },
+        {
+          "path": "template/src/Root.tsx",
+          "upstream_sha256": "7858c27403f8360a1fd1022008a9bc5247610c4bd9620c4e47db97e0d2f8c19c"
+        },
+        {
+          "path": "template/src/workbench.ts",
+          "upstream_sha256": "4b9ff82d61ac195acc02176594a8725e3fdccf0408a155516c70fe2e941cd90e"
+        },
+        {
+          "path": "template/src/aifl/Caption.tsx",
+          "upstream_sha256": "c364ad6e6c57fc53cc70b1b20f4c120efd6128038977668ed492ac76b2b12c0c"
+        },
+        {
+          "path": "template/src/aifl/DigitRoll.tsx",
+          "upstream_sha256": "5a7764a0d290a4e4da86b757a8a945f5f727d3f3831ee5c0f230e201c73c0081"
+        },
+        {
+          "path": "template/src/aifl/FlashCut.tsx",
+          "upstream_sha256": "5bf94f14c44073f2190058a12cebbd9745c9e20af5ec5fc826354ecc2e2b61f2"
+        },
+        {
+          "path": "template/src/aifl/live-layout.json",
+          "upstream_sha256": "8db053585b4f06453d5795f31c42ce647ca4ccb7a0bcc9d1bfcf059bf89ddf52"
+        },
+        {
+          "path": "template/src/aifl/Main.tsx",
+          "upstream_sha256": "8cae93951c2563b5977a6fd153fd80924c8b4694fc7edaff71ea699bf4ea0041"
+        },
+        {
+          "path": "template/src/aifl/PaperTitleCard.tsx",
+          "upstream_sha256": "6d7c020fa93e1948ccdb7f744dc210c21346ceff8c35e6c8ba8fdf5a7abcdee0"
+        },
+        {
+          "path": "template/src/themes/manifest.tsx",
+          "upstream_sha256": "8bc9f91368919e954bff0b37bf5c0f7ad9906f96485aaa2396a79b65adf10bb5"
+        },
+        {
+          "path": "template/src/themes/palette-assets.json",
+          "upstream_sha256": "02590052e2bb374494a2596952d83e8bf62b558537837e99b6ea660dbc0bd1f0"
+        },
+        {
+          "path": "template/src/themes/palette-assets.ts",
+          "upstream_sha256": "f95e96134e19b15bcd79bcdea22a31ae722bbb51320e4632dd55a48d2f28abb4"
+        },
+        {
+          "path": "template/src/themes/palettes.json",
+          "upstream_sha256": "c70f6ddbda81f404a794de72ae32b71e23ebd22f5dd30b3eddc1e09c9a2152a7"
+        },
+        {
+          "path": "template/src/themes/ThemedFilm.tsx",
+          "upstream_sha256": "31fcbaa4208271b4f24245431da6c8d132899bb9a943c4155319fcfb1df16a2d"
+        },
+        {
+          "path": "template/src/themes/visual-theme.tsx",
+          "upstream_sha256": "7fe8ed2925ae2b03a88a681e8cf219d129f45bfcd96592c77e7da6e3a41eb8cd"
+        },
+        {
+          "path": "template/src/aifl/live/PageCam.tsx",
+          "upstream_sha256": "4f9d82a43003bbb799d385b8831093c6abf6df92b99d10c5d25441fcf4380831"
+        },
+        {
+          "path": "template/src/aifl/live/SceneDetail.tsx",
+          "upstream_sha256": "6f7fab844cd48143ce9edbd81671ec54cbc466fa0ec4f7678413e2df90558bd3"
+        },
+        {
+          "path": "template/src/aifl/live/SceneFlyIn.tsx",
+          "upstream_sha256": "fd6eeb10a10cf2da0f9e449234eb2096a718312338f750e4e58eb00c6d39a671"
+        },
+        {
+          "path": "template/src/aifl/live/SceneOpen.tsx",
+          "upstream_sha256": "c10ba2e6fea6f3eb1e4a41216dd845a7595d0bea3fc49cd725f174eceec21640"
+        },
+        {
+          "path": "template/src/aifl/live/SceneOutroLive.tsx",
+          "upstream_sha256": "d8466e88c09d700581229bd0e8fef8ffa2d4f80e8b28b9c161e35dc000bf21cf"
+        },
+        {
+          "path": "template/src/aifl/live/ScenePapers.tsx",
+          "upstream_sha256": "402181d52a056b3f417cbf5f3813e49c10aa99f04cc8252c5e6d8370bda3f5c7"
+        },
+        {
+          "path": "template/src/aifl/live/SceneWbr.tsx",
+          "upstream_sha256": "36e9487d7abeb93509290719eea06ed7701b95d8ebd4d295a74c52c084edd346"
+        },
+        {
+          "path": "jianying-export/.gitignore",
+          "upstream_sha256": "604faa30139746c270b09a01b14595004fe2712a3a7c1594d8e1fbdf23aca15b"
+        },
+        {
+          "path": "jianying-export/aifl_promo.py",
+          "upstream_sha256": "857f5ecd1f4f045e8a2589645af0f8fbeea3c46eb47dc389972fa30a2625324c"
+        },
+        {
+          "path": "jianying-export/mac_draft.py",
+          "upstream_sha256": "6680063c28e484f4df02475428e3bcd2cd7ed4ef65aa0dd0160d13aac6142f5e"
+        },
+        {
+          "path": "jianying-export/smoke_test.py",
+          "upstream_sha256": "7d830c63fcf6ec86771aa829156039fd23693efd260545fdf7ffe33106fd4b0a"
+        },
+        {
+          "path": "jianying-export/windows_draft.py",
+          "upstream_sha256": "c1f8b0c7a6b541b11b0e37c51b85164de5e2852dade9e8ee24adcda446471998"
+        }
+      ]
+    }
+  ]
+}

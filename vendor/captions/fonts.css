@@ -1,0 +1,7 @@
+/* Locally served licensed fonts. Individual notices are retained in ../../fonts/. */
+@font-face{font-family:'Inter Tight';src:url('../../fonts/InterTight.ttf');font-weight:100 900}
+@font-face{font-family:'Newsreader';src:url('../../fonts/Newsreader.ttf');font-weight:200 800}
+@font-face{font-family:'Newsreader';src:url('../../fonts/Newsreader-Italic.ttf');font-weight:200 800;font-style:italic}
+@font-face{font-family:'JetBrains Mono';src:url('../../fonts/JetBrainsMono.ttf');font-weight:100 800}
+@font-face{font-family:'Anton';src:url('../../fonts/Anton-Regular.ttf')}
+@font-face{font-family:'Special Elite';src:url('../../fonts/SpecialElite.ttf')}

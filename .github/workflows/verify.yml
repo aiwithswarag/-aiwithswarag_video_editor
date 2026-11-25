@@ -1,14 +1,14 @@
 name: Verify local editor
 on:
   push:
-    branches: [main, feat/swarag-local-studio]
+    branches: [main]
   pull_request:
 permissions:
   contents: read
 jobs:
   windows:
     runs-on: windows-latest
-    timeout-minutes: 20
+    timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -18,7 +18,10 @@ jobs:
           cache-dependency-path: requirements.lock.txt
       - name: Install local runtime
         shell: pwsh
-        run: ./Setup.ps1 -PythonPath (Get-Command python).Source
+        run: ./Setup.ps1 -PythonPath (Get-Command python).Source -SkipNarration
       - name: Test synthetic fixtures only
         shell: pwsh
         run: ./.venv/Scripts/python.exe -m pytest -q
+      - name: Check motion compositions
+        shell: pwsh
+        run: ./.tools/node/bin/node.exe node_modules/typescript/bin/tsc --noEmit

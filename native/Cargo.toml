@@ -1,0 +1,14 @@
+[package]
+name = "swarag-native"
+version = "2.0.0"
+edition = "2024"
+publish = false
+
+[dependencies]
+fframes = { version = "=1.4.2-rc.11", features = ["cli", "captions", "lottie", "3d"] }
+
+[workspace]
+
+[profile.release]
+incremental = true
+codegen-units = 16
