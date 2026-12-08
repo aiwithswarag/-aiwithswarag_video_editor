@@ -112,9 +112,18 @@ def edit(plan, *, overwrite=False):
     source, destination = Path(plan["input"]), Path(plan["output"])
     info = probe(source)
     destinations = [destination] + [destination.with_name(destination.stem + f"_{p}.mp4") for p in plan.get("exports", [])]
-    if any(p.resolve() == source.resolve() for p in destinations): raise ValueError("An export would overwrite the source")
+    companions=[destination.with_suffix(ext) for ext in ('.srt','.words.json','.report.json')]
+    protected={source.resolve()}
+    protected.update(Path(p).resolve() for p in [plan.get('captions',{}).get('words'),plan.get('audio',{}).get('music'),
+                     *[c.get('file') for c in plan.get('audio',{}).get('sfx',[])]] if p)
+    if any(p.resolve() in protected for p in [*destinations,*companions]): raise ValueError("An export would overwrite an input source or transcript")
+    previous_report=destination.with_suffix('.report.json')
+    owns_sidecars=False
+    if overwrite and previous_report.exists():
+        try:owns_sidecars=json.loads(previous_report.read_text(encoding='utf-8')).get('caption_words',0)>0
+        except (ValueError,OSError):pass
     if not overwrite:
-        for p in destinations:
+        for p in [*destinations,*companions]:
             if p.exists(): raise FileExistsError(p)
     destination.parent.mkdir(parents=True, exist_ok=True)
     width = int(number(plan.get("width", 1080), "resolution", 128, 4320))
@@ -228,6 +237,8 @@ def edit(plan, *, overwrite=False):
         if words:
             write_srt(destination.with_suffix(".srt"), words, width=prepared_info["width"], height=prepared_info["height"])
             write_json(destination.with_suffix(".words.json"), {"words":words,"review_required":True})
+        elif owns_sidecars:
+            for suffix in ('.srt','.words.json'):destination.with_suffix(suffix).unlink(missing_ok=True)
         if render_report: render_report['output'] = str(destination)
         report = {"version":__version__, "source":str(source), "source_duration":info["duration"], "keeps_source_seconds":keeps,
                   "effects_output_seconds":timed_effects,"caption_words":len(words),"caption_position":position,

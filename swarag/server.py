@@ -7,6 +7,7 @@ import mimetypes
 import os
 import re
 import secrets
+import tempfile
 import threading
 import time
 import urllib.parse
@@ -33,7 +34,7 @@ def create_from_form(data):
     caption={'enabled':bool(data.get('captions',True)),'style':data.get('caption_style','emphasis'),'model':'small'}
     source=str(data.get('source','')).strip().strip('"')
     if mode=='shorts':
-        return jobs.submit('shorts',{'input':source,'output_dir':str(folder),'formats':[f for f in formats if f!='landscape'] or ['vertical'],
+        return jobs.submit('shorts',{'input':source,'output_dir':str(folder),'formats':formats,'captions':caption['enabled'],
                            'count':int(data.get('count',3)),'seconds':float(data.get('seconds',60)),
                            'caption_style':caption['style'],'mode':data.get('reframe','crop')})
     p={'version':2,'title':title,'output_dir':str(folder),'formats':formats,'fps':30,'resolution':1080,
@@ -72,7 +73,8 @@ def serve(host='127.0.0.1',port=7860,open_browser=False):
         def json(self,value,status=200):
             raw=json.dumps(value,ensure_ascii=False).encode();self.send_response(status)
             self.send_header('Content-Type','application/json; charset=utf-8');self.send_header('Content-Length',str(len(raw)))
-            self.send_header('Cache-Control','no-store');self.end_headers();self.wfile.write(raw)
+            self.send_header('Cache-Control','no-store');self.end_headers()
+            if self.command!='HEAD':self.wfile.write(raw)
         def read_json(self):
             size=int(self.headers.get('Content-Length','0'))
             if not 0<size<=2_000_000:raise ValueError('Invalid request size')
@@ -97,14 +99,17 @@ def serve(host='127.0.0.1',port=7860,open_browser=False):
                 if base not in path.parents or not path.is_file():self.json({'error':'Workbench is not built; run Setup.ps1'},404);return
                 if path.name=='index.html':
                     content=path.read_text(encoding='utf-8').replace('<head>','<head><script>window.STUDIO_KEY='+json.dumps(token)+'</script>').encode()
-                    self.send_response(200);self.send_header('Content-Type','text/html; charset=utf-8');self.send_header('Content-Length',str(len(content)));self.send_header('Cache-Control','no-store');self.end_headers();self.wfile.write(content)
+                    self.send_response(200);self.send_header('Content-Type','text/html; charset=utf-8');self.send_header('Content-Length',str(len(content)));self.send_header('Cache-Control','no-store');self.end_headers()
+                    if self.command!='HEAD':self.wfile.write(content)
                 else:self.send_file(path)
                 return
             if route=='/':
                 content=(ROOT/'studio/web/index.html').read_text(encoding='utf-8').replace('__STUDIO_TOKEN__',token).encode()
                 self.send_response(200);self.send_header('Content-Type','text/html; charset=utf-8')
                 self.send_header('Cache-Control','no-store');self.send_header('Referrer-Policy','no-referrer')
-                self.send_header('Content-Length',str(len(content)));self.end_headers();self.wfile.write(content);return
+                self.send_header('Content-Length',str(len(content)));self.end_headers()
+                if self.command!='HEAD':self.wfile.write(content)
+                return
             if not self.authorized():self.json({'error':'Local studio authorization required'},403);return
             try:
                 if route=='/api/catalog':
@@ -127,19 +132,35 @@ def serve(host='127.0.0.1',port=7860,open_browser=False):
                     target=Path(files[int(index)]);self.send_file(target)
                 else:self.json({'error':'Not found'},404)
             except (ValueError,KeyError,IndexError,OSError) as error:self.json({'error':str(error)},400)
+        def do_HEAD(self):
+            self.do_GET()
         def send_file(self,path):
             size=path.stat().st_size;start=0;end=size-1;partial=False
             if self.headers.get('Range'):
-                match=re.fullmatch(r'bytes=(\d+)-(\d*)',self.headers['Range'])
-                if not match:self.send_response(416);self.end_headers();return
-                start=int(match[1]);end=min(int(match[2]) if match[2] else end,end);partial=True
-                if start>end:self.send_response(416);self.end_headers();return
+                match=re.fullmatch(r'bytes=(\d*)-(\d*)',self.headers['Range'])
+                valid=bool(match and (match[1] or match[2]) and size)
+                if valid:
+                    if match[1]:
+                        start=int(match[1]);end=min(int(match[2]) if match[2] else end,end)
+                    else:
+                        count=int(match[2]);start=max(0,size-count);valid=count>0
+                    valid=valid and start<=end
+                if not valid:
+                    self.send_response(416);self.send_header('Content-Range',f'bytes */{size}')
+                    self.send_header('Content-Length','0');self.end_headers();return
+                partial=True
             self.send_response(206 if partial else 200)
             self.send_header('Content-Type',mimetypes.guess_type(str(path))[0] or 'application/octet-stream')
             self.send_header('Accept-Ranges','bytes');self.send_header('Content-Length',str(end-start+1))
             self.send_header('Referrer-Policy','no-referrer')
+            self.send_header('X-Content-Type-Options','nosniff')
+            if path.suffix.lower()=='.svg':
+                # Imported SVGs remain images even when opened as a document;
+                # embedded scripts must not run with the local studio's origin.
+                self.send_header('Content-Security-Policy',"sandbox; default-src 'none'; style-src 'unsafe-inline'; img-src data:")
             if partial:self.send_header('Content-Range',f'bytes {start}-{end}/{size}')
             self.end_headers()
+            if self.command=='HEAD':return
             with path.open('rb') as stream:
                 stream.seek(start);left=end-start+1
                 while left:
@@ -159,12 +180,17 @@ def serve(host='127.0.0.1',port=7860,open_browser=False):
                     if not 0<length<=20*1024**3:raise ValueError('Upload must be 1 byte–20 GB')
                     directory=ROOT.parent/'deliverables'/'studio-imports';directory.mkdir(parents=True,exist_ok=True)
                     target=directory/f'{secrets.token_hex(16)}-{slug(Path(name).stem)}{Path(name).suffix.lower()}'
-                    with target.open('xb') as stream:
-                        left=length
-                        while left:
-                            block=self.rfile.read(min(left,1024*1024))
-                            if not block:raise ValueError('Upload interrupted')
-                            stream.write(block);left-=len(block)
+                    # Publish only after every declared byte arrives. Interrupted
+                    # transfers never expose a partially written media URL.
+                    with tempfile.TemporaryDirectory(prefix='.upload-',dir=directory) as temp:
+                        partial=Path(temp)/'media.part'
+                        with partial.open('xb') as stream:
+                            left=length
+                            while left:
+                                block=self.rfile.read(min(left,1024*1024))
+                                if not block:raise ValueError('Upload interrupted')
+                                stream.write(block);left-=len(block)
+                        os.replace(partial,target)
                     self.json({'path':str(target),'name':name,'url':f'http://127.0.0.1:{self.server.server_port}/imports/{target.name}'});return
                 data=self.read_json()
                 if route=='/api/create':self.json(create_from_form(data),202)

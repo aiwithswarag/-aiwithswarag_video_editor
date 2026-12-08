@@ -854,13 +854,30 @@ def fx_red_collage(c, e):
     s = 1.12 - 0.12 * ease_out(c.lt / 0.4)
     place(c, w, c.W / 2, max(w.height * 0.42, c.fy - c.fw * 1.05), s, 0, clamp(c.lt / 0.12) * al, behind=True)
     lines = e.o.get('lines', 'ONE CLIP.|51 EFFECTS.|ZERO APPS.').split('|')
-    size = cached(e, 'sz', lambda: lines_fit(lines, c.W * 0.8, 'uib', int(c.W * 0.14)))
-    y = max(c.H * 0.5, c.fy + c.fw * 1.55)
-    for j, ln in enumerate(lines):
-        im = cached(e, ('l', j), lambda: text_img(ln, size, 'uib', red if j == 1 else (255, 255, 255), shadow=8))
+    top = max(c.H * 0.52, c.fy + c.fw * 1.05)
+    bottom = c.H * 0.88
+    if bottom - top < c.H * 0.1:
+        top, bottom = c.H * 0.06, max(c.H * 0.16, c.fy - c.fw * 1.05)
+    def text_block():
+        size = lines_fit(lines, c.W * 0.8, 'uib', int(c.W * 0.14))
+        # Measure the actual raster bounds, including shadows. The previous
+        # face-relative start could put the entire lower block off screen.
+        while True:
+            images = [text_img(ln, size, 'uib', red if j == 1 else (255, 255, 255),
+                               shadow=max(1, size * 0.055)) for j, ln in enumerate(lines)]
+            images = [im.crop(im.getbbox()) if im.getbbox() else im for im in images]
+            gap = size * 0.12
+            height = sum(im.height for im in images) + gap * max(0, len(images) - 1)
+            if height <= max(c.H * 0.12, bottom - top) or size <= 8: return images, gap, height
+            size = max(8, int(size * 0.9))
+    images, gap, height = cached(e, 'text-block', text_block)
+    y = min(top, bottom - height)
+    for j, im in enumerate(images):
         kk = clamp((c.lt - 0.18 - 0.13 * j) / 0.16)
-        if kk > 0: place(c, im, c.W * 0.05 + im.width / 2, y + im.height / 2, 1.4 - 0.4 * ease_out(kk), 0, kk * al, guard=True)
-        y += size * 1.0
+        # The block is positioned outside the face, so the broad face guard
+        # must not erase letters that overlap the speaker's shirt.
+        if kk > 0: place(c, im, c.W * 0.05 + im.width / 2, y + im.height / 2, 1.4 - 0.4 * ease_out(kk), 0, kk * al)
+        y += im.height + gap
     tag = cached(e, 'tag', lambda: text_img(e.o.get('tag', 'REC  ·  RED COLLAGE'), c.W * 0.027, 'mono', red))
     dot = Image.new('RGBA', (int(tag.height * 0.4),) * 2, (0, 0, 0, 0)); ImageDraw.Draw(dot).ellipse([0, 0, dot.width - 1, dot.width - 1], fill=red + (255,))
     blink = 1.0 if int(c.lt * 2.5) % 2 == 0 else 0.35

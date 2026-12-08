@@ -102,6 +102,17 @@ def verify_video(path, *, expected_duration=None, expected_audio=None, decode=Tr
         raise RuntimeError(f"Duration mismatch: expected {expected_duration:.3f}s, got {info['duration']:.3f}s")
     if expected_audio is not None and info["audio"] != expected_audio:
         raise RuntimeError("Output audio stream mismatch")
+    if expected_audio:
+        stream = next(s for s in info['raw']['streams'] if s['codec_type'] == 'audio')
+        # Finished MP4s must carry audio across the complete video timeline.
+        # Presence alone accepts truncated or delayed audio. Container formats
+        # without per-stream durations still receive the full decode check.
+        if stream.get('duration') is not None:
+            start = float(stream.get('start_time', 0))
+            end = start + float(stream['duration'])
+            tolerance = max(.25, 2 / info['fps'])
+            if abs(start) > tolerance or abs(end-info['duration']) > tolerance:
+                raise RuntimeError(f'Audio duration mismatch: video {info["duration"]:.3f}s, audio {start:.3f}–{end:.3f}s')
     if decode:
         ffmpeg(["-v", "error", "-xerror", "-i", path, "-map", "0:v:0", "-map", "0:a?", "-f", "null", "-"])
     return {k: v for k, v in info.items() if k != "raw"}

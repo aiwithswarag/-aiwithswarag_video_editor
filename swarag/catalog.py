@@ -2,6 +2,7 @@
 import json
 from pathlib import Path
 from .runtime import ROOT
+from . import __version__
 
 
 def catalog():
@@ -10,7 +11,7 @@ def catalog():
     from .narration import available,voices
     from .native import binary
     from .blender import available as blender_available
-    return {'product':'Swarag Video Director','version':'2.0.0','owner':'Swarag Ravikumar','handle':'@aiwithSwarag',
+    return {'product':'Swarag Video Director','version':__version__,'owner':'Swarag Ravikumar','handle':'@aiwithSwarag',
             'effects':[{'id':k,'description':v[1]} for k,v in engine().EFFECTS.items()],
             'captions':['clean','boxed','emphasis',*ANIMATED_CAPTIONS],
             'shots':json.loads((ROOT/'assets/shot-catalog.json').read_text(encoding='utf-8')),

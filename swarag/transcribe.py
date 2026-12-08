@@ -8,7 +8,12 @@ from .runtime import ROOT, probe, write_json, ffmpeg, audio_info
 from .timeline import validate_words
 
 
-def transcribe(source, output, *, model="small", language=None, offline=False):
+def transcribe(source, output, *, model="small", language=None, offline=False, overwrite=False):
+    source, output = Path(source).resolve(), Path(output).resolve()
+    if source == output: raise ValueError('Transcript output must not replace the source')
+    if output.suffix.lower() != '.json': raise ValueError('Transcript output must be JSON')
+    if output.exists() and not overwrite: raise FileExistsError(output)
+    output.parent.mkdir(parents=True, exist_ok=True)
     audio_info(source)
     from faster_whisper import WhisperModel
     cache = Path(os.environ.get("SWARAG_MODEL_CACHE", ROOT / ".cache" / "whisper"))
@@ -26,9 +31,14 @@ def transcribe(source, output, *, model="small", language=None, offline=False):
     words = []
     for segment in segments:
         for w in segment.words or []:
-            if w.word.strip() and w.end > w.start:
-                words.append({"w": w.word.strip(), "s": round(w.start, 3), "e": round(w.end, 3)})
+            start, end = round(w.start, 3), round(w.end, 3)
+            if w.word.strip() and end > start:
+                words.append({"w": w.word.strip(), "s": start, "e": end})
     words = validate_words(words)
-    write_json(output, {"language": info.language, "model": model, "words": words,
-                        "review_required": True, "note": "Machine transcription; verify proper names and quotations against audio."})
+    with tempfile.TemporaryDirectory(prefix='.transcript-', dir=output.parent) as temp:
+        staged = Path(temp)/'words.json'
+        write_json(staged, {"language": info.language, "model": model, "words": words,
+                            "review_required": True, "note": "Machine transcription; verify proper names and quotations against audio."})
+        if output.exists() and not overwrite: raise FileExistsError(output)
+        os.replace(staged, output)
     return words

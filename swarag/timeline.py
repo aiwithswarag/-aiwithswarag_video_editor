@@ -28,6 +28,12 @@ def validate_keeps(keeps, duration):
     return result
 
 
+def integer(value, name, low=None, high=None):
+    result = number(value, name, low, high)
+    if result != int(result): raise ValueError(f'{name} must be an integer')
+    return int(result)
+
+
 def keeps_from_silence(log, duration, padding=0.15):
     events = re.findall(r"silence_(start|end):\s*([0-9.eE+-]+)", log)
     silence, start = [], None

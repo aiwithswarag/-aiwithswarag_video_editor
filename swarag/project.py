@@ -11,7 +11,7 @@ import shutil
 import tempfile
 from .runtime import ROOT, probe, audio_info, ffmpeg, verify_video, write_json
 from .pipeline import edit, PROFILES
-from .timeline import number, validate_words
+from .timeline import number, integer, validate_words
 from .browser import render_motion, capture
 from .audio import finish_audio
 from .transcribe import transcribe
@@ -42,9 +42,9 @@ def normalize_project(raw, base=None):
     p['formats']=p.get('formats',['vertical'])
     if not isinstance(p['formats'],list) or not p['formats'] or len(set(p['formats']))!=len(p['formats']) or any(f not in PROFILES for f in p['formats']):
         raise ValueError('Formats must be unique vertical, landscape, square or portrait names')
-    p['resolution']=int(number(p.get('resolution',1080),'resolution',256,2160))
+    p['resolution']=integer(p.get('resolution',1080),'resolution',256,2160)
     if p['resolution']%2:raise ValueError('Resolution must be even')
-    p['fps']=int(number(p.get('fps',30),'fps',12,60))
+    p['fps']=integer(p.get('fps',30),'fps',12,60)
     scenes=p.get('scenes')
     if not isinstance(scenes,list) or not 1<=len(scenes)<=500:raise ValueError('A project needs 1–500 scenes')
     scene_keys={'kind','source','url','title','subtitle','eyebrow','footer','items','duration','start','end','effects','captions','trim','grade','fit','focus','narration','voiceover','shot','replacements','selector'}
@@ -103,6 +103,10 @@ def source_identity(path):
     return {'path':str(p.resolve()),'bytes':s.st_size,'mtime_ns':s.st_mtime_ns}
 
 
+def file_digest(path):
+    with Path(path).open('rb') as stream:return hashlib.file_digest(stream,'sha256').hexdigest()
+
+
 def transcribe_cached(source, work, options, offline):
     if options.get('words'):return str(Path(options['words']).resolve())
     key=cache_key({'source':source_identity(source),'model':options.get('model','small'),'language':options.get('language')})
@@ -123,15 +127,47 @@ def ensure_audio(source,destination,duration):
     ffmpeg(args)
 
 
-def render_project(raw, *, overwrite=False, progress=None):
+def render_project(raw, *, overwrite=False, progress=None, resume=False):
     p=normalize_project(raw);directory=Path(p['output_dir']);directory.mkdir(parents=True,exist_ok=True)
     work=directory/'.work';work.mkdir(exist_ok=True)
     targets=[directory/f'{slug(p["title"])}_{fmt}.mp4' for fmt in p['formats']]
-    if not overwrite and any(t.exists() for t in targets):raise FileExistsError('Output exists; use a new revision or explicit overwrite')
     inputs={Path(s[k]).resolve() for s in p['scenes'] for k in ('source','voiceover') if s.get(k)}
-    if any(t.resolve() in inputs for t in targets):raise ValueError('Output would replace a source')
+    inputs.update(Path(c['words']).resolve() for c in [p.get('captions',{}),*[s.get('captions',{}) for s in p['scenes']]] if c.get('words'))
+    inputs.update(Path(v).resolve() for v in [p.get('audio',{}).get('music'),*[c.get('file') for c in p.get('audio',{}).get('sfx',[])]] if v)
+    published=[*targets,*[t.with_suffix(ext) for t in targets for ext in ('.srt','.words.json')],directory/'project.json',directory/'production.report.json',directory/'production.pending.json']
+    if any(t.resolve() in inputs for t in published):raise ValueError('Output would replace an input source or transcript')
+    engine_hash=engine_identity()
+    identity=cache_key({'project':p,'engine':engine_hash,'inputs':[source_identity(v) for v in sorted(inputs)]})
+    pending=directory/'production.pending.json';completed=directory/'production.report.json'
+    companions=[t.with_suffix(ext) for t in targets for ext in ('.srt','.words.json')]
+    def retire_sidecars(record):
+        for item in record.get('retired_files',[]):
+            path=Path(item['path'])
+            if path not in companions:raise ValueError('Unexpected retired subtitle file')
+            if path.exists():
+                if file_digest(path)!=item['sha256']:raise ValueError('A subtitle file changed; use a new revision')
+                path.unlink()
+    if not overwrite and any(t.exists() for t in [*targets,*companions]):
+        record_file=pending if pending.exists() else completed
+        if not resume or not record_file.exists():raise FileExistsError('Output exists; use a new revision or explicit overwrite')
+        record=json.loads(record_file.read_text(encoding='utf-8'))
+        if record.get('render_identity')!=identity:raise ValueError('Cannot resume exports from different inputs, settings or rendering code')
+        files=record.get('publication_files',[])
+        if not files or {r['path'] for r in record['outputs']}!={str(t) for t in targets}:raise ValueError('Incomplete recovery manifest')
+        for item in files:
+            path=Path(item['path'])
+            if path not in published:raise ValueError('Unexpected recovery file')
+            if path.exists() and file_digest(path)!=item['sha256']:raise ValueError('A published file changed; use a new revision')
+        if all(Path(item['path']).exists() for item in files):
+            for row in record['outputs']:verify_video(row['path'],expected_duration=row['duration'],expected_audio=True)
+            retire_sidecars(record)
+            write_json(completed,record);pending.unlink(missing_ok=True)
+            return record
+        # All surviving files belong to this verified publication. Reassemble
+        # the missing exports from checked scene caches and finish publication.
+        overwrite=True
     write_json(directory/'project.json',p)
-    prepared=[];engine_hash=engine_identity()
+    prepared=[]
     def event(message,percent):
         print(message,flush=True)
         if progress:progress(message,percent)
@@ -229,13 +265,26 @@ def render_project(raw, *, overwrite=False, progress=None):
             if caption_words:
                 write_srt(stage/f'{fmt}.srt',caption_words,width=w,height=h)
                 write_json(stage/f'{fmt}.words.json',{'words':caption_words,'review_required':True})
+        publication=[]
+        for fmt,source,target in zip(p['formats'],staged,targets):
+            publication.append({'path':str(target),'sha256':file_digest(source)})
+            for ext in ('.srt','.words.json'):
+                sidecar=stage/f'{fmt}{ext}'
+                if sidecar.exists():publication.append({'path':str(target.with_suffix(ext)),'sha256':file_digest(sidecar)})
+        previous=json.loads(completed.read_text(encoding='utf-8')) if completed.exists() else {}
+        retained={item['path'] for item in publication}
+        retired=[item for item in previous.get('publication_files',[]) if Path(item['path']) in companions and item['path'] not in retained]
+        result={'version':2,'title':p['title'],'project':str(directory/'project.json'),'outputs':reports,
+                'visual_review_required':True,'transcript_review_required':True,'local_rendering':True,
+                'render_identity':identity,'publication_files':publication,'retired_files':retired}
+        # The manifest survives process termination between individual exports.
+        manifest_temp=stage/'pending.json';write_json(manifest_temp,result);os.replace(manifest_temp,pending)
         event('Publishing verified local exports',98)
         for fmt,source,target in zip(p['formats'],staged,targets):
             os.replace(source,target)
             for ext in ('.srt','.words.json'):
                 sidecar=stage/f'{fmt}{ext}'
                 if sidecar.exists():os.replace(sidecar,target.with_suffix(ext))
-    result={'version':2,'title':p['title'],'project':str(directory/'project.json'),'outputs':reports,
-            'visual_review_required':True,'transcript_review_required':True,'local_rendering':True}
-    write_json(directory/'production.report.json',result);event('All exports verified',100)
+        retire_sidecars(result)
+    write_json(completed,result);pending.unlink(missing_ok=True);event('All exports verified',100)
     return result

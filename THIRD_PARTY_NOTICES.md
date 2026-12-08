@@ -8,6 +8,8 @@ provided under the MIT license. Copyright (c) 2026 Vibha Ramprakash.
 The original license is preserved in `LICENSE`. Changes include Swarag branding,
 local workflow integration, input validation, face-aware layout fixes, bounded
 mask storage, checked output handling, and audio-driven waveform data.
+The red-collage adaptation measures its full text block and keeps it within
+the frame without masking letters against the speaker's shirt.
 
 New workflow code, tests, and documentation: Copyright (c) 2026 Swarag Ravikumar,
 also offered under the MIT license in `LICENSE`.
@@ -41,6 +43,7 @@ DeckDealFlyin composites its brushed tabletop in viewport space instead of a
 large masked plane, preventing GPU exhaustion while retaining 3D card motion.
 The Blender adapter adds local queue integration, source/output protection and
 BT.709 finishing. Its CLI disables auto-execution embedded in imported assets.
+The toolkit cutdown adaptation also supports landscape (16:9) exports.
 Public image textures and template fonts are installed from pinned upstream URLs
 with recorded checksums instead of being republished in this source release.
 

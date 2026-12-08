@@ -113,9 +113,15 @@ def submit(operation,payload,start=True):
 
 
 def cancel(job):
-    item=status(job)
-    if item['status'] in ('complete','failed','cancelled','interrupted'):return item
-    update(job,status='cancelled',message='Cancelled; cached scenes retained')
+    # Read and transition under one write lock. A completion racing this request
+    # must not be changed back into a cancelled job or lose its result.
+    with connect() as db:
+        db.execute('BEGIN IMMEDIATE')
+        row=db.execute('SELECT * FROM jobs WHERE id=?',(job,)).fetchone()
+        if not row:raise ValueError('Unknown job')
+        item=row_json(row)
+        if item['status'] not in ('queued','running'):return item
+        db.execute("UPDATE jobs SET status='cancelled',message='Cancelled; cached scenes retained',updated=? WHERE id=?",(time.time(),job))
     if item['status']=='running' and item['birth'] and process_birth(item['pid'])==item['birth']:
         if os.name=='nt':
             subprocess.run(['taskkill','/PID',str(item['pid']),'/T','/F'],capture_output=True,creationflags=subprocess.CREATE_NO_WINDOW)
@@ -133,7 +139,7 @@ def resume(job):
     launch();return status(job)
 
 
-def execute(operation,payload,progress=None):
+def execute(operation,payload,progress=None,*,resume=False):
     p=dict(payload)
     if operation=='blender':
         from .blender import render_blender
@@ -149,7 +155,7 @@ def execute(operation,payload,progress=None):
         return render_timeline(p)
     if operation=='project':
         from .project import render_project
-        return render_project(p,progress=progress)
+        return render_project(p,progress=progress,resume=resume)
     if operation=='edit':
         from .pipeline import edit
         return edit(p)
@@ -194,7 +200,8 @@ def worker():
             with (folder/'worker.log').open('a',encoding='utf-8',buffering=1) as stream:
                 from contextlib import redirect_stdout,redirect_stderr
                 with redirect_stdout(stream),redirect_stderr(stream):
-                    result=execute(row['operation'],json.loads(row['payload']),lambda message,percent:update(job,message=message,progress=int(percent)))
+                    options={'resume':True} if row['message']=='Resume queued' else {}
+                    result=execute(row['operation'],json.loads(row['payload']),lambda message,percent:update(job,message=message,progress=int(percent)),**options)
             with connect() as db:
                 db.execute("UPDATE jobs SET status='complete',progress=100,message='Verified result ready',result=?,pid=NULL,birth=NULL,updated=? WHERE id=? AND status='running'",(json.dumps(result),time.time(),job))
         except Exception as error:
@@ -203,3 +210,8 @@ def worker():
                 db.execute("UPDATE jobs SET status='failed',message='Job failed; see details',error=?,pid=NULL,birth=NULL,updated=? WHERE id=? AND status='running'",(str(error),time.time(),job))
         finally:
             stop_heartbeat.set();pulse.join(timeout=3)
+        # cancel() may still be terminating this process tree. Never let this
+        # PID acquire another job that could be killed by that same request.
+        with connect() as db:
+            state=db.execute('SELECT status FROM jobs WHERE id=?',(job,)).fetchone()['status']
+        if state not in ('complete','failed'):return

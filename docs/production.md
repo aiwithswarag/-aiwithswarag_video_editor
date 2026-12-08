@@ -91,6 +91,12 @@ The studio supports cancel and resume. Completed project scenes are reused only
 when their settings, source identity and rendering code match. Final files are
 published after decode checks; failed stages remain private. Resume after a
 machine restart can take up to 30 seconds to recognize a stopped worker.
+Project exports also record checksums before final publication, allowing a resume
+to finish an interrupted group of exports or recognize already completed files.
+Changed inputs, rendering code or published files require a new revision.
+Existing transcripts and subtitles are protected. Explicit overwrite never
+permits replacing an input; disabling captions removes the workflow's obsolete
+generated sidecars rather than leaving misleading subtitles beside the new MP4.
 
 The motion timeline uses its own frame-based track JSON. Project and timeline
 JSON are distinct formats. Exporting a timeline renders its explicit dimensions;

@@ -1,9 +1,11 @@
 # Capability and verification checklist
 
-Updated 25 November 2026. Swarag Video Director combines the local capabilities
+Updated 8 December 2026. Swarag Video Director combines the local capabilities
 below into one production workflow. Counts come from registered code. Motion
 shots, caption styles and footage effects are different categories, not one
 inflated effect count. See [verification](validation.md) for test conditions.
+The [December deep audit](deep-audit-2026-12.md) records the 2.0.1 fixes,
+51 passing regression tests and fresh catalogue/production checks.
 
 ## Integrated source repositories
 

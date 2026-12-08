@@ -8,7 +8,8 @@ const browser = await browserFor(c);
 try {
   const page = await browser.newPage();
   await page.setViewport({width: c.width, height: c.height, deviceScaleFactor: 1});
-  await page.goto(c.url, {waitUntil: 'networkidle2', timeout: 60000});
+  const response=await page.goto(c.url, {waitUntil: 'networkidle2', timeout: 60000});
+  if(!response||!response.ok())throw Error(`Website capture failed: HTTP ${response?.status()??'no response'}`);
   await page.evaluate(() => document.fonts.ready);
   const metadata = await page.evaluate(() => ({title: document.title, url: location.href,
     description: document.querySelector('meta[name="description"]')?.content || '',

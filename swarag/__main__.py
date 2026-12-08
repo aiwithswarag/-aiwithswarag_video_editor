@@ -32,6 +32,7 @@ def main():
         p = sub.add_parser(command); p.add_argument("input")
     p = sub.add_parser("transcribe"); p.add_argument("input"); p.add_argument("output")
     p.add_argument("--model", default="small"); p.add_argument("--language"); p.add_argument("--offline", action="store_true")
+    p.add_argument('--overwrite', action='store_true')
     p = sub.add_parser("edit")
     p.add_argument("--plan"); p.add_argument("--input"); p.add_argument("--output"); p.add_argument("--overwrite", action="store_true")
     p.add_argument("--no-captions", action="store_true"); p.add_argument("--words")
@@ -104,7 +105,7 @@ def main():
         elif args.command == "verify":
             print(json.dumps(verify_video(args.input),indent=2))
         elif args.command == "transcribe":
-            transcribe(args.input,args.output,model=args.model,language=args.language,offline=args.offline)
+            transcribe(args.input,args.output,model=args.model,language=args.language,offline=args.offline,overwrite=args.overwrite)
         else:
             if args.plan:
                 plan = load_plan(args.plan)

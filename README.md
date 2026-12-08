@@ -13,6 +13,8 @@ library, the motion timeline, persistent jobs, playback and downloads. See the
 [production guide](docs/production.md) for supported workflows and their limits.
 The [capability checklist](docs/capabilities.md) maps every supplied repository
 to its integration, completed checks and remaining boundaries.
+Release **2.0.1** includes the [December reliability and visual audit](docs/deep-audit-2026-12.md),
+with fixes for uploads, recovery, subtitles, format selection and collage text.
 
 ## Use it with ChatGPT
 

@@ -1,5 +1,10 @@
 # Verification record
 
+Latest: [release 2.0.1 deep audit, 7–8 December 2026](deep-audit-2026-12.md).
+It records 51 passing Python tests, 56 footage-effect renders, 150 fresh motion
+renders, 17 production acceptance cases, browser checks and the defects repaired.
+The dated records below describe earlier verification stages.
+
 Verified on Windows with Python 3.12, the committed dependency lock, and
 FFmpeg 9.0.2. This record describes observed checks, not a guarantee for every
 source file, machine, resolution, or creative choice.
